@@ -100,39 +100,96 @@ function Load-EnglishNames([string]$path) {
   return $map
 }
 
-function Get-NamedBlocks([string]$text, [string]$name) {
-  $results = New-Object System.Collections.Generic.List[object]
-  $matches = [regex]::Matches($text, "(?m)^\s*" + [regex]::Escape($name) + "\s*\{")
-  foreach ($match in $matches) {
-    $open = $text.IndexOf('{', $match.Index)
-    if ($open -lt 0) { continue }
-    $depth = 0
-    $quoted = $false
-    $escaped = $false
-    for ($i = $open; $i -lt $text.Length; $i++) {
-      $c = $text[$i]
-      if ($quoted) {
-        if ($escaped) { $escaped = $false; continue }
-        if ($c -eq '\') { $escaped = $true; continue }
-        if ($c -eq '"') { $quoted = $false }
-        continue
-      }
-      if ($c -eq '"') { $quoted = $true; continue }
-      if ($c -eq '{') { $depth++ }
-      elseif ($c -eq '}') {
-        $depth--
-        if ($depth -eq 0) {
-          $results.Add([pscustomobject]@{
-            Start = $match.Index
-            Open = $open
-            End = $i
-            Text = $text.Substring($match.Index, $i - $match.Index + 1)
-          })
-          break
+# ---- 快速 BLK 块扫描（C# 编译版） ------------------------------------------
+# 原来的 PowerShell 逐字符括号匹配在 1600+ 飞行模型文件上要跑二十多分钟。
+# 同样的逻辑用 C# 跑，整份目录构建降到分钟级。
+Add-Type -TypeDefinition @'
+using System;
+using System.Collections.Generic;
+using System.Text.RegularExpressions;
+
+public class UtlBlkBlock
+{
+    public int Start;
+    public int Open;
+    public int End;
+    public string Name;
+    public string Text;
+}
+
+public static class UtlBlk
+{
+    // 返回从 open 处开括号对应的闭括号下标；考虑引号与转义。
+    public static int MatchBrace(string text, int open)
+    {
+        int depth = 0;
+        bool quoted = false, escaped = false;
+        for (int i = open; i < text.Length; i++)
+        {
+            char c = text[i];
+            if (quoted)
+            {
+                if (escaped) { escaped = false; continue; }
+                if (c == '\\') { escaped = true; continue; }
+                if (c == '"') quoted = false;
+                continue;
+            }
+            if (c == '"') { quoted = true; continue; }
+            if (c == '{') depth++;
+            else if (c == '}')
+            {
+                depth--;
+                if (depth == 0) return i;
+            }
         }
-      }
+        return -1;
     }
-  }
+
+    public static UtlBlkBlock[] FindNamed(string text, string name)
+    {
+        List<UtlBlkBlock> results = new List<UtlBlkBlock>();
+        Regex rx = new Regex(@"(?m)^\s*" + Regex.Escape(name) + @"\s*\{");
+        foreach (Match m in rx.Matches(text))
+        {
+            int open = text.IndexOf('{', m.Index);
+            if (open < 0) continue;
+            int end = MatchBrace(text, open);
+            if (end < 0) continue;
+            results.Add(new UtlBlkBlock { Start = m.Index, Open = open, End = end, Text = text.Substring(m.Index, end - m.Index + 1) });
+        }
+        return results.ToArray();
+    }
+
+    public static UtlBlkBlock[] FindDirectChildren(string containerText)
+    {
+        List<UtlBlkBlock> results = new List<UtlBlkBlock>();
+        int open = containerText.IndexOf('{');
+        int end = containerText.LastIndexOf('}');
+        if (open < 0 || end <= open) return results.ToArray();
+        int cursor = open + 1;
+        Regex rx = new Regex(@"(?m)^\s*""?([A-Za-z0-9_\-]+)""?\s*\{");
+        while (cursor < end)
+        {
+            Match m = rx.Match(containerText, cursor, end - cursor);
+            if (!m.Success) break;
+            int start = m.Index;
+            int childOpen = containerText.IndexOf('{', start);
+            if (childOpen < 0 || childOpen >= end) break;
+            int childEnd = MatchBrace(containerText, childOpen);
+            if (childEnd < 0 || childEnd > end) break;
+            results.Add(new UtlBlkBlock { Name = m.Groups[1].Value, Start = start, Open = childOpen, End = childEnd, Text = containerText.Substring(start, childEnd - start + 1) });
+            cursor = childEnd + 1;
+        }
+        return results.ToArray();
+    }
+}
+'@
+
+function Get-NamedBlocks([string]$text, [string]$name) {
+  # C# 版（见上方 UtlBlk）：同样的括号匹配，但不在 PowerShell 里逐字符跑。
+  $found = [UtlBlk]::FindNamed($text, $name)
+  $results = New-Object System.Collections.Generic.List[object]
+  if ($found) { foreach ($b in $found) { $results.Add($b) } }
   return $results
 }
 
@@ -145,46 +202,9 @@ function Get-PresetPairs([string]$text, [string]$pathNeedle) {
 }
 
 function Get-DirectChildBlocks([string]$containerText) {
+  $found = [UtlBlk]::FindDirectChildren($containerText)
   $results = New-Object System.Collections.Generic.List[object]
-  $open = $containerText.IndexOf('{')
-  $end = $containerText.LastIndexOf('}')
-  if ($open -lt 0 -or $end -le $open) { return $results }
-  $cursor = $open + 1
-  while ($cursor -lt $end) {
-    $match = [regex]::Match($containerText.Substring($cursor, $end - $cursor), '(?m)^\s*"?([A-Za-z0-9_\-]+)"?\s*\{')
-    if (-not $match.Success) { break }
-    $start = $cursor + $match.Index
-    $childOpen = $containerText.IndexOf('{', $start)
-    if ($childOpen -lt 0 -or $childOpen -ge $end) { break }
-    $depth = 0
-    $quoted = $false
-    $escaped = $false
-    $childEnd = -1
-    for ($i = $childOpen; $i -lt $end; $i++) {
-      $c = $containerText[$i]
-      if ($quoted) {
-        if ($escaped) { $escaped = $false; continue }
-        if ($c -eq '\') { $escaped = $true; continue }
-        if ($c -eq '"') { $quoted = $false }
-        continue
-      }
-      if ($c -eq '"') { $quoted = $true; continue }
-      if ($c -eq '{') { $depth++ }
-      elseif ($c -eq '}') {
-        $depth--
-        if ($depth -eq 0) { $childEnd = $i; break }
-      }
-    }
-    if ($childEnd -lt 0) { break }
-    $results.Add([pscustomobject]@{
-      Name = $match.Groups[1].Value
-      Start = $start
-      Open = $childOpen
-      End = $childEnd
-      Text = $containerText.Substring($start, $childEnd - $start + 1)
-    })
-    $cursor = $childEnd + 1
-  }
+  if ($found) { foreach ($b in $found) { $results.Add($b) } }
   return $results
 }
 
@@ -759,6 +779,7 @@ function Build-GroundAmmoCatalog {
   }
 }
 
+$weaponFileIndex = $null
 function Get-WeaponFile([string]$blk) {
   if ([string]::IsNullOrWhiteSpace($blk)) { return $null }
   $name = [IO.Path]::GetFileName(($blk -replace '/', '\'))
@@ -768,7 +789,17 @@ function Get-WeaponFile([string]$blk) {
     (Join-Path $WeaponsRoot $name)
   )
   foreach ($c in $direct) { if (Test-Path -LiteralPath $c) { return Get-Item -LiteralPath $c } }
-  try { return Get-ChildItem -LiteralPath $WeaponsRoot -Recurse -File -Filter $name | Select-Object -First 1 } catch { return $null }
+  # 递归扫描整棵 weapons 目录非常慢：只建一次文件名索引，之后 O(1) 查表。
+  if ($null -eq $weaponFileIndex) {
+    $weaponFileIndex = @{}
+    try {
+      foreach ($f in (Get-ChildItem -LiteralPath $WeaponsRoot -Recurse -File)) {
+        if (-not $weaponFileIndex.ContainsKey($f.Name)) { $weaponFileIndex[$f.Name] = $f }
+      }
+    } catch { }
+  }
+  if ($weaponFileIndex.ContainsKey($name)) { return $weaponFileIndex[$name] }
+  return $null
 }
 
 function Escape-Json([string]$s) {
@@ -881,6 +912,16 @@ function ConvertTo-GroundAmmoJson([string[]]$rows) {
   }
   [void]$sb.Append(']')
   return $sb.ToString()
+}
+
+# 新版本里出现 7_92mm_ 这种口径名：脚本里 calibre 字段是 int（C# 侧也是 int），
+# 不能直接 [int]"7_92"，取整数部分与 GroundCalibre 保持一致。
+function Parse-Calibre([string]$raw) {
+  if ([string]::IsNullOrWhiteSpace($raw)) { return 0 }
+  $head = ($raw -split '_')[0]
+  $v = 0
+  if ([int]::TryParse($head, [Globalization.NumberStyles]::Integer, [Globalization.CultureInfo]::InvariantCulture, [ref]$v)) { return $v }
+  return 0
 }
 
 function Build-VehicleWeaponsJson {
@@ -1015,7 +1056,7 @@ function Build-VehicleWeaponsJson {
         if ($mname -match '(?i)_ammo_pack$') { continue }
         if ((Get-DirectChildBlocks $mod.Text).Count -gt 0) { continue }
         $belt = @{ name = $mname; calibre = 0; rounds = (New-Object System.Collections.ArrayList) }
-        if ($mname -match '^(\d+(?:_\d+)?)mm_') { $belt.calibre = [int]$Matches[1] }
+        if ($mname -match '^(\d+(?:_\d+)?)mm_') { $belt.calibre = Parse-Calibre $Matches[1] }
         foreach ($w in $entry.weapons) {
           $blkLower = ([string]$w.blk).ToLowerInvariant()
           $prefix = $blkLower + '|'
@@ -1032,7 +1073,7 @@ function Build-VehicleWeaponsJson {
             }
             if ($belt.calibre -le 0) {
               $m3 = [regex]::Match($container, '^(\d+(?:_\d+)?)mm_')
-              if ($m3.Success) { $belt.calibre = [int]$m3.Groups[1].Value }
+              if ($m3.Success) { $belt.calibre = Parse-Calibre $m3.Groups[1].Value }
             }
             foreach ($ga in $groundAmmoBySourceContainer[$knownKey]) {
               [void]$belt.rounds.Add(@{ bulletName = [string]$ga.bulletName; display = [string]$ga.display; kind = [string]$ga.kind; mass = [double]$ga.mass; speed = [double]$ga.speed; explosive = [double]$ga.explosive; caliber = [double]$ga.caliber; penetration = [double]$ga.penetration })

@@ -75,8 +75,8 @@ bo_105pah1_a1			0				1	0:ir:us_an_apr_39_v1
 buccaneer_s1		1	1	1	uk_ari_5390	radar_dm	1	0:ir:us_an_apr_36 1:radar:uk_ari_5390
 buccaneer_s2		1	1	1	uk_ari_5390	radar_dm	0	0:rwr:uk_ari_18228 1:radar:uk_ari_5390
 buccaneer_s2b		1	1	0	uk_ari_5390	radar_dm	0	0:radar:uk_ari_5390 1:rwr:uk_ari_18228_10 2:ir:tv_tracker_tgp 3:ir:laserdesignatorsensor
-ca_27_mk32_malaysia		1	1	0	us_an_apg_501	radar_dm	0	0:radar:us_an_apg_501
-ca_27_mk32_raaf		1	1	0	us_an_apg_501	radar_dm	0	0:radar:us_an_apg_501
+ca_27_mk32_malaysia			1	0	us_an_apg_501	radar1_dm	0	0:radar:us_an_apg_501
+ca_27_mk32_raaf			1	0	us_an_apg_501	radar1_dm	0	0:radar:us_an_apg_501
 cf_188a_canada	1	1	1	0	us_an_apg_65	radar_dm	0	0:radar:us_an_apg_65 1:ir:us_an_alr_67 2:ir:ir_tracker_tgp 3:ir:laserdesignatorsensor
 dh_110_sea_vixen		1	1	0	uk_ai_mk18	radar_dm	1	0:radar:uk_ai_mk18 1:ir:us_an_apr_36
 dji_mavic_2		1	0				0	0:ir:ir_tracker_360
@@ -143,6 +143,7 @@ f_16aj	1	1	1	0	us_an_apg_66_v_1	radar_dm	0	0:radar:us_an_apg_66_v_1 1:ir:us_an_a
 f_16am_block_15_mlu_belgium	1	1	1	0	us_an_apg_66_v_3_hms	radar_dm	0	0:radar:us_an_apg_66_v_3_hms 1:ir:bl_carapace 2:ir:laserdesignatorsensor
 f_16am_block_20_mlu_netherlands	1	1	1	0	us_an_apg_66_v_2_hms	radar_dm	0	0:radar:us_an_apg_66_v_2_hms 1:ir:us_an_alr_56m 2:ir:laserdesignatorsensor
 f_16am_block_20_mlu_norway	1	1	1	0	us_an_apg_66_v_2_hms	radar_dm	0	0:radar:us_an_apg_66_v_2_hms 1:ir:us_an_alr_56m 2:ir:laserdesignatorsensor
+f_16bm_indonesia	1	1	1	0	us_an_apg_68_v_9	radar_dm	0	0:radar:us_an_apg_68_v_9 1:ir:us_an_alr_56m 2:ir:laserdesignatorsensor
 f_16c_block_40_barak_2	1	1	1	0	us_an_apg_68_v_5	radar_dm	1	0:radar:us_an_apg_68_v_5 1:radar:us_an_asq_213_esm 2:ir:us_an_alr_56m 3:ir:ir_tracker_tgp 4:ir:laserdesignatorsensor
 f_16c_block_50	1	1	1	0	us_an_apg_68_v_7	radar_dm	1	0:radar:us_an_apg_68_v_7 1:radar:us_an_asq_213_esm 2:ir:us_an_alr_56m 3:ir:laserdesignatorsensor
 f_16c_block_50_missile_test	1	1	1	0	us_an_apg_68_v_7	radar_dm	1	0:radar:us_an_apg_68_v_7 1:radar:us_an_asq_213_esm 2:ir:us_an_alr_56m 3:ir:laserdesignatorsensor
@@ -156,8 +157,17 @@ f_20a	1	1	1	0	us_an_apg_67	radar_dm	0	0:radar:us_an_apg_67 1:ir:us_an_alr_46
 f_2a	1	1	1	0	jp_j_apg_2	radar_dm	0	0:radar:jp_j_apg_2 1:ir:jp_j_asq_2 2:ir:laserdesignatorsensor 3:ir:ir_tracker_tgp
 f_2a_adtw	1	1	1	0	jp_j_apg_2	radar_dm	0	0:radar:jp_j_apg_2 1:ir:jp_j_asq_2 2:ir:laserdesignatorsensor
 f_2a_killstreak	1	1	1	0	jp_j_apg_2	radar_dm	0	0:radar:jp_j_apg_2 1:ir:jp_j_asq_2 2:ir:laserdesignatorsensor 3:ir:ir_tracker_tgp
+f_35a		1	1	0	us_an_apg_81	radar_dm	1	0:radar:us_an_apg_81 1:radar:us_an_apg_81_esm 2:ir:us_an_asq_239 3:ir:laserdesignatorsensor 4:ir:ir_tracker_tgp
+f_35a_finland		1	1	0	us_an_apg_81	radar_dm	1	0:radar:us_an_apg_81 1:radar:us_an_apg_81_esm 2:ir:us_an_asq_239 3:ir:laserdesignatorsensor 4:ir:ir_tracker_tgp
+f_35a_germany		1	1	0	us_an_apg_81	radar_dm	1	0:radar:us_an_apg_81 1:radar:us_an_apg_81_esm 2:ir:us_an_asq_239 3:ir:laserdesignatorsensor 4:ir:ir_tracker_tgp
+f_35a_italy		1	1	0	us_an_apg_81	radar_dm	1	0:radar:us_an_apg_81 1:radar:us_an_apg_81_esm 2:ir:us_an_asq_239 3:ir:laserdesignatorsensor 4:ir:ir_tracker_tgp
+f_35a_japan		1	1	0	us_an_apg_81	radar_dm	1	0:radar:us_an_apg_81 1:radar:us_an_apg_81_esm 2:ir:us_an_asq_239 3:ir:laserdesignatorsensor 4:ir:ir_tracker_tgp
+f_35a_netherlands		1	1	0	us_an_apg_81	radar_dm	1	0:radar:us_an_apg_81 1:radar:us_an_apg_81_esm 2:ir:us_an_asq_239 3:ir:laserdesignatorsensor 4:ir:ir_tracker_tgp
+f_35a_raaf		1	1	0	us_an_apg_81	radar_dm	1	0:radar:us_an_apg_81 1:radar:us_an_apg_81_esm 2:ir:us_an_asq_239 3:ir:laserdesignatorsensor 4:ir:ir_tracker_tgp
+f_35i_adir		1	1	0	us_an_apg_81	radar_dm	1	0:radar:us_an_apg_81 1:radar:us_an_apg_81_esm 2:ir:us_an_asq_239 3:ir:laserdesignatorsensor 4:ir:ir_tracker_tgp
 f_4e_aup_greece	1	1	1	0	us_an_apg_65gy	radar_dm	0	0:radar:us_an_apg_65gy 1:ir:us_an_alr_68_v_3
 f_4e_event	1	1	1	0	us_an_apq_120	radar_dm	0	0:radar:us_an_apq_120 1:ir:us_an_alr_46_v3
+f_4f_kws_lv_wtd61	1	1	1	0	us_an_apg_65gy	radar_dm	0	0:radar:us_an_apg_65gy 1:ir:us_an_alr_68_v_3
 f_6c_pakistan			0				1	0:ir:su_spo-2
 f_86em_greece		1	1	0	us_an_apg_501	radar_dm	0	0:radar:us_an_apg_501
 f-100a_china		1	1	0	us_an_apg_30	radar_dm	1	0:radar:us_an_apg_30 1:ir:us_an_apr_25
@@ -295,9 +305,11 @@ j_10c	1	1	1	0	cn_klj_10a	radar_dm	1	0:radar:cn_klj_10a 1:radar:cn_rwr_esm 2:ir:c
 j_11	1	1	1	0	su_n_001	radar_dm	1	0:radar:su_n_001 1:ir:su_spo-15lm
 j_11a	1	1	1	0	su_n_001	radar_dm	1	0:radar:su_n_001 1:ir:su_spo-15lm
 j_11b	1	1	1	0	cn_type_1493_pd	radar_dm	1	0:radar:cn_type_1493_pd 1:radar:cn_rwr_esm 2:ir:cn_kj8602a 3:ir:ir_tracker_tgp 4:ir:laserdesignatorsensor
+j_15	1	1	1	0	cn_type_1493_pd	radar_dm	1	0:radar:cn_type_1493_pd 1:radar:cn_rwr_esm 2:ir:cn_kj8602a 3:ir:cn_s740
 j_15t	1	1	1	0	cn_klj_10a	radar_dm	1	0:radar:cn_klj_10a 1:radar:cn_rwr_esm 2:ir:cn_krkz2200_j_15t 3:ir:cn_j_16_mlws 4:ir:laserdesignatorsensor
 j_16	1	1	1	0	cn_klj_j16	radar_dm	1	0:radar:cn_klj_j16 1:radar:cn_rwr_esm 2:ir:cn_krkz2200 3:ir:cn_j_16_mlws 4:ir:laserdesignatorsensor
 j_22m1a			0				1	0:ir:su_spo-150-16m 1:ir:ir_tracker 2:ir:laserdesignatorsensor
+j_35		1	1	0	cn_klj_j35	radar_dm	1	0:radar:cn_klj_j35 1:radar:cn_rwr_esm 2:ir:cn_krkz2200 3:ir:ir_tracker_tgp 4:ir:laserdesignatorsensor
 j_7_mk2		1	1	0	su_srd-5	radar_dm	0	0:radar:su_srd-5
 j_7d		1	1	0	cn_jl_7a	radar_dm	0	0:radar:cn_jl_7a 1:ir:cn_type_930_4
 j_7e		1	1	0	uk_marconi_type_226	radar_dm	0	0:radar:uk_marconi_type_226 1:ir:cn_kj_8602
@@ -383,8 +395,10 @@ mig_29_9_12_sniper	1	1	1	0	su_n_019e	radar_dm	0	0:radar:su_n_019e 1:ir:il_sps_20
 mig_29_9_12b_hungary		1	1	0	su_n_019e	radar_dm	1	0:radar:su_n_019e 1:ir:su_spo-15lm
 mig_29_9_12g		1	1	0	su_n_019e	radar_dm	1	0:radar:su_n_019e 1:ir:su_spo-15lm
 mig_29_9_13		1	1	0	su_n_019	radar_dm	1	0:radar:su_n_019 1:ir:su_spo-15lm
+mig_29k_india		1	1	0	su_n_010me_ols_ue	radar1_dm	2	0:radar:su_n_010me_ols_ue 1:radar:su_spo_150_esm 2:ir:su_spo-150 3:ir:laserdesignatorsensor
 mig_29kr_9_41r		1	1	0	su_n_010m_ols_ue	radar1_dm	2	0:radar:su_n_010m_ols_ue 1:radar:su_spo_150_esm 2:ir:su_spo-150 3:ir:laserdesignatorsensor
 mig_29m_9_15		1	1	0	su_n_010m	radar1_dm	2	0:radar:su_n_010m 1:radar:su_spo_150_esm 2:ir:su_spo-150 3:ir:laserdesignatorsensor
+mig_29m2_egypt			1	0	su_n_010me_ols_ue	radar1_dm	2	0:radar:su_n_010me_ols_ue 1:radar:su_spo_150_esm 2:ir:su_spo-150m_02 3:ir:laserdesignatorsensor 4:ir:su_mig_35_lws
 mig_29n		1	1	0	su_n_019me	radar_dm	1	0:radar:su_n_019me 1:ir:su_spo-15lm
 mig_29smt_9_19		1	1	0	su_n_010m	radar1_dm	2	0:radar:su_n_010m 1:radar:su_spo_150_esm 2:ir:su_spo-150 3:ir:laserdesignatorsensor
 mig_29smt_9_19_killstreak		1	1	0	su_n_010m	radar1_dm	2	0:radar:su_n_010m 1:radar:su_spo_150_esm 2:ir:su_spo-150 3:ir:laserdesignatorsensor
@@ -394,8 +408,8 @@ mig-17			0				1	0:ir:su_spo-2
 mig-17_china			0				1	0:ir:su_spo-2
 mig-17_cuba			0				1	0:ir:su_spo-2
 mig-17_f5			0				1	0:ir:su_spo-2
-mig-17p_lim_5p	1	1	2	0	su_rp-5_search	radar_dm	1	0:radar:su_rp-5_search 1:radar:su_rp-5_track 2:ir:su_spo-2
-mig-17pf_hungary	1	1	2	0	su_rp-5_search	radar_dm	1	0:radar:su_rp-5_search 1:radar:su_rp-5_track 2:ir:su_spo-2
+mig-17p_lim_5p	1		2	0	su_rp-5_search	radar1_dm	1	0:radar:su_rp-5_search 1:radar:su_rp-5_track 2:ir:su_spo-2
+mig-17pf_hungary	1		2	0	su_rp-5_search	radar1_dm	1	0:radar:su_rp-5_search 1:radar:su_rp-5_track 2:ir:su_spo-2
 mig-19j_6a		1	2	0	su_rp-5_search	radar_dm	1	0:radar:su_rp-5_search 1:radar:su_rp-5_track 2:ir:su_spo-2
 mig-19pt		1	2	0	su_rp-5_search	radar_dm	1	0:radar:su_rp-5_search 1:radar:su_rp-5_track 2:ir:su_spo-2
 mig-19s		1	1	0	su_srd-1	radar_dm	1	0:radar:su_srd-1 1:ir:su_spo-2
@@ -416,6 +430,7 @@ mirage_2000_5eg_mk2_greece	1	1	1	0	fr_thales_rdy	radar_dm	1	0:radar:fr_thales_rd
 mirage_2000_5ei	1	1	1	0	fr_thales_rdy	radar_dm	1	0:radar:fr_thales_rdy 1:ir:fr_serval_rwr 2:ir:laserdesignatorsensor
 mirage_2000_5f	1	1	1	0	fr_thales_rdy	radar_dm	1	0:radar:fr_thales_rdy 1:ir:fr_serval_rwr 2:ir:laserdesignatorsensor
 mirage_2000_5f_missile_test	1	1	1	0	fr_thales_rdy	radar_dm	1	0:radar:fr_thales_rdy 1:ir:fr_serval_rwr 2:ir:laserdesignatorsensor
+mirage_2000_9ead_uae	1	1	1	0	fr_thales_rdy	radar_dm	1	0:radar:fr_thales_rdy 1:ir:fr_serval_rwr 2:ir:ir_tracker_tgp 3:ir:laserdesignatorsensor
 mirage_2000c_s4	1	1	1	0	fr_thomson-csf_rdi	radar_dm	2	0:radar:fr_thomson-csf_rdi 1:radar:fr_as37_armat_esm 2:ir:fr_serval_rwr
 mirage_2000c_s5	1	1	1	0	fr_thomson-csf_rdi	radar_dm	2	0:radar:fr_thomson-csf_rdi 1:radar:fr_as37_armat_esm 2:ir:fr_serval_rwr
 mirage_2000d_r1	1	1	1	0	fr_antilope_5	radar_dm	2	0:radar:fr_antilope_5 1:radar:fr_as37_armat_esm 2:ir:fr_serval_rwr 3:ir:laserdesignatorsensor 4:ir:ir_tracker_tgp
@@ -482,7 +497,7 @@ saab_jas39c_south_africa	1	1	1	0	sw_ps_05a	radar_dm	0	0:radar:sw_ps_05a 1:ir:swd
 saab_jas39c_south_africa_missile_test	1	1	1	0	sw_ps_05a	radar_dm	0	0:radar:sw_ps_05a 1:ir:swd_bow_21 2:ir:ir_tracker_tgp 3:ir:laserdesignatorsensor
 saab_jas39c_thailand	1	1	1	0	sw_ps_05a	radar_dm	0	0:radar:sw_ps_05a 1:ir:swd_bow_21 2:ir:ir_tracker_tgp 3:ir:laserdesignatorsensor
 saab_jas39d	1	1	1	0	sw_ps_05a	radar_dm	0	0:radar:sw_ps_05a 1:ir:swd_bow_21 2:ir:ir_tracker_tgp 3:ir:laserdesignatorsensor
-saab_jas39e	1	1	1	0	sw_es_05	radar_dm	0	0:radar:sw_es_05 1:ir:swd_bow_21 2:ir:swd_paws_2_jas_39e 3:ir:laserdesignatorsensor
+saab_jas39e	1	1	1	0	sw_es_05	radar_dm	1	0:radar:sw_es_05 1:ir:swd_arexis_rwr 2:ir:swd_paws_2_jas_39e 3:ir:laserdesignatorsensor
 scimitar_f1		1	1	0	us_an_apg_30	radar_dm	0	0:radar:us_an_apg_30
 se_203	1	1	1	0	us_an_apq_65	radar_dm	0	0:radar:us_an_apq_65
 sea_harrier_fa2	1	1	1	0	uk_ferranti_blue_vixen	radar_dm	0	0:radar:uk_ferranti_blue_vixen 1:rwr:uk_ari_18228_19
@@ -499,6 +514,7 @@ su_22m3		1	0				1	0:ir:su_spo-15lm 1:ir:laserdesignatorsensor
 su_22m3_hungary		1	0				1	0:ir:su_spo-15lm 1:ir:laserdesignatorsensor
 su_22m4		1	0				1	0:ir:su_spo-15lm 1:ir:laserdesignatorsensor
 su_22m4_de_wtd61		1	0				1	0:ir:su_spo-15lm 1:ir:laserdesignatorsensor
+su_22m4_iriaf		1	0				1	0:ir:su_spo-15lm 1:ir:laserdesignatorsensor
 su_22um3k		1	0				1	0:ir:su_spo-15lm 1:ir:laserdesignatorsensor
 su_24m		1	1	0	su_orion	radar_dm	1	0:radar:su_orion 1:ir:tv_tracker_tgp 2:ir:su_spo-15s 3:ir:laserdesignatorsensor
 su_24m_china_killstreak		1	1	0	su_orion	radar_dm	1	0:radar:su_orion 1:ir:tv_tracker_tgp 2:ir:su_spo-15s 3:ir:laserdesignatorsensor
@@ -518,6 +534,7 @@ su_30sm	1	1	1	0	su_n_011r	radar_dm	2	0:radar:su_n_011r 1:radar:su_spo_150_esm 2:
 su_30sm2	1	1	1	0	su_n_035e	radar_dm	2	0:radar:su_n_035e 1:radar:su_spo_150_esm 2:ir:su_spo-150-30m 3:ir:laserdesignatorsensor
 su_33	1	1	1	0	su_n_001k	radar_dm	1	0:radar:su_n_001k 1:ir:su_spo-150
 su_34	1	1	1	0	su_v_004	radar_dm	2	0:radar:su_v_004 1:radar:su_spo_150_esm 2:ir:tv_tracker_tgp_platan 3:ir:su_spo-150-30m1 4:ir:laserdesignatorsensor
+su_35s	1	1	1	0	su_n_035e_ols_35	radar_dm	2	0:radar:su_n_035e_ols_35 1:radar:su_spo_150_esm 2:ir:su_spo-150-35 3:ir:laserdesignatorsensor 4:ir:ir_tracker_tgp 5:ir:su_su_35s_lws
 su-7b		1	1	0	su_srd-5	radar_dm	1	0:radar:su_srd-5 1:ir:su_spo-2
 su-7bkl		1	1	0	su_srd-5	radar_dm	1	0:radar:su_srd-5 1:ir:su_spo-2
 su-7bkl_china_killstreak		1	1	0	su_srd-5	radar_dm	1	0:radar:su_srd-5 1:ir:su_spo-2

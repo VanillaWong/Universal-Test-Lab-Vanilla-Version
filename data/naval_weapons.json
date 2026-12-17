@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-14T01:53:04.071Z",
+ "generated": "2026-12-17T15:27:57.588Z",
  "ships": {
   "cn_aircraftcarrier_fujian": {
    "nation": "Other",
@@ -236,14 +236,14 @@
     {
      "group": "machinegun",
      "trigger": "gunner1",
-     "blk": "gamedata/weapons/navalModels_weapons/30mm_hpj11_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/30mm_77_type730_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
      "cone": "",
      "containers": [
       "",
-      "30mm_china_hpj11_universal"
+      "30mm_china_type730_universal"
      ]
     },
     {
@@ -341,27 +341,27 @@
     {
      "group": "machinegun",
      "trigger": "gunner6",
-     "blk": "gamedata/weapons/navalModels_weapons/30mm_hpj11_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/30mm_77_type730_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
      "cone": "",
      "containers": [
       "",
-      "30mm_china_hpj11_universal"
+      "30mm_china_type730_universal"
      ]
     },
     {
      "group": "machinegun",
      "trigger": "gunner7",
-     "blk": "gamedata/weapons/navalModels_weapons/30mm_hpj11_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/30mm_77_type730_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
      "cone": "",
      "containers": [
       "",
-      "30mm_china_hpj11_universal"
+      "30mm_china_type730_universal"
      ]
     }
    ]
@@ -18200,6 +18200,288 @@
     }
    ]
   },
+  "fr_destroyer_jurien_de_la_graviere_class_duchaffault": {
+   "nation": "France",
+   "rank": 2,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/120mm_50_oto_1936_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "120mm_it_50cal_ansaldo_he",
+      "120mm_it_50cal_ansaldo_ap",
+      "120mm_it_50cal_ansaldo_he_df"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/120mm_50_oto_1936_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "120mm_it_50cal_ansaldo_he",
+      "120mm_it_50cal_ansaldo_ap",
+      "120mm_it_50cal_ansaldo_he_df"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/120mm_50_oto_1936_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "120mm_it_50cal_ansaldo_he",
+      "120mm_it_50cal_ansaldo_ap",
+      "120mm_it_50cal_ansaldo_he_df"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/120mm_50_oto_1936_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "120mm_it_50cal_ansaldo_he",
+      "120mm_it_50cal_ansaldo_ap",
+      "120mm_it_50cal_ansaldo_he_df"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/120mm_50_oto_1936_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "120mm_it_50cal_ansaldo_he",
+      "120mm_it_50cal_ansaldo_ap",
+      "120mm_it_50cal_ansaldo_he_df"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner3",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_breda_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_it_breda_universal",
+      "20mm_it_breda_ap",
+      "20mm_it_breda_he"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner3",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_breda_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_it_breda_universal",
+      "20mm_it_breda_ap",
+      "20mm_it_breda_he"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner4",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_breda_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_it_breda_universal",
+      "20mm_it_breda_ap",
+      "20mm_it_breda_he"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner4",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_breda_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_it_breda_universal",
+      "20mm_it_breda_ap",
+      "20mm_it_breda_he"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner5",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_breda_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_it_breda_universal",
+      "20mm_it_breda_ap",
+      "20mm_it_breda_he"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner5",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_breda_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_it_breda_universal",
+      "20mm_it_breda_ap",
+      "20mm_it_breda_he"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner6",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_breda_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_it_breda_universal",
+      "20mm_it_breda_ap",
+      "20mm_it_breda_he"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner6",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_breda_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_it_breda_universal",
+      "20mm_it_breda_ap",
+      "20mm_it_breda_he"
+     ]
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_it_btg100.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_it_btg100.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_it_btg100.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_it_btg100.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_it_btg100.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_it_btg100.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_it_btg100.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_it_btg100.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    }
+   ]
+  },
   "fr_destroyer_le_fantasque_class_le_malin": {
    "nation": "France",
    "rank": 3,
@@ -29248,7 +29530,7 @@
     {
      "group": "primary",
      "trigger": "gunner0",
-     "blk": "gamedata/Weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -29263,7 +29545,7 @@
     {
      "group": "primary",
      "trigger": "gunner0",
-     "blk": "gamedata/Weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -29278,7 +29560,7 @@
     {
      "group": "primary",
      "trigger": "gunner1",
-     "blk": "gamedata/Weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -29293,7 +29575,7 @@
     {
      "group": "primary",
      "trigger": "gunner1",
-     "blk": "gamedata/Weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -29308,7 +29590,7 @@
     {
      "group": "primary",
      "trigger": "gunner2",
-     "blk": "gamedata/Weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -29323,7 +29605,7 @@
     {
      "group": "primary",
      "trigger": "gunner2",
-     "blk": "gamedata/Weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -29338,7 +29620,7 @@
     {
      "group": "primary",
      "trigger": "gunner3",
-     "blk": "gamedata/Weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -29353,7 +29635,7 @@
     {
      "group": "primary",
      "trigger": "gunner3",
-     "blk": "gamedata/Weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/406mm_52_skc_34_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -29920,7 +30202,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner24",
-     "blk": "gamedata/Weapons/navalModels_weapons/30mm_38_mk103_1942_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/30mm_38_mk103_1942_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -29935,7 +30217,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner24",
-     "blk": "gamedata/Weapons/navalModels_weapons/30mm_38_mk103_1942_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/30mm_38_mk103_1942_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -29950,7 +30232,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner25",
-     "blk": "gamedata/Weapons/navalModels_weapons/30mm_38_mk103_1942_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/30mm_38_mk103_1942_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -29965,7 +30247,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner25",
-     "blk": "gamedata/Weapons/navalModels_weapons/30mm_38_mk103_1942_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/30mm_38_mk103_1942_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -30340,7 +30622,7 @@
     {
      "group": "special",
      "trigger": "gunner32",
-     "blk": "gamedata/Weapons/dummy_weapon.blk",
+     "blk": "gamedata/weapons/dummy_weapon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": true,
@@ -45622,7 +45904,7 @@
      "trigger": "gunner3",
      "blk": "gamedata/weapons/navalModels_weapons/rocket_mk13_naval_rocket_launcher.blk",
      "guidance": "radar/saclos",
-     "semiActive": false,
+     "semiActive": true,
      "fixedMount": false,
      "cone": "1",
      "containers": [
@@ -48769,7 +49051,81 @@
   },
   "germ_sub_type_7": {
    "nation": "Germany",
-   "rank": 2,
+   "rank": 3,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/88mm_45_skc_35_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "88mm_spgr_lh31_navy_HE",
+      "88mm_spgr_br_lh31_navy_hei",
+      "88mm_pzgr_39_navy_apcbc"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_c30_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_ger_c38_universal",
+      "20mm_ger_c38_navy_ap",
+      "20mm_ger_c38_navy_he"
+     ]
+    }
+   ]
+  },
+  "germ_sub_type_7b": {
+   "nation": "Germany",
+   "rank": 4,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/88mm_45_skc_35_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "88mm_spgr_lh31_navy_HE",
+      "88mm_spgr_br_lh31_navy_hei",
+      "88mm_pzgr_39_navy_apcbc"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_c30_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_ger_c38_universal",
+      "20mm_ger_c38_navy_ap",
+      "20mm_ger_c38_navy_he"
+     ]
+    }
+   ]
+  },
+  "germ_sub_type_7c_41": {
+   "nation": "Germany",
+   "rank": 4,
    "aiOnly": false,
    "groups": [
     {
@@ -48788,7 +49144,7 @@
      ]
     },
     {
-     "group": "primary",
+     "group": "secondary",
      "trigger": "gunner1",
      "blk": "gamedata/weapons/navalModels_weapons/20mm_65_c30_naval_user_cannon.blk",
      "guidance": "",
@@ -48803,7 +49159,45 @@
      ]
     },
     {
+     "group": "secondary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_c30_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_ger_c38_universal",
+      "20mm_ger_c38_navy_ap",
+      "20mm_ger_c38_navy_he"
+     ]
+    }
+   ]
+  },
+  "germ_sub_type_9c_40": {
+   "nation": "Germany",
+   "rank": 5,
+   "aiOnly": false,
+   "groups": [
+    {
      "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/105mm_45_skc_32_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "105mm_germany_skc32_navy_he",
+      "105mm_germany_skc32_navy_base_fuse_he",
+      "105mm_germany_skc32_navy_dist_fuse_he",
+      "105mm_germany_skc32_navy_AP"
+     ]
+    },
+    {
+     "group": "secondary",
      "trigger": "gunner1",
      "blk": "gamedata/weapons/navalModels_weapons/20mm_65_c30_naval_user_cannon.blk",
      "guidance": "",
@@ -48818,33 +49212,17 @@
      ]
     },
     {
-     "group": "primary",
+     "group": "secondary",
      "trigger": "gunner2",
-     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_c30_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/37mm_83_skc30_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
      "cone": "",
      "containers": [
       "",
-      "20mm_ger_c38_universal",
-      "20mm_ger_c38_navy_ap",
-      "20mm_ger_c38_navy_he"
-     ]
-    },
-    {
-     "group": "primary",
-     "trigger": "gunner2",
-     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_c30_naval_user_cannon.blk",
-     "guidance": "",
-     "semiActive": false,
-     "fixedMount": false,
-     "cone": "",
-     "containers": [
-      "",
-      "20mm_ger_c38_universal",
-      "20mm_ger_c38_navy_ap",
-      "20mm_ger_c38_navy_he"
+      "37mm_ger_skc30_HE",
+      "37mm_ger_skc30_APHE"
      ]
     }
    ]
@@ -49577,6 +49955,46 @@
       "12mm_usa_M2HB_universal",
       "12mm_usa_M2HB_AP_navy",
       "12mm_usa_M2HB_APIT_navy"
+     ]
+    }
+   ]
+  },
+  "germ_type148_marder": {
+   "nation": "Germany",
+   "rank": 5,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_62_oto_melara_compact_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_ger_dm251_HE",
+      "76mm_ger_dm261_HE_radio_fuse",
+      "76mm_it_oto_mom_navy_he",
+      "76mm_it_oto_sapom_navy_sap",
+      "76mm_it_oto_mom_navy_he_vt",
+      "76mm_it_oto_navy_apdsfs"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l70_bofors_oto_breda_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_breda_l70_he",
+      "40mm_bofors_breda_l70_he_radio_fuse",
+      "40mm_bofors_breda_l70_apfsds"
      ]
     }
    ]
@@ -65349,7 +65767,7 @@
      "trigger": "gunner6",
      "blk": "gamedata/weapons/navalModels_weapons/rocket_mk13_naval_rocket_launcher.blk",
      "guidance": "radar/saclos",
-     "semiActive": false,
+     "semiActive": true,
      "fixedMount": false,
      "cone": "1",
      "containers": [
@@ -101820,6 +102238,238 @@
     }
    ]
   },
+  "jp_destroyer_akizuki1959": {
+   "nation": "Japan",
+   "rank": 4,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_54_mk16_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk41_mod0_common_he",
+      "127mm_usa_mk42_mod0_common_sap",
+      "127mm_usa_mk41_mod0_he_vt"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_54_mk16_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk41_mod0_common_he",
+      "127mm_usa_mk42_mod0_common_sap",
+      "127mm_usa_mk41_mod0_he_vt"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_54_mk16_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk41_mod0_common_he",
+      "127mm_usa_mk42_mod0_common_sap",
+      "127mm_usa_mk41_mod0_he_vt"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner3",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner3",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner4",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner4",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_mk_6.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_mk_6.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_mk_6.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_mk_6.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_mk_6.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_mk_6.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_mk_6.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_mk_6.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_mk_6.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_mk_6.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_mk_6.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/bombguns/depth_charge_mk_6.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
+    }
+   ]
+  },
   "jp_destroyer_akizuki_ec": {
    "nation": "Other",
    "rank": 0,
@@ -120323,6 +120973,2073 @@
       "102mm_uk_mkxvi_navy_SAP",
       "102mm_uk_mkxvi_navy_shrapnel",
       "102mm_uk_mkxvi_navy_he_dist_fuse"
+     ]
+    }
+   ]
+  },
+  "uk_battleship_king_georg_v": {
+   "nation": "Great Britain",
+   "rank": 6,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/356mm_45_14inch_mark7_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "356mm_uk_45_mark5b_navy_he",
+      "356mm_uk_45_mark1b_navy_apcbc"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/356mm_45_14inch_mark7_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "356mm_uk_45_mark5b_navy_he",
+      "356mm_uk_45_mark1b_navy_apcbc"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/356mm_45_14inch_mark7_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "356mm_uk_45_mark5b_navy_he",
+      "356mm_uk_45_mark1b_navy_apcbc"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/356mm_45_14inch_mark7_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "356mm_uk_45_mark5b_navy_he",
+      "356mm_uk_45_mark1b_navy_apcbc"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/356mm_45_14inch_mark7_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "356mm_uk_45_mark5b_navy_he",
+      "356mm_uk_45_mark1b_navy_apcbc"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/356mm_45_14inch_mark7_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "356mm_uk_45_mark5b_navy_he",
+      "356mm_uk_45_mark1b_navy_apcbc"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/356mm_45_14inch_mark7_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "356mm_uk_45_mark5b_navy_he",
+      "356mm_uk_45_mark1b_navy_apcbc"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/356mm_45_14inch_mark7_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "356mm_uk_45_mark5b_navy_he",
+      "356mm_uk_45_mark1b_navy_apcbc"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/356mm_45_14inch_mark7_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "356mm_uk_45_mark5b_navy_he",
+      "356mm_uk_45_mark1b_navy_apcbc"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/356mm_45_14inch_mark7_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "356mm_uk_45_mark5b_navy_he",
+      "356mm_uk_45_mark1b_navy_apcbc"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner3",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner3",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner4",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner4",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner5",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner5",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner6",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner6",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner7",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner7",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner8",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner8",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner9",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner9",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner10",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner10",
+     "blk": "gamedata/weapons/navalModels_weapons/133mm_5_25inch_50_qf_mk1_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "133mm_uk_qf_mk1_HE",
+      "133mm_uk_qf_mk1_SAP",
+      "133mm_uk_qf_mk1_aa_radiofuse"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner11",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk2_quad_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner11",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk2_quad_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner11",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk2_quad_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner11",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk2_quad_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner12",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk2_quad_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner12",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk2_quad_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner12",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk2_quad_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner12",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk2_quad_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner13",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner13",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner13",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner13",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner13",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner13",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner13",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner13",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner14",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner14",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner14",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner14",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner14",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner14",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner14",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner14",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner15",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner15",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner15",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner15",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner15",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner15",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner15",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner15",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner16",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner16",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner16",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner16",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner16",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner16",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner16",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner16",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner17",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner17",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner17",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner17",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner17",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner17",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner17",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner17",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner18",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner18",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner18",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner18",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner18",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner18",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner18",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner18",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner19",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner19",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner19",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner19",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner19",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner19",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner19",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner19",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner20",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner20",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner20",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner20",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner20",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner20",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner20",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner20",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_39_2pdr_qf_mk8_pom_pom_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_qf_mkxv_universal",
+      "40mm_qf_mkxv_he",
+      "40mm_qf_mkxv_ap"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner21",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk24_twin_mount_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner21",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk24_twin_mount_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner22",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk24_twin_mount_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner22",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk24_twin_mount_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner23",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk24_twin_mount_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner23",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk24_twin_mount_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner24",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk24_twin_mount_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner24",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk24_twin_mount_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner25",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk24_twin_mount_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner25",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk24_twin_mount_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner26",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk24_twin_mount_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner26",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk24_twin_mount_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner27",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner28",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner29",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner30",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner31",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner32",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner33",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner34",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner35",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner36",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner37",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner38",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner39",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner40",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner41",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner42",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner43",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner44",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner45",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner46",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner47",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner48",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner49",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner50",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner51",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner52",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner53",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner54",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
      ]
     }
    ]
@@ -145404,7 +148121,7 @@
     {
      "group": "secondary",
      "trigger": "gunner1",
-     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk5_twin_mount_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -145419,7 +148136,7 @@
     {
      "group": "secondary",
      "trigger": "gunner2",
-     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk5_twin_mount_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -173450,7 +176167,7 @@
      "trigger": "gunner6",
      "blk": "gamedata/weapons/navalModels_weapons/rocket_3c90_uragan_naval_rocket_launcher.blk",
      "guidance": "radar",
-     "semiActive": false,
+     "semiActive": true,
      "fixedMount": false,
      "cone": "1",
      "containers": [
@@ -173463,7 +176180,7 @@
      "trigger": "gunner7",
      "blk": "gamedata/weapons/navalModels_weapons/rocket_3c90_uragan_naval_rocket_launcher.blk",
      "guidance": "radar",
-     "semiActive": false,
+     "semiActive": true,
      "fixedMount": false,
      "cone": "1",
      "containers": [
@@ -176789,6 +179506,88 @@
     }
    ]
   },
+  "ussr_tk_1003": {
+   "nation": "USSR / Russia",
+   "rank": 2,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_c30_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_ger_c38_universal",
+      "20mm_ger_c38_navy_ap",
+      "20mm_ger_c38_navy_he"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_c38_vierling_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_ger_c38_universal",
+      "20mm_ger_c38_navy_ap",
+      "20mm_ger_c38_navy_he"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_c38_vierling_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_ger_c38_universal",
+      "20mm_ger_c38_navy_ap",
+      "20mm_ger_c38_navy_he"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_c38_vierling_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_ger_c38_universal",
+      "20mm_ger_c38_navy_ap",
+      "20mm_ger_c38_navy_he"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_65_c38_vierling_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_ger_c38_universal",
+      "20mm_ger_c38_navy_ap",
+      "20mm_ger_c38_navy_he"
+     ]
+    }
+   ]
+  },
   "ussr_ya_5m": {
    "nation": "USSR / Russia",
    "rank": 1,
@@ -178965,7 +181764,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner7",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -178981,7 +181780,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner8",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -178997,7 +181796,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner9",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -179013,7 +181812,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner10",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -179131,7 +181930,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner7",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -179147,7 +181946,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner8",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -179163,7 +181962,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner9",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -179179,7 +181978,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner10",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -181270,7 +184069,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner6",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -181286,7 +184085,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner7",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -181302,7 +184101,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner8",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -181318,7 +184117,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner9",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -181419,7 +184218,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner6",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -181435,7 +184234,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner7",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -181451,7 +184250,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner8",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -181467,7 +184266,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner9",
-     "blk": "gamedata/Weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -213621,6 +216420,415 @@
     }
    ]
   },
+  "us_cruiser_juneau_class": {
+   "nation": "USA",
+   "rank": 4,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_38_mk12_turret_mk28_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk34_common_he",
+      "127mm_usa_mk32_common_sap",
+      "127mm_usa_mk46_special_common_sap",
+      "127mm_usa_mk31_aavt_radio_fuse"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_38_mk12_turret_mk28_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk34_common_he",
+      "127mm_usa_mk32_common_sap",
+      "127mm_usa_mk46_special_common_sap",
+      "127mm_usa_mk31_aavt_radio_fuse"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_38_mk12_turret_mk28_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk34_common_he",
+      "127mm_usa_mk32_common_sap",
+      "127mm_usa_mk46_special_common_sap",
+      "127mm_usa_mk31_aavt_radio_fuse"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_38_mk12_turret_mk28_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk34_common_he",
+      "127mm_usa_mk32_common_sap",
+      "127mm_usa_mk46_special_common_sap",
+      "127mm_usa_mk31_aavt_radio_fuse"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_38_mk12_turret_mk28_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk34_common_he",
+      "127mm_usa_mk32_common_sap",
+      "127mm_usa_mk46_special_common_sap",
+      "127mm_usa_mk31_aavt_radio_fuse"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_38_mk12_turret_mk28_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk34_common_he",
+      "127mm_usa_mk32_common_sap",
+      "127mm_usa_mk46_special_common_sap",
+      "127mm_usa_mk31_aavt_radio_fuse"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner3",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_38_mk12_turret_mk28_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk34_common_he",
+      "127mm_usa_mk32_common_sap",
+      "127mm_usa_mk46_special_common_sap",
+      "127mm_usa_mk31_aavt_radio_fuse"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner3",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_38_mk12_turret_mk28_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk34_common_he",
+      "127mm_usa_mk32_common_sap",
+      "127mm_usa_mk46_special_common_sap",
+      "127mm_usa_mk31_aavt_radio_fuse"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner4",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_38_mk12_turret_mk28_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk34_common_he",
+      "127mm_usa_mk32_common_sap",
+      "127mm_usa_mk46_special_common_sap",
+      "127mm_usa_mk31_aavt_radio_fuse"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner4",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_38_mk12_turret_mk28_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk34_common_he",
+      "127mm_usa_mk32_common_sap",
+      "127mm_usa_mk46_special_common_sap",
+      "127mm_usa_mk31_aavt_radio_fuse"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner5",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_38_mk12_turret_mk28_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk34_common_he",
+      "127mm_usa_mk32_common_sap",
+      "127mm_usa_mk46_special_common_sap",
+      "127mm_usa_mk31_aavt_radio_fuse"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner5",
+     "blk": "gamedata/weapons/navalModels_weapons/127mm_38_mk12_turret_mk28_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "127mm_usa_mk34_common_he",
+      "127mm_usa_mk32_common_sap",
+      "127mm_usa_mk46_special_common_sap",
+      "127mm_usa_mk31_aavt_radio_fuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner6",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner6",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner7",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner7",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner8",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner8",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner9",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner9",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner10",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner10",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner11",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner11",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner12",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner12",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_50cal_mk33_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_mk27_navy_HE",
+      "76mm_usa_mk34_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    }
+   ]
+  },
   "us_cruiser_new_orleans_class": {
    "nation": "USA",
    "rank": 4,
@@ -216336,6 +219544,16 @@
       "20mm_oerlikon_navy_ap",
       "20mm_oerlikon_navy_he"
      ]
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/dummy_weapon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
     }
    ]
   },
@@ -219089,7 +222307,7 @@
      "trigger": "gunner2",
      "blk": "gamedata/weapons/navalModels_weapons/rocket_mk13_ai_naval_rocket_launcher.blk",
      "guidance": "saclos/radar",
-     "semiActive": false,
+     "semiActive": true,
      "fixedMount": false,
      "cone": "1",
      "containers": [
@@ -219103,7 +222321,7 @@
      "trigger": "gunner3",
      "blk": "gamedata/weapons/navalModels_weapons/rocket_mk13_ai_naval_rocket_launcher.blk",
      "guidance": "saclos/radar",
-     "semiActive": false,
+     "semiActive": true,
      "fixedMount": false,
      "cone": "1",
      "containers": [
@@ -221100,6 +224318,16 @@
       "20mm_oerlikon_navy_ap",
       "20mm_oerlikon_navy_he"
      ]
+    },
+    {
+     "group": "depth_charge",
+     "trigger": "bombs",
+     "blk": "gamedata/weapons/dummy_weapon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": []
     }
    ]
   },
@@ -226458,7 +229686,7 @@
     {
      "group": "primary",
      "trigger": "gunner0",
-     "blk": "gamedata/Weapons/navalModels_weapons/152mm_6inch_47_mk_17_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/152mm_6inch_47_mk_17_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226471,7 +229699,7 @@
     {
      "group": "primary",
      "trigger": "gunner1",
-     "blk": "gamedata/Weapons/navalModels_weapons/152mm_6inch_47_mk_17_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/152mm_6inch_47_mk_17_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226484,7 +229712,7 @@
     {
      "group": "primary",
      "trigger": "gunner2",
-     "blk": "gamedata/Weapons/navalModels_weapons/152mm_6inch_47_mk_17_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/152mm_6inch_47_mk_17_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226497,7 +229725,7 @@
     {
      "group": "primary",
      "trigger": "gunner3",
-     "blk": "gamedata/Weapons/navalModels_weapons/152mm_6inch_47_mk_17_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/152mm_6inch_47_mk_17_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226510,7 +229738,7 @@
     {
      "group": "secondary",
      "trigger": "gunner4",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226523,7 +229751,7 @@
     {
      "group": "secondary",
      "trigger": "gunner4",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226536,7 +229764,7 @@
     {
      "group": "secondary",
      "trigger": "gunner4",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226549,7 +229777,7 @@
     {
      "group": "secondary",
      "trigger": "gunner4",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226562,7 +229790,7 @@
     {
      "group": "secondary",
      "trigger": "gunner5",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226575,7 +229803,7 @@
     {
      "group": "secondary",
      "trigger": "gunner5",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226588,7 +229816,7 @@
     {
      "group": "secondary",
      "trigger": "gunner5",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226601,7 +229829,7 @@
     {
      "group": "secondary",
      "trigger": "gunner5",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226614,7 +229842,7 @@
     {
      "group": "secondary",
      "trigger": "gunner6",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226627,7 +229855,7 @@
     {
      "group": "secondary",
      "trigger": "gunner6",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226640,7 +229868,7 @@
     {
      "group": "secondary",
      "trigger": "gunner6",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226653,7 +229881,7 @@
     {
      "group": "secondary",
      "trigger": "gunner6",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226666,7 +229894,7 @@
     {
      "group": "secondary",
      "trigger": "gunner7",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226679,7 +229907,7 @@
     {
      "group": "secondary",
      "trigger": "gunner7",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226692,7 +229920,7 @@
     {
      "group": "secondary",
      "trigger": "gunner7",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226705,7 +229933,7 @@
     {
      "group": "secondary",
      "trigger": "gunner7",
-     "blk": "gamedata/Weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/28mm_75_mk_1_chicago_piano_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226718,7 +229946,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner8",
-     "blk": "gamedata/Weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226733,7 +229961,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner9",
-     "blk": "gamedata/Weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226748,7 +229976,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner10",
-     "blk": "gamedata/Weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -226763,7 +229991,7 @@
     {
      "group": "machinegun",
      "trigger": "gunner11",
-     "blk": "gamedata/Weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
      "guidance": "",
      "semiActive": false,
      "fixedMount": false,
@@ -227444,7 +230672,7 @@
      "trigger": "gunner1",
      "blk": "gamedata/weapons/navalModels_weapons/rocket_mk13_ai_naval_rocket_launcher.blk",
      "guidance": "saclos/radar",
-     "semiActive": false,
+     "semiActive": true,
      "fixedMount": false,
      "cone": "1",
      "containers": [
@@ -228570,6 +231798,165 @@
     }
    ]
   },
+  "us_mark6": {
+   "nation": "USA",
+   "rank": 4,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "25mm_mk38_universal",
+      "25mm_mk38_naval_he",
+      "25mm_mk38_naval_apds",
+      "25mm_mk38_naval_apdsfs"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/25mm_87_mark_38_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "25mm_mk38_universal",
+      "25mm_mk38_naval_he",
+      "25mm_mk38_naval_apds",
+      "25mm_mk38_naval_apdsfs"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/12_7mm_m2_browning_naval_user_machinegun.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "12mm_usa_M2HB_universal",
+      "12mm_usa_M2HB_AP_navy",
+      "12mm_usa_M2HB_APIT_navy"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner3",
+     "blk": "gamedata/weapons/navalModels_weapons/12_7mm_m2_browning_naval_user_machinegun.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "12mm_usa_M2HB_universal",
+      "12mm_usa_M2HB_AP_navy",
+      "12mm_usa_M2HB_APIT_navy"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner4",
+     "blk": "gamedata/weapons/navalModels_weapons/12_7mm_m2_browning_naval_user_machinegun.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "12mm_usa_M2HB_universal",
+      "12mm_usa_M2HB_AP_navy",
+      "12mm_usa_M2HB_APIT_navy"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner5",
+     "blk": "gamedata/weapons/navalModels_weapons/12_7mm_m2_browning_naval_user_machinegun.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "12mm_usa_M2HB_universal",
+      "12mm_usa_M2HB_AP_navy",
+      "12mm_usa_M2HB_APIT_navy"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner6",
+     "blk": "gamedata/weapons/navalModels_weapons/12_7mm_m2_browning_naval_user_machinegun.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "12mm_usa_M2HB_universal",
+      "12mm_usa_M2HB_AP_navy",
+      "12mm_usa_M2HB_APIT_navy"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner7",
+     "blk": "gamedata/weapons/navalModels_weapons/12_7mm_m2_browning_naval_user_machinegun.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "12mm_usa_M2HB_universal",
+      "12mm_usa_M2HB_AP_navy",
+      "12mm_usa_M2HB_APIT_navy"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner8",
+     "blk": "gamedata/weapons/navalModels_weapons/12_7mm_m2_browning_naval_user_machinegun.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "12mm_usa_M2HB_universal",
+      "12mm_usa_M2HB_AP_navy",
+      "12mm_usa_M2HB_APIT_navy"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner9",
+     "blk": "gamedata/weapons/navalModels_weapons/12_7mm_m2_browning_naval_user_machinegun.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "12mm_usa_M2HB_universal",
+      "12mm_usa_M2HB_AP_navy",
+      "12mm_usa_M2HB_APIT_navy"
+     ]
+    }
+   ]
+  },
   "us_nasty_ptf": {
    "nation": "USA",
    "rank": 1,
@@ -228633,6 +232020,178 @@
       "40mm_bofors_l60_navy_universal",
       "40mm_bofors_l60_navy_ap",
       "40mm_bofors_l60_navy_he"
+     ]
+    }
+   ]
+  },
+  "us_pce_842_class": {
+   "nation": "USA",
+   "rank": 4,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "secondary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_3_50_mk10_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_navy_he",
+      "76mm_usa_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk1_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk1_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk1_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk1_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner3",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk1_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "primary",
+     "trigger": "gunner3",
+     "blk": "gamedata/weapons/navalModels_weapons/40mm_l60_bofors_mk1_twin_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "40mm_bofors_l60_navy_universal",
+      "40mm_bofors_l60_navy_ap",
+      "40mm_bofors_l60_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner4",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner5",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner6",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "machinegun",
+     "trigger": "gunner7",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
      ]
     }
    ]
@@ -229571,6 +233130,200 @@
     }
    ]
   },
+  "us_sub_cachalot": {
+   "nation": "USA",
+   "rank": 3,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_3_50_mk10_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_navy_he",
+      "76mm_usa_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/12_7mm_m2_browning_naval_user_machinegun.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "12mm_usa_M2HB_universal",
+      "12mm_usa_M2HB_AP_navy",
+      "12mm_usa_M2HB_APIT_navy"
+     ]
+    }
+   ]
+  },
+  "us_sub_dolphin": {
+   "nation": "USA",
+   "rank": 5,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/102mm_50_4inch_mk9_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "102mm_usa_navy_mk15_nose_fuze",
+      "102mm_usa_navy_mk16_special_common",
+      "102mm_usa_navy_mk15_base_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/12_7mm_m2_browning_naval_user_machinegun.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "12mm_usa_M2HB_universal",
+      "12mm_usa_M2HB_AP_navy",
+      "12mm_usa_M2HB_APIT_navy"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/12_7mm_m2_browning_naval_user_machinegun.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "12mm_usa_M2HB_universal",
+      "12mm_usa_M2HB_AP_navy",
+      "12mm_usa_M2HB_APIT_navy"
+     ]
+    }
+   ]
+  },
+  "us_sub_plunger": {
+   "nation": "USA",
+   "rank": 4,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/102mm_45_4in_bl_mark9_10_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "102mm_uk_mkxvi_navy_HE",
+      "102mm_uk_mkxvi_navy_SAP",
+      "102mm_uk_mkxvi_navy_shrapnel",
+      "102mm_uk_mkxvi_navy_he_dist_fuse"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner2",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner3",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    }
+   ]
+  },
+  "us_sub_porpoise": {
+   "nation": "USA",
+   "rank": 4,
+   "aiOnly": false,
+   "groups": [
+    {
+     "group": "primary",
+     "trigger": "gunner0",
+     "blk": "gamedata/weapons/navalModels_weapons/76mm_3_50_mk10_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "1",
+     "containers": [
+      "",
+      "76mm_usa_navy_he",
+      "76mm_usa_navy_AP",
+      "76mm_usa_AA_radio_fuze"
+     ]
+    },
+    {
+     "group": "secondary",
+     "trigger": "gunner1",
+     "blk": "gamedata/weapons/navalModels_weapons/20mm_oerlikon_mk2_single_naval_user_cannon.blk",
+     "guidance": "",
+     "semiActive": false,
+     "fixedMount": false,
+     "cone": "",
+     "containers": [
+      "",
+      "20mm_oerlikon_universal",
+      "20mm_oerlikon_navy_ap",
+      "20mm_oerlikon_navy_he"
+     ]
+    }
+   ]
+  },
   "us_tucumcari_pgh2": {
    "nation": "USA",
    "rank": 4,
@@ -229717,7 +233470,7 @@
    "blk": "gamedata/weapons/navalModels_weapons/rocket_mk13_naval_rocket_launcher.blk",
    "container": "343mm_usa_rim24a_rocket_naval",
    "guidance": "saclos",
-   "semiActive": false,
+   "semiActive": true,
    "isAam": false,
    "caliber": 343,
    "mass": 580,
@@ -229750,7 +233503,7 @@
    "blk": "gamedata/weapons/navalModels_weapons/rocket_mk13_naval_rocket_launcher.blk",
    "container": "343mm_usa_rim66c_rocket_naval",
    "guidance": "radar",
-   "semiActive": false,
+   "semiActive": true,
    "isAam": false,
    "caliber": 343,
    "mass": 580,
@@ -229768,8 +233521,8 @@
    "guidance": "optical",
    "semiActive": false,
    "isAam": true,
-   "caliber": 180,
-   "mass": 155,
+   "caliber": 343,
+   "mass": 708,
    "ships": [
     "us_destroyer_halsey"
    ]
@@ -229832,7 +233585,7 @@
    "blk": "gamedata/weapons/navalModels_weapons/rocket_3c90_uragan_naval_rocket_launcher.blk",
    "container": "400mm_ussr_9m38_rocket_naval",
    "guidance": "radar",
-   "semiActive": false,
+   "semiActive": true,
    "isAam": true,
    "caliber": 400,
    "mass": 690,
@@ -229858,7 +233611,7 @@
    "blk": "gamedata/weapons/navalModels_weapons/rocket_3c90_uragan_naval_rocket_launcher.blk",
    "container": "",
    "guidance": "radar",
-   "semiActive": false,
+   "semiActive": true,
    "isAam": true,
    "caliber": 400,
    "mass": 690,
@@ -229967,7 +233720,7 @@
    "blk": "gamedata/weapons/navalModels_weapons/rocket_mk13_ai_naval_rocket_launcher.blk",
    "container": "",
    "guidance": "radar",
-   "semiActive": false,
+   "semiActive": true,
    "isAam": false,
    "caliber": 343,
    "mass": 580,
@@ -229981,7 +233734,7 @@
    "blk": "gamedata/weapons/navalModels_weapons/rocket_mk13_naval_rocket_launcher.blk",
    "container": "",
    "guidance": "radar",
-   "semiActive": false,
+   "semiActive": true,
    "isAam": false,
    "caliber": 343,
    "mass": 580,
@@ -230053,8 +233806,8 @@
    "guidance": "optical",
    "semiActive": false,
    "isAam": true,
-   "caliber": 180,
-   "mass": 155,
+   "caliber": 343,
+   "mass": 708,
    "ships": [
     "us_destroyer_halsey"
    ]

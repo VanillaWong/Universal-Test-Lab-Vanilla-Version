@@ -50,6 +50,16 @@
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/ch_gb6a_cluster.blk",
+    "display": "ch gb6a cluster",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/ch_gb6a_penetration.blk",
+    "display": "ch gb6a penetration",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/ch_kd_88_missile_ir.blk",
     "display": "ch kd 88 missile ir",
     "kind": "rocket"
@@ -235,8 +245,28 @@
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/cn_ld10_ejection.blk",
+    "display": "cn ld10 ejection",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/cn_ld8.blk",
+    "display": "cn ld8",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/cn_pf10.blk",
     "display": "cn pf10",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/cn_pl10.blk",
+    "display": "cn pl10",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/cn_pl10_default.blk",
+    "display": "cn pl10 default",
     "kind": "rocket"
   },
   {
@@ -255,6 +285,11 @@
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/cn_pl12_ejection.blk",
+    "display": "cn pl12 ejection",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/cn_pl12a.blk",
     "display": "cn pl12a",
     "kind": "rocket"
@@ -262,6 +297,16 @@
   {
     "blk": "gamedata/weapons/rocketguns/cn_pl12a_default.blk",
     "display": "cn pl12a default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/cn_pl12a_ejection.blk",
+    "display": "cn pl12a ejection",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/cn_pl12a_ejection_default.blk",
+    "display": "cn pl12a ejection default",
     "kind": "rocket"
   },
   {
@@ -457,6 +502,16 @@
   {
     "blk": "gamedata/weapons/rocketguns/countermeasure_split_launcher_jet_with_chaff.blk",
     "display": "countermeasure split launcher jet with chaff",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/de_aim2000_iris_t.blk",
+    "display": "de aim2000 iris t",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/de_aim2000_iris_t_default.blk",
+    "display": "de aim2000 iris t default",
     "kind": "rocket"
   },
   {
@@ -750,6 +805,26 @@
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/fr_mica_em_ejection.blk",
+    "display": "fr mica em ejection",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/fr_mica_ir.blk",
+    "display": "fr mica ir",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/fr_mica_ir_default.blk",
+    "display": "fr mica ir default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/fr_mica_ir_ejection.blk",
+    "display": "fr mica ir ejection",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/fr_mm_38_exocet.blk",
     "display": "fr mm 38 exocet",
     "kind": "rocket"
@@ -905,8 +980,38 @@
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/il_derby_ejection.blk",
+    "display": "il derby ejection",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/il_gatr.blk",
     "display": "il gatr",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/il_python_3.blk",
+    "display": "il python 3",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/il_python_3_default.blk",
+    "display": "il python 3 default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/il_python_4.blk",
+    "display": "il python 4",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/il_python_5.blk",
+    "display": "il python 5",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/il_python_5_default.blk",
+    "display": "il python 5 default",
     "kind": "rocket"
   },
   {
@@ -945,13 +1050,33 @@
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/ir_bina.blk",
+    "display": "ir bina",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/ir_fadak_1.blk",
+    "display": "ir fadak 1",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/ir_fakour_90.blk",
     "display": "ir fakour 90",
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/ir_kosar.blk",
+    "display": "ir kosar",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/ir_sedjil.blk",
     "display": "ir sedjil",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/ir_shafagh.blk",
+    "display": "ir shafagh",
     "kind": "rocket"
   },
   {
@@ -1002,6 +1127,11 @@
   {
     "blk": "gamedata/weapons/rocketguns/jp_aam4_default.blk",
     "display": "jp aam4 default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/jp_aam4_ejection.blk",
+    "display": "jp aam4 ejection",
     "kind": "rocket"
   },
   {
@@ -1525,6 +1655,16 @@
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/su_kh_59mk2.blk",
+    "display": "su kh 59mk2",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/su_kh_59mk2_cluster.blk",
+    "display": "su kh 59mk2 cluster",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/su_kh_59mke.blk",
     "display": "su kh 59mke",
     "kind": "rocket"
@@ -1532,6 +1672,16 @@
   {
     "blk": "gamedata/weapons/rocketguns/su_kh_66.blk",
     "display": "su kh 66",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/su_kh_69.blk",
+    "display": "su kh 69",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/su_kh_69_cluster.blk",
+    "display": "su kh 69 cluster",
     "kind": "rocket"
   },
   {
@@ -1795,6 +1945,26 @@
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/su_r_74m.blk",
+    "display": "su r 74m",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/su_r_74m_default.blk",
+    "display": "su r 74m default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/su_r_74m2.blk",
+    "display": "su r 74m2",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/su_r_74m2_default.blk",
+    "display": "su r 74m2 default",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/su_r_77.blk",
     "display": "su r 77",
     "kind": "rocket"
@@ -1872,6 +2042,16 @@
   {
     "blk": "gamedata/weapons/rocketguns/su_rvv_ae_default.blk",
     "display": "su rvv ae default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/su_rvv_md.blk",
+    "display": "su rvv md",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/su_rvv_md2.blk",
+    "display": "su rvv md2",
     "kind": "rocket"
   },
   {
@@ -2155,6 +2335,16 @@
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/swd_rb98.blk",
+    "display": "swd rb98",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/swd_rb98_default.blk",
+    "display": "swd rb98 default",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/swd_rb99.blk",
     "display": "swd rb99",
     "kind": "rocket"
@@ -2315,6 +2505,16 @@
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/uk_aim132_asraam.blk",
+    "display": "uk aim132 asraam",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/uk_aim132_asraam_default.blk",
+    "display": "uk aim132 asraam default",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/uk_alarm.blk",
     "display": "uk alarm",
     "kind": "rocket"
@@ -2457,6 +2657,16 @@
   {
     "blk": "gamedata/weapons/rocketguns/uk_skyflash_aim_7_dogfight_tornado_default.blk",
     "display": "uk skyflash aim 7 dogfight tornado default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/uk_skyflash_aim_7_dogfight_tornado_ejection.blk",
+    "display": "uk skyflash aim 7 dogfight tornado ejection",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/uk_skyflash_aim_7_dogfight_tornado_ejection_default.blk",
+    "display": "uk skyflash aim 7 dogfight tornado ejection default",
     "kind": "rocket"
   },
   {
@@ -2825,6 +3035,16 @@
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/us_aim_120a_ejection.blk",
+    "display": "us aim 120a ejection",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim_120a_ejection_default.blk",
+    "display": "us aim 120a ejection default",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/us_aim_120b.blk",
     "display": "us aim 120b",
     "kind": "rocket"
@@ -2845,6 +3065,21 @@
     "kind": "rocket"
   },
   {
+    "blk": "gamedata/weapons/rocketguns/us_aim_120b_ejection.blk",
+    "display": "us aim 120b ejection",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim_120b_ejection_default.blk",
+    "display": "us aim 120b ejection default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim_120b_ejection_default_switzerland.blk",
+    "display": "us aim 120b ejection default switzerland",
+    "kind": "rocket"
+  },
+  {
     "blk": "gamedata/weapons/rocketguns/us_aim_120b_switzerland.blk",
     "display": "us aim 120b switzerland",
     "kind": "rocket"
@@ -2862,6 +3097,21 @@
   {
     "blk": "gamedata/weapons/rocketguns/us_aim_120c_5_default_switzerland.blk",
     "display": "us aim 120c 5 default switzerland",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim_120c_5_ejection.blk",
+    "display": "us aim 120c 5 ejection",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim_120c_5_ejection_default.blk",
+    "display": "us aim 120c 5 ejection default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim_120c_5_ejection_default_switzerland.blk",
+    "display": "us aim 120c 5 ejection default switzerland",
     "kind": "rocket"
   },
   {
@@ -2887,6 +3137,16 @@
   {
     "blk": "gamedata/weapons/rocketguns/us_aim_120d_default.blk",
     "display": "us aim 120d default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim_120d_ejection.blk",
+    "display": "us aim 120d ejection",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim_120d_ejection_default.blk",
+    "display": "us aim 120d ejection default",
     "kind": "rocket"
   },
   {
@@ -3017,6 +3277,16 @@
   {
     "blk": "gamedata/weapons/rocketguns/us_aim7m_sparrow_f_15_default.blk",
     "display": "us aim7m sparrow f 15 default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim7m_sparrow_f_15_ejection.blk",
+    "display": "us aim7m sparrow f 15 ejection",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim7m_sparrow_f_15_ejection_default.blk",
+    "display": "us aim7m sparrow f 15 ejection default",
     "kind": "rocket"
   },
   {
@@ -3237,6 +3507,31 @@
   {
     "blk": "gamedata/weapons/rocketguns/us_aim9p4_sidewinder_default.blk",
     "display": "us aim9p4 sidewinder default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim9p5_sidewinder.blk",
+    "display": "us aim9p5 sidewinder",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim9p5_sidewinder_default.blk",
+    "display": "us aim9p5 sidewinder default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim9x_block_2_sidewinder.blk",
+    "display": "us aim9x block 2 sidewinder",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim9x_block_2_sidewinder_default.blk",
+    "display": "us aim9x block 2 sidewinder default",
+    "kind": "rocket"
+  },
+  {
+    "blk": "gamedata/weapons/rocketguns/us_aim9x_sidewinder.blk",
+    "display": "us aim9x sidewinder",
     "kind": "rocket"
   },
   {
@@ -3667,6 +3962,11 @@
   {
     "blk": "gamedata/weapons/cannongau_13a.blk",
     "display": "cannongau 13a",
+    "kind": "cannon"
+  },
+  {
+    "blk": "gamedata/weapons/cannongau_22a.blk",
+    "display": "cannongau 22a",
     "kind": "cannon"
   },
   {
@@ -4310,6 +4610,11 @@
     "kind": "cannon"
   },
   {
+    "blk": "gamedata/weapons/cannontype_4_23.blk",
+    "display": "cannontype 4 23",
+    "kind": "cannon"
+  },
+  {
     "blk": "gamedata/weapons/cannontype30_1.blk",
     "display": "cannontype30 1",
     "kind": "cannon"
@@ -4697,6 +5002,11 @@
   {
     "blk": "gamedata/weapons/gunfnbrowning_romania.blk",
     "display": "gunfnbrowning romania",
+    "kind": "cannon"
+  },
+  {
+    "blk": "gamedata/weapons/gunfnbrowning13_2.blk",
+    "display": "gunfnbrowning13 2",
     "kind": "cannon"
   },
   {

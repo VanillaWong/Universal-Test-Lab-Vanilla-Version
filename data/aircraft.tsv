@@ -346,6 +346,7 @@ f_16aj	F-16AJ Fighting Falcon	typeFighter	f_16aj_default	Japan	8	5420	Aircraft
 f_16am_block_15_mlu_belgium	F-16AM Block 15 MLU Fighting Falcon	typeFighter	f_16am_block_15_mlu_belgium_default	France	8	5420	Aircraft
 f_16am_block_20_mlu_netherlands	F-16AM Block 20 MLU Fighting Falcon	typeFighter	f_16am_block_20_mlu_netherlands_default	France	8	5420	Aircraft
 f_16am_block_20_mlu_norway	F-16AM Block 20 MLU Fighting Falcon	typeFighter	f_16am_block_20_mlu_norway_default	Sweden	8	5420	Aircraft
+f_16bm_indonesia	F-16BM Block 20 eMLU Fighting Falcon	typeFighter	f_16bm_indonesia_default	Japan	8	5420	Aircraft
 f_16c_block_40_barak_2	F-16C Block 40 Barak II	typeFighter	f_16c_block_40_barak_2_default	Israel	8	5420	Aircraft
 f_16c_block_50	F-16CM Block 50 Fighting Falcon	typeFighter	f_16c_block_50_default	USA	8	5420	Aircraft
 f_16c_block_50_missile_test	F-16CM Block 50 Fighting Falcon	typeFighter	f_16c_block_50_default	Other	0	5420	Aircraft
@@ -360,9 +361,18 @@ f_222_2	F.222.2	typeBomber	f_222_50kg_gammn	France	1	0	Aircraft
 f_2a	F-2A Viper Zero	typeFighter	f_2a_default	Japan	8	5900	Aircraft
 f_2a_adtw	F-2A ADTW Viper Zero	typeFighter	f_2a_adtw_default	Japan	8	5900	Aircraft
 f_2a_killstreak	F-2A Viper Zero	typeFighter	f_2a_killstreak_default	Other	0	5900	Aircraft
+f_35a	F-35A	typeFighter	f_35a_default	USA	9	8160	Aircraft
+f_35a_finland	F-35A	typeFighter	f_35a_default	Sweden	9	8160	Aircraft
+f_35a_germany	F-35A	typeFighter	f_35a_default	Germany	9	8160	Aircraft
+f_35a_italy	F-35A	typeFighter	f_35a_default	Italy	9	8160	Aircraft
+f_35a_japan	F-35A	typeFighter	f_35a_default	Japan	9	8160	Aircraft
+f_35a_netherlands	F-35A	typeFighter	f_35a_default	France	9	8160	Aircraft
+f_35a_raaf	F-35A	typeFighter	f_35a_default	Great Britain	9	8160	Aircraft
+f_35i_adir	F-35I Adir	typeFighter	f_35a_default	Israel	9	8160	Aircraft
 f_47n_25_re_china	F-47N-25-RE Thunderbolt	typeFighter	f_47n_25_re_china_default	China	3	1970	Aircraft
 f_4e_aup_greece	F-4E AUP Phantom II	typeFighter	f_4e_aup_greece_default	Israel	8	7257	Aircraft
 f_4e_event	F-4E Phantom II	typeFighter	f_4e_event_default	USA	7	7257	Aircraft
+f_4f_kws_lv_wtd61	F-4F KWS LV (ICE) Phantom II WTD61	typeFighter	f_4f_kws_lv_wtd61_default	Germany	8	7257	Aircraft
 f_6c_pakistan	F-6C	typeFighter	f_6c_pakistan_default	China	6	1600	Aircraft
 f_86em_greece	F-86E(M)	typeFighter	f_86em_greece_default	Israel	6	1300	Aircraft
 f1	Mitsubishi F-1	typeFighter	f1_default	Japan	6	4000	Aircraft
@@ -734,9 +744,11 @@ j_10c	J-10C Vigorous Dragon	typeFighter	j_10c_default	China	9	7000	Aircraft
 j_11	J-11 Responsive Dragon	typeFighter	j_11_default	China	8	8040	Aircraft
 j_11a	J-11A Responsive Dragon	typeFighter	j_11a_default	China	8	8040	Aircraft
 j_11b	J-11B Responsive Dragon	typeFighter	j_11b_default	China	8	8040	Aircraft
+j_15	J-15 Flying Shark	typeFighter	j_15_default	China	8	6500	Aircraft
 j_15t	J-15T Flying Shark	typeFighter	j_15t_default	China	9	6500	Aircraft
 j_16	J-16 Hidden Dragon	typeFighter	j_16_default	China	9	8040	Aircraft
 j_22m1a	J-22M1A	typeFighter	j_22m1a_default	USSR / Russia	6	7711	Aircraft
+j_35	J-35 Blue Shark	typeFighter	j_35_default	China	9	6500	Aircraft
 j_7_mk2	J-7II	typeFighter	j_7_mk2_default	China	6	2000	Aircraft
 j_7d	J-7D	typeFighter	j_7d_default	China	7	1600	Aircraft
 j_7e	J-7E	typeFighter	j_7e_default	China	7	2000	Aircraft
@@ -1012,8 +1024,10 @@ mig_29_9_12_sniper	MiG-29 Sniper	typeFighter	mig_29_9_12_sniper_r60mk_default	It
 mig_29_9_12b_hungary	MiG-29 (9-12B)	typeFighter	mig_29_9_12_germany_default	Italy	8	3200	Aircraft
 mig_29_9_12g	MiG-29 (9-12G)	typeFighter	mig_29_9_12g_default	Germany	8	3200	Aircraft
 mig_29_9_13	MiG-29 (9-13)	typeFighter	mig_29_9_13_default	USSR / Russia	8	3200	Aircraft
+mig_29k_india	MiG-29K	typeFighter	mig_29k_india_default	Great Britain	8	4500	Aircraft
 mig_29kr_9_41r	MiG-29KR (9-41R)	typeFighter	mig_29kr_9_41r_default	USSR / Russia	8	4500	Aircraft
 mig_29m_9_15	MiG-29M (9-15)	typeFighter	mig_29m_9_15_default	USSR / Russia	8	4500	Aircraft
+mig_29m2_egypt	MiG-29M2	typeFighter	mig_29m2_egypt_default	USSR / Russia	8	6500	Aircraft
 mig_29n	MiG-29N (9-12SD)	typeFighter	mig_29n_default	Japan	8	3200	Aircraft
 mig_29smt_9_19	MiG-29SMT (9-19)	typeFighter	mig_29smt_9_19_default	USSR / Russia	8	4500	Aircraft
 mig_29smt_9_19_killstreak	MiG-29SMT (9-19)	typeFighter	mig_29smt_9_19_killstreak_default	Other	0	4500	Aircraft
@@ -1060,6 +1074,7 @@ mirage_2000_5eg_mk2_greece	Mirage 2000-5EG	typeFighter	mirage_2000_5eg_mk2_greec
 mirage_2000_5ei	Mirage 2000-5Ei	typeFighter	mirage_2000_5ei_default	China	8	6200	Aircraft
 mirage_2000_5f	Mirage 2000-5F	typeFighter	mirage_2000_5f_default	France	8	6200	Aircraft
 mirage_2000_5f_missile_test	Mirage 2000-5F	typeFighter	mirage_2000_5f_4x_mica_em_2x_r_550_magic_2_default	Other	0	6200	Aircraft
+mirage_2000_9ead_uae	Mirage 2000-9EAD	typeFighter	mirage_2000_9ead_uae_default	France	8	6200	Aircraft
 mirage_2000c_s4	Mirage 2000C-S4	typeFighter	mirage_2000c_s4_default	France	8	6200	Aircraft
 mirage_2000c_s5	Mirage 2000C-S5	typeFighter	mirage_2000c_s5_default	France	8	6200	Aircraft
 mirage_2000d_r1	Mirage 2000D-R1	typeFighter	mirage_2000d_r1_default	France	8	6300	Aircraft
@@ -1118,6 +1133,7 @@ osprey_mk4	Osprey Mk IV	typeFighter	osprey_mk4_default	Great Britain	1	0	Aircraf
 p_108a_serie2	P.108A serie 2	typeStormovik	default	Italy	1	0	Aircraft
 p_108b_serie1	P.108B serie 1	typeBomber	p_108b_34x50kg_t	Italy	3	0	Aircraft
 p_108b_serie2	P.108B serie 2	typeBomber	p_108b_34x50kg_t	Italy	3	0	Aircraft
+p_35a	P-35A	typeFighter	p_35a_default	USA	2	0	Aircraft
 p1y1_mod11	P1Y1 mod. 11 "Ginga"	typeBomber	P1Y1_default	Japan	3	0	Aircraft
 p1y1_mod11_china	P1Y1 mod. 11 "Ginga"	typeBomber	P1Y1_default	China	2	0	Aircraft
 p-26a_33	P-26A-33 Peashooter	typeFighter	P-26A_1933_default	USA	1	0	Aircraft
@@ -1240,6 +1256,7 @@ q_5a	Q-5A	typeFighter	q_5a_default	China	6	2000	Aircraft
 q_5d	Q-5D	typeFighter	q_5d_default	China	6	2000	Aircraft
 q_5l	Q-5L	typeFighter	q_5l_default	China	7	2000	Aircraft
 quing_6	Qing-6	typeBomber	quing_6_fab250	China	4	4400	Aircraft
+r_38_belgium	R-38	typeFighter	r_38_belgium_default	France	2	0	Aircraft
 r2y2_kai	R2Y2 Keiun-Kai V3	typeFighter	r2y2_default	Japan	5	0	Aircraft
 r2y2_v1	R2Y2 Keiun-Kai V1	typeFighter	r2y2_default	Japan	5	0	Aircraft
 r2y2_v2	R2Y2 Keiun-Kai V2	typeFighter	r2y2_default	Japan	5	0	Aircraft
@@ -1375,7 +1392,8 @@ so_4050_vautour_2n_iaf	Vautour IIN 'Classique' (V2N)	typeBomber	so_4050_vautour_
 so_4050_vautour_2n_late	S.O.4050 Vautour IIN 'Monobloc' (V2-1N)	typeFighter	so_4050_vautour_2n_late_default	France	5	4400	Aircraft
 so_8000_narval	S.O.8000 Narval	typeFighter	so_8000_narval_default	France	4	0	Aircraft
 soc_1	SOC-1 Seagull	typeBomber	soc_1_default	USA	1	0	Aircraft
-spad_13	SPAD S.XIII	typeFighter	spad_13_default	Great Britain	1	0	Aircraft
+spad_13	SPAD S.XIII	typeFighter	spad_13_default	France	1	0	Aircraft
+spad_13_event	SPAD S.XIII	typeFighter	spad_13_default	Great Britain	1	0	Aircraft
 spitfire_f22	Spitfire F Mk 22	typeFighter	default	Great Britain	4	700	Aircraft
 spitfire_f24	Spitfire F Mk 24	typeFighter	default	Great Britain	4	700	Aircraft
 spitfire_fr_mk14e	Prendergast's Spitfire FR Mk XIVe	typeFighter	default	Great Britain	4	0	Aircraft
@@ -1418,6 +1436,7 @@ su_22m3	Su-22M3	typeFighter	su_22m3_default	USSR / Russia	7	4155	Aircraft
 su_22m3_hungary	Su-22M3	typeFighter	su_22m3_default	Italy	7	4155	Aircraft
 su_22m4	Su-22M4	typeFighter	su_22m4_default	Germany	7	4160	Aircraft
 su_22m4_de_wtd61	Su-22M4 WTD61	typeFighter	su_22m4_de_wtd61_default	Germany	7	4160	Aircraft
+su_22m4_iriaf	Su-22M4	typeFighter	su_22m4_iriaf_default	USSR / Russia	7	4160	Aircraft
 su_22um3k	Su-22UM3K	typeFighter	su_22um3k_default	Germany	7	4100	Aircraft
 su_24m	Su-24M	typeFighter	su_24m_default	USSR / Russia	7	8000	Aircraft
 su_24m_china_killstreak	Su-24M	typeFighter	su_24m_default	Other	0	8000	Aircraft
@@ -1437,6 +1456,7 @@ su_30sm	Su-30SM	typeFighter	su_30sm_default	USSR / Russia	9	8040	Aircraft
 su_30sm2	Su-30SM2	typeFighter	su_30sm2_default	USSR / Russia	9	8040	Aircraft
 su_33	Su-33	typeFighter	su_33_default	USSR / Russia	8	8040	Aircraft
 su_34	Su-34	typeFighter	su_34_default	USSR / Russia	8	8040	Aircraft
+su_35s	Su-35S	typeFighter	su_35s_default	USSR / Russia	9	8040	Aircraft
 su_6_single	Su-6	typeStormovik	su_6_single_default	USSR / Russia	4	517	Aircraft
 su-11	Su-11	typeFighter	su_11_default	USSR / Russia	5	0	Aircraft
 su-2_m82	Su-2 (M-82)	typeStormovik	su-2_m82_default	USSR / Russia	1	1245	Aircraft

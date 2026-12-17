@@ -3224,6 +3224,112 @@
     },
     "beltTypeLimit": 1
   },
+  "uk_challenger_2_megatron_sm": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/120mm_L30A1_user_cannon.blk",
+        "nativeAmmo": 49
+      },
+      
+      {"trigger": "gunner1",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_L94A1_user_machinegun.blk",
+        "nativeAmmo": 2000
+      },
+      
+      {"trigger": "gunner2",
+        "blk": "gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun.blk",
+        "nativeAmmo": 1000
+      },
+      
+      {"trigger": "gunner3",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 0
+      },
+      
+      {"trigger": "gunner4",
+        "blk": "gamedata/weapons/groundModels_weapons/66mm_modern_uk_smoke_grenade_launcher.blk",
+        "nativeAmmo": 10
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "120mm_britain_Smoke",
+        "calibre": 120,
+        "rounds": 
+        [
+          {"bulletName": "120mm_smoke_l34",
+            "display": "120 mm Smoke L34",
+            "kind": "Smoke",
+            "mass": 17.1,
+            "speed": 670,
+            "explosive": 0.05,
+            "caliber": 0.12,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "120mm_britain_L37A7_HESH",
+        "calibre": 120,
+        "rounds": 
+        [
+          {"bulletName": "120mm_l37a7",
+            "display": "120 mm L37A7",
+            "kind": "HESH",
+            "mass": 17.34,
+            "speed": 670,
+            "explosive": 4.08,
+            "caliber": 0.12,
+            "penetration": 8
+          }
+        ]
+      },
+      
+      {"name": "120mm_britain_L26_APDSFS",
+        "calibre": 120,
+        "rounds": 
+        [
+          {"bulletName": "120mm_l26",
+            "display": "120 mm L26",
+            "kind": "APFSDS",
+            "mass": 4.3,
+            "speed": 1650,
+            "explosive": 0,
+            "caliber": 0.12,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "120mm_britain_L27_APDSFS",
+        "calibre": 120,
+        "rounds": 
+        [
+          {"bulletName": "120mm_l27a1",
+            "display": "120 mm L27A1",
+            "kind": "APFSDS",
+            "mass": 4.3,
+            "speed": 1650,
+            "explosive": 0,
+            "caliber": 0.12,
+            "penetration": 0
+          }
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {"7": 2000,
+      "12": 100
+    },
+    "beltTypeLimit": 1
+  },
   "us_halftrack_m16": 
   {"weapons": 
     [
@@ -3612,7 +3718,7 @@
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/105mm_Bofors_Ikv_user_cannon.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/105mm_Bofors_ikv_user_cannon.blk",
         "nativeAmmo": 40
       },
       
@@ -4147,7 +4253,7 @@
       },
       
       {"trigger": "gunner2",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_PKT_user_machinegun.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_PKTM_user_machinegun.blk",
         "nativeAmmo": 2000
       },
       
@@ -4910,6 +5016,39 @@
     },
     "beltSizes": 
     {"14": 150
+    },
+    "beltTypeLimit": 1
+  },
+  "jp_mmpm": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 1
+      },
+      
+      {"trigger": "gunner1",
+        "blk": "gamedata/weapons/groundModels_weapons/140mm_mpm_mr_rocket_launchr_user_cannon.blk",
+        "nativeAmmo": 6
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "140mm_mpm_mr",
+        "calibre": 140,
+        "rounds": 
+        [
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {
     },
     "beltTypeLimit": 1
   },
@@ -5749,12 +5888,117 @@
     ],
     "beltOptions": 
     [
+      {"name": "7_92mm_BESA_universal",
+        "calibre": 7,
+        "rounds": 
+        [
+          {"bulletName": "ap_ball",
+            "display": "Ap Ball",
+            "kind": "AP",
+            "mass": 0.011,
+            "speed": 783,
+            "explosive": 0,
+            "caliber": 0.00792,
+            "penetration": 13
+          }
+        ]
+      }
     ],
     "rackRounds": 
     {
     },
     "beltSizes": 
     {"7": 225
+    },
+    "beltTypeLimit": 1
+  },
+  "it_c1_ariete_hitfact_mk2": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/120mm_OTO_Leonardo_120_45_user_cannon.blk",
+        "nativeAmmo": 39
+      },
+      
+      {"trigger": "gunner1",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_Beretta_MG42_59_user_machinegun.blk",
+        "nativeAmmo": 2000
+      },
+      
+      {"trigger": "gunner2",
+        "blk": "gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun_for_400.blk",
+        "nativeAmmo": 400
+      },
+      
+      {"trigger": "gunner4",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 0
+      },
+      
+      {"trigger": "gunner5",
+        "blk": "gamedata/weapons/groundModels_weapons/80mm_galix_smoke_grenade_launcher.blk",
+        "nativeAmmo": 8
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "NATO_APDS_FS",
+        "calibre": 120,
+        "rounds": 
+        [
+          {"bulletName": "120mm_m322",
+            "display": "120 mm M322",
+            "kind": "APFSDS",
+            "mass": 5.6,
+            "speed": 1705,
+            "explosive": 0,
+            "caliber": 0.12,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "120mm_NATO_HE_FS",
+        "calibre": 120,
+        "rounds": 
+        [
+          {"bulletName": "120mm_f1_he",
+            "display": "120 mm F1 He",
+            "kind": "HE-FRAG",
+            "mass": 16.8,
+            "speed": 1050,
+            "explosive": 3,
+            "caliber": 0.12,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "120mm_DM53_APDS_FS",
+        "calibre": 120,
+        "rounds": 
+        [
+          {"bulletName": "120mm_dm53",
+            "display": "120 mm Dm53",
+            "kind": "APFSDS",
+            "mass": 5,
+            "speed": 1670,
+            "explosive": 0,
+            "caliber": 0.12,
+            "penetration": 0
+          }
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {"7": 200,
+      "12": 400
     },
     "beltTypeLimit": 1
   },
@@ -6063,105 +6307,6 @@
     },
     "beltSizes": 
     {"7": 200
-    },
-    "beltTypeLimit": 1
-  },
-  "uk_challenger_2_bn": 
-  {"weapons": 
-    [
-      {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/120mm_L30A1_2e_user_cannon.blk",
-        "nativeAmmo": 50
-      },
-      
-      {"trigger": "gunner1",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_L94A1_user_machinegun.blk",
-        "nativeAmmo": 4000
-      },
-      
-      {"trigger": "gunner2",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_L37A2_user_machinegun.blk",
-        "nativeAmmo": 1700
-      },
-      
-      {"trigger": "gunner3",
-        "blk": "gamedata/weapons/dummy_weapon.blk",
-        "nativeAmmo": 0
-      },
-      
-      {"trigger": "gunner5",
-        "blk": "gamedata/weapons/dummy_weapon.blk",
-        "nativeAmmo": 1
-      },
-      
-      {"trigger": "gunner6",
-        "blk": "gamedata/weapons/dummy_weapon.blk",
-        "nativeAmmo": 1
-      },
-      
-      {"trigger": "gunner4",
-        "blk": "gamedata/weapons/groundModels_weapons/66mm_modern_uk_smoke_grenade_launcher.blk",
-        "nativeAmmo": 20
-      }
-    ],
-    "missiles": 
-    [
-    ],
-    "beltOptions": 
-    [
-      {"name": "120mm_britain_Smoke",
-        "calibre": 120,
-        "rounds": 
-        [
-          {"bulletName": "120mm_smoke_l34",
-            "display": "120 mm Smoke L34",
-            "kind": "Smoke",
-            "mass": 17.1,
-            "speed": 670,
-            "explosive": 0.05,
-            "caliber": 0.12,
-            "penetration": 0
-          }
-        ]
-      },
-      
-      {"name": "120mm_britain_L37A7_HESH",
-        "calibre": 120,
-        "rounds": 
-        [
-          {"bulletName": "120mm_l37a7",
-            "display": "120 mm L37A7",
-            "kind": "HESH",
-            "mass": 17.34,
-            "speed": 670,
-            "explosive": 4.08,
-            "caliber": 0.12,
-            "penetration": 8
-          }
-        ]
-      },
-      
-      {"name": "120mm_britain_L27_APDSFS",
-        "calibre": 120,
-        "rounds": 
-        [
-          {"bulletName": "120mm_l27a1",
-            "display": "120 mm L27A1",
-            "kind": "APFSDS",
-            "mass": 4.3,
-            "speed": 1650,
-            "explosive": 0,
-            "caliber": 0.12,
-            "penetration": 0
-          }
-        ]
-      }
-    ],
-    "rackRounds": 
-    {
-    },
-    "beltSizes": 
-    {"7": 2000
     },
     "beltTypeLimit": 1
   },
@@ -6989,6 +7134,21 @@
     ],
     "beltOptions": 
     [
+      {"name": "7_62mm_DT_API",
+        "calibre": 7,
+        "rounds": 
+        [
+          {"bulletName": "ap_i_t_ball",
+            "display": "Ap I T Ball",
+            "kind": "AP",
+            "mass": 0.0091,
+            "speed": 865,
+            "explosive": 0,
+            "caliber": 0.00762,
+            "penetration": 9
+          }
+        ]
+      }
     ],
     "rackRounds": 
     {
@@ -12723,7 +12883,7 @@
       },
       
       {"trigger": "gunner1",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_PKT_user_machinegun.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_PKTM_user_machinegun.blk",
         "nativeAmmo": 2000
       },
       
@@ -15455,7 +15615,7 @@
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/Weapons/groundModels_weapons/920mm_9k720_m_rocket_launcher.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/920mm_9k720_m_rocket_launcher.blk",
         "nativeAmmo": 2
       }
     ],
@@ -15554,17 +15714,12 @@
     },
     "beltTypeLimit": 1
   },
-  "ussr_t_70_1942": 
+  "ussr_btr_152d": 
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/45mm_20K_user_cannon.blk",
-        "nativeAmmo": 90
-      },
-      
-      {"trigger": "gunner1",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_DT_user_machinegun.blk",
-        "nativeAmmo": 945
+        "blk": "gamedata/weapons/groundModels_weapons/14_5mm_KPVT_BTR_152_user_machinegun.blk",
+        "nativeAmmo": 2400
       }
     ],
     "missiles": 
@@ -15572,35 +15727,33 @@
     ],
     "beltOptions": 
     [
-      {"name": "45mm_ussr_AP_1942",
-        "calibre": 45,
+      {"name": "14mm_ussr_KPVT_universal",
+        "calibre": 14,
         "rounds": 
         [
-          {"bulletName": "45mm_br_243sp",
-            "display": "45 mm Br 243Sp",
+          {"bulletName": "14mm_api",
+            "display": "14 mm Api",
             "kind": "AP",
-            "mass": 1.43,
-            "speed": 757,
+            "mass": 0.064,
+            "speed": 990,
             "explosive": 0,
-            "caliber": 0.045,
+            "caliber": 0.0145,
             "penetration": 0
           }
         ]
       },
       
-      {"name": "45mm_ussr_APCR",
-        "calibre": 45,
+      {"name": "14mm_ussr_KPVT_API",
+        "calibre": 14,
         "rounds": 
         [
-          {"bulletName": "45mm_br_243p",
-            "display": "45 mm Br 243P",
-            "kind": "AP",
-            "mass": 0.85,
-            "speed": 985,
-            "explosive": 0,
-            "caliber": 0.045,
-            "penetration": 0
-          }
+        ]
+      },
+      
+      {"name": "14mm_ussr_KPVT_HEI",
+        "calibre": 14,
+        "rounds": 
+        [
         ]
       }
     ],
@@ -15608,7 +15761,7 @@
     {
     },
     "beltSizes": 
-    {"7": 63
+    {"14": 150
     },
     "beltTypeLimit": 1
   },
@@ -16162,6 +16315,64 @@
     },
     "beltTypeLimit": 1
   },
+  "ussr_t_70_1942": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/45mm_20K_user_cannon.blk",
+        "nativeAmmo": 90
+      },
+      
+      {"trigger": "gunner1",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_DT_user_machinegun.blk",
+        "nativeAmmo": 945
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "45mm_ussr_AP_1942",
+        "calibre": 45,
+        "rounds": 
+        [
+          {"bulletName": "45mm_br_243sp",
+            "display": "45 mm Br 243Sp",
+            "kind": "AP",
+            "mass": 1.43,
+            "speed": 757,
+            "explosive": 0,
+            "caliber": 0.045,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "45mm_ussr_APCR",
+        "calibre": 45,
+        "rounds": 
+        [
+          {"bulletName": "45mm_br_243p",
+            "display": "45 mm Br 243P",
+            "kind": "AP",
+            "mass": 0.85,
+            "speed": 985,
+            "explosive": 0,
+            "caliber": 0.045,
+            "penetration": 0
+          }
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {"7": 63
+    },
+    "beltTypeLimit": 1
+  },
   "ussr_is_2m_kit_4rank": 
   {"weapons": 
     [
@@ -16441,16 +16652,36 @@
     },
     "beltTypeLimit": 1
   },
-  "cn_tor_m1": 
+  "it_centauro_rgo_120": 
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/weapons/dummy_weapon.blk",
-        "nativeAmmo": 1
+        "blk": "gamedata/weapons/groundModels_weapons/120mm_OTO_Melara_120_45_MGS_user_cannon.blk",
+        "nativeAmmo": 33
       },
       
       {"trigger": "gunner1",
-        "blk": "gamedata/weapons/groundModels_weapons/239mm_9M331_user_cannon.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_M240_user_machinegun.blk",
+        "nativeAmmo": 4600
+      },
+      
+      {"trigger": "gunner2",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_Beretta_MG42_59_user_machinegun.blk",
+        "nativeAmmo": 2000
+      },
+      
+      {"trigger": "gunner3",
+        "blk": "gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun.blk",
+        "nativeAmmo": 1200
+      },
+      
+      {"trigger": "gunner4",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 0
+      },
+      
+      {"trigger": "gunner5",
+        "blk": "gamedata/weapons/groundModels_weapons/76mm_modern_germ_smoke_grenade_launcher.blk",
         "nativeAmmo": 8
       }
     ],
@@ -16459,10 +16690,51 @@
     ],
     "beltOptions": 
     [
-      {"name": "239mm_9m331_aam",
-        "calibre": 239,
+      {"name": "120mm_NATO_HE_FS",
+        "calibre": 120,
         "rounds": 
         [
+          {"bulletName": "120mm_f1_he",
+            "display": "120 mm F1 He",
+            "kind": "HE-FRAG",
+            "mass": 16.8,
+            "speed": 1050,
+            "explosive": 3,
+            "caliber": 0.12,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "120mm_NATO_APDS_FS",
+        "calibre": 120,
+        "rounds": 
+        [
+          {"bulletName": "120mm_dm33",
+            "display": "120 mm Dm33",
+            "kind": "APFSDS",
+            "mass": 4.3,
+            "speed": 1640,
+            "explosive": 0,
+            "caliber": 0.12,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "120mm_DM_APDS_FS",
+        "calibre": 120,
+        "rounds": 
+        [
+          {"bulletName": "120mm_m322",
+            "display": "120 mm M322",
+            "kind": "APFSDS",
+            "mass": 5.6,
+            "speed": 1705,
+            "explosive": 0,
+            "caliber": 0.12,
+            "penetration": 0
+          }
         ]
       }
     ],
@@ -16470,7 +16742,8 @@
     {
     },
     "beltSizes": 
-    {
+    {"7": 200,
+      "12": 100
     },
     "beltTypeLimit": 1
   },
@@ -19719,6 +19992,39 @@
     },
     "beltTypeLimit": 1
   },
+  "cn_tor_m1": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 1
+      },
+      
+      {"trigger": "gunner1",
+        "blk": "gamedata/weapons/groundModels_weapons/239mm_9M331_user_cannon.blk",
+        "nativeAmmo": 8
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "239mm_9m331_aam",
+        "calibre": 239,
+        "rounds": 
+        [
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {
+    },
+    "beltTypeLimit": 1
+  },
   "us_m8a1": 
   {"weapons": 
     [
@@ -20206,6 +20512,34 @@
             "caliber": 0.1,
             "penetration": 0
           }
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {
+    },
+    "beltTypeLimit": 1
+  },
+  "ussr_ai_tbm_9k72_elbrus": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/880mm_9k72_rocket_launcher.blk",
+        "nativeAmmo": 1
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "120mm_9m37m_aam",
+        "calibre": 120,
+        "rounds": 
+        [
         ]
       }
     ],
@@ -25849,7 +26183,7 @@
     [
       {"trigger": "gunner0",
         "blk": "gamedata/weapons/groundModels_weapons/90mm_90_53_mod41_user_cannon.blk",
-        "nativeAmmo": 30
+        "nativeAmmo": 42
       }
     ],
     "missiles": 
@@ -26386,6 +26720,46 @@
     },
     "beltSizes": 
     {"7": 63
+    },
+    "beltTypeLimit": 1
+  },
+  "ussr_zsu_37_2": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/37mm_2A11_user_cannon.blk",
+        "nativeAmmo": 540
+      },
+      
+      {"trigger": "gunner1",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 0
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "37mm_ussr_61K_HE",
+        "calibre": 37,
+        "rounds": 
+        [
+        ]
+      },
+      
+      {"name": "37mm_ussr_61K_AP",
+        "calibre": 37,
+        "rounds": 
+        [
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {"37": 270
     },
     "beltTypeLimit": 1
   },
@@ -29058,6 +29432,79 @@
     },
     "beltTypeLimit": 1
   },
+  "germ_leopard_1a3": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/105mm_L7A3_user_cannon.blk",
+        "nativeAmmo": 60
+      },
+      
+      {"trigger": "gunner1",
+        "blk": "gamedata/weapons/groundModels_weapons/7_92mm_MG3_user_machinegun.blk",
+        "nativeAmmo": 4000
+      },
+      
+      {"trigger": "gunner2",
+        "blk": "gamedata/weapons/groundModels_weapons/7_92mm_MG3_user_machinegun.blk",
+        "nativeAmmo": 2000
+      },
+      
+      {"trigger": "gunner3",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 0
+      },
+      
+      {"trigger": "gunner4",
+        "blk": "gamedata/weapons/groundModels_weapons/76mm_modern_germ_smoke_grenade_launcher.blk",
+        "nativeAmmo": 8
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "105mm_usa_HESH",
+        "calibre": 105,
+        "rounds": 
+        [
+          {"bulletName": "105mm_dm502",
+            "display": "105 mm Dm502",
+            "kind": "HESH",
+            "mass": 11.2,
+            "speed": 731.5,
+            "explosive": 2.99371,
+            "caliber": 0.105,
+            "penetration": 8
+          }
+        ]
+      },
+      
+      {"name": "105mm_usa_HEAT_FS",
+        "calibre": 105,
+        "rounds": 
+        [
+          {"bulletName": "105mm_dm12",
+            "display": "105 mm Dm12",
+            "kind": "HEAT-FS",
+            "mass": 10.5,
+            "speed": 1173.5,
+            "explosive": 0.97,
+            "caliber": 0.105,
+            "penetration": 400
+          }
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {"7": 200
+    },
+    "beltTypeLimit": 1
+  },
   "sw_charioteer_mk_7": 
   {"weapons": 
     [
@@ -31530,7 +31977,7 @@
             "display": "76 mm 1910 Shrapnel",
             "kind": "Shrapnel",
             "mass": 6.5,
-            "speed": 381,
+            "speed": 275,
             "explosive": 0.085,
             "caliber": 0.0762,
             "penetration": 0
@@ -32990,7 +33437,7 @@
       
       {"trigger": "gunner2",
         "blk": "gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun.blk",
-        "nativeAmmo": 2200
+        "nativeAmmo": 600
       },
       
       {"trigger": "gunner3",
@@ -33427,12 +33874,12 @@
     },
     "beltTypeLimit": 1
   },
-  "ussr_zis_12_94km_1945": 
+  "ussr_aero_nkl_26": 
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/25mm_72K_user_cannon.blk",
-        "nativeAmmo": 560
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_dt_aero_user_machinegun.blk",
+        "nativeAmmo": 693
       }
     ],
     "missiles": 
@@ -33440,27 +33887,14 @@
     ],
     "beltOptions": 
     [
-      {"name": "25mm_ussr_72K_HE",
-        "calibre": 25,
-        "rounds": 
-        [
-        ]
-      },
-      
-      {"name": "25mm_ussr_72K_AP",
-        "calibre": 25,
-        "rounds": 
-        [
-        ]
-      }
     ],
     "rackRounds": 
     {
     },
     "beltSizes": 
-    {"25": 7
+    {"7": 63
     },
-    "beltTypeLimit": 3
+    "beltTypeLimit": 1
   },
   "jp_type_94": 
   {"weapons": 
@@ -35065,6 +35499,28 @@
     },
     "beltSizes": 
     {"7": 150
+    },
+    "beltTypeLimit": 1
+  },
+  "ussr_ai_coastal_asm_3k60_bal": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/420mm_3k60_bal_rocket_launcher.blk",
+        "nativeAmmo": 8
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {
     },
     "beltTypeLimit": 1
   },
@@ -38860,17 +39316,17 @@
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/Weapons/groundModels_weapons/105mm_LRF_user_cannon.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/105mm_LRF_user_cannon.blk",
         "nativeAmmo": 32
       },
       
       {"trigger": "gunner1",
-        "blk": "gamedata/Weapons/groundModels_weapons/7_62mm_M73_user_machinegun.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_M73_user_machinegun.blk",
         "nativeAmmo": 6000
       },
       
       {"trigger": "gunner2",
-        "blk": "gamedata/Weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun.blk",
         "nativeAmmo": 1000
       },
       
@@ -41439,7 +41895,7 @@
       
       {"trigger": "gunner2",
         "blk": "gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun.blk",
-        "nativeAmmo": 2200
+        "nativeAmmo": 600
       },
       
       {"trigger": "gunner3",
@@ -41652,17 +42108,17 @@
     },
     "beltTypeLimit": 1
   },
-  "jp_type_95_ha_go": 
+  "jp_hiro_sha": 
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/37mm_type_94_user_cannon.blk",
-        "nativeAmmo": 119
+        "blk": "gamedata/weapons/groundModels_weapons/120mm_Schneider_Canet_1898_user_cannon.blk",
+        "nativeAmmo": 16
       },
       
       {"trigger": "gunner1",
         "blk": "gamedata/weapons/groundModels_weapons/7_7mm_Type_97_user_machinegun.blk",
-        "nativeAmmo": 3000
+        "nativeAmmo": 1960
       }
     ],
     "missiles": 
@@ -41670,8 +42126,24 @@
     ],
     "beltOptions": 
     [
-      {"name": "37mm_type_94_APHE",
-        "calibre": 37,
+      {"name": "120mm_jp_HE",
+        "calibre": 120,
+        "rounds": 
+        [
+          {"bulletName": "120mm_schneider_canet_he",
+            "display": "120 mm Schneider Canet He",
+            "kind": "HE-FRAG",
+            "mass": 20.4,
+            "speed": 580,
+            "explosive": 1.79,
+            "caliber": 0.12,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "120mm_jp_SAP",
+        "calibre": 120,
         "rounds": 
         [
         ]
@@ -41713,6 +42185,41 @@
     },
     "beltTypeLimit": 1
   },
+  "ussr_zis_12_94km_1945": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/25mm_72K_user_cannon.blk",
+        "nativeAmmo": 560
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "25mm_ussr_72K_HE",
+        "calibre": 25,
+        "rounds": 
+        [
+        ]
+      },
+      
+      {"name": "25mm_ussr_72K_AP",
+        "calibre": 25,
+        "rounds": 
+        [
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {"25": 7
+    },
+    "beltTypeLimit": 3
+  },
   "uk_ystervark_spaa": 
   {"weapons": 
     [
@@ -41747,6 +42254,108 @@
     {"20": 75
     },
     "beltTypeLimit": 3
+  },
+  "ussr_t_34e": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/76mm_F34_user_cannon.blk",
+        "nativeAmmo": 77
+      },
+      
+      {"trigger": "gunner1",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_DT_user_machinegun.blk",
+        "nativeAmmo": 1890
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "76mm_AP_1941",
+        "calibre": 76,
+        "rounds": 
+        [
+        ]
+      },
+      
+      {"name": "76mm_AP_1942",
+        "calibre": 76,
+        "rounds": 
+        [
+        ]
+      },
+      
+      {"name": "76mm_APCR_1943",
+        "calibre": 76,
+        "rounds": 
+        [
+        ]
+      },
+      
+      {"name": "76mm_HEAT_1944",
+        "calibre": 76,
+        "rounds": 
+        [
+        ]
+      },
+      
+      {"name": "76mm_ussr_HE",
+        "calibre": 76,
+        "rounds": 
+        [
+          {"bulletName": "76mm_of_350m",
+            "display": "76 mm Of 350M",
+            "kind": "HE-FRAG",
+            "mass": 6.2,
+            "speed": 680,
+            "explosive": 0.621,
+            "caliber": 0.0762,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "76mm_ussr_Shrapnel",
+        "calibre": 76,
+        "rounds": 
+        [
+          {"bulletName": "76mm_sh_354t",
+            "display": "76 mm Sh 354T",
+            "kind": "Shrapnel",
+            "mass": 6.44,
+            "speed": 618,
+            "explosive": 0.085,
+            "caliber": 0.0762,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "76mm_ussr_Smoke",
+        "calibre": 76,
+        "rounds": 
+        [
+          {"bulletName": "76mm_d350a",
+            "display": "76 mm D350a",
+            "kind": "Smoke",
+            "mass": 6.45,
+            "speed": 680,
+            "explosive": 0.05,
+            "caliber": 0.076,
+            "penetration": 0
+          }
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {"7": 63
+    },
+    "beltTypeLimit": 1
   },
   "cn_ptl_02": 
   {"weapons": 
@@ -44888,7 +45497,7 @@
       
       {"trigger": "gunner1",
         "blk": "gamedata/weapons/groundModels_weapons/152mm_football_user_cannon_orange_jump.blk",
-        "nativeAmmo": 2000
+        "nativeAmmo": 1000
       }
     ],
     "missiles": 
@@ -45391,7 +46000,7 @@
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/Weapons/groundModels_weapons/500mm_9k720_k_rocket_launcher.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/500mm_9k720_k_rocket_launcher.blk",
         "nativeAmmo": 2
       }
     ],
@@ -45738,17 +46347,17 @@
     },
     "beltTypeLimit": 3
   },
-  "ussr_zsu_37_2": 
+  "ussr_aero_nkl_26_42": 
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/37mm_2A11_user_cannon.blk",
-        "nativeAmmo": 540
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_dt_aero_user_machinegun.blk",
+        "nativeAmmo": 378
       },
       
       {"trigger": "gunner1",
-        "blk": "gamedata/weapons/dummy_weapon.blk",
-        "nativeAmmo": 0
+        "blk": "gamedata/weapons/groundModels_weapons/82mm_m8_launcher_nkl_26_user_cannon.blk",
+        "nativeAmmo": 8
       }
     ],
     "missiles": 
@@ -45756,15 +46365,8 @@
     ],
     "beltOptions": 
     [
-      {"name": "37mm_ussr_61K_HE",
-        "calibre": 37,
-        "rounds": 
-        [
-        ]
-      },
-      
-      {"name": "37mm_ussr_61K_AP",
-        "calibre": 37,
+      {"name": "82mm_ussr_m8_HE",
+        "calibre": 82,
         "rounds": 
         [
         ]
@@ -45774,7 +46376,7 @@
     {
     },
     "beltSizes": 
-    {"37": 270
+    {"7": 63
     },
     "beltTypeLimit": 1
   },
@@ -52294,12 +52896,12 @@
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/Weapons/groundModels_weapons/105mm_GT_8_user_cannon.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/105mm_GT_8_user_cannon.blk",
         "nativeAmmo": 57
       },
       
       {"trigger": "gunner1",
-        "blk": "gamedata/Weapons/groundModels_weapons/7_62mm_Browning_MG4_user_machinegun.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_Browning_MG4_user_machinegun.blk",
         "nativeAmmo": 6750
       },
       
@@ -52464,27 +53066,17 @@
     },
     "beltTypeLimit": 1
   },
-  "ussr_garford_putilov": 
+  "us_m1134": 
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/76mm_1910_16_user_cannon.blk",
-        "nativeAmmo": 44
+        "blk": "gamedata/weapons/groundModels_weapons/127mm_BGM_71_tow_M3A3_launcher_user_cannon.blk",
+        "nativeAmmo": 24
       },
       
-      {"trigger": "gunner3",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_maxim_garford_user_machinegun.blk",
-        "nativeAmmo": 2000
-      },
-      
-      {"trigger": "gunner1",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_maxim_garford_user_machinegun.blk",
-        "nativeAmmo": 2000
-      },
-      
-      {"trigger": "gunner2",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_maxim_garford_user_machinegun.blk",
-        "nativeAmmo": 2000
+      {"trigger": "gunner4",
+        "blk": "gamedata/weapons/groundModels_weapons/66mm_modern_us_smoke_grenade_launcher.blk",
+        "nativeAmmo": 16
       }
     ],
     "missiles": 
@@ -52492,18 +53084,41 @@
     ],
     "beltOptions": 
     [
-      {"name": "76mm_ussr_Shrapnel",
-        "calibre": 76,
+      {"name": "127mm_us_tow",
+        "calibre": 127,
         "rounds": 
         [
-          {"bulletName": "76mm_1910_shrapnel",
-            "display": "76 mm 1910 Shrapnel",
-            "kind": "Shrapnel",
-            "mass": 6.5,
-            "speed": 381,
-            "explosive": 0.085,
-            "caliber": 0.0762,
-            "penetration": 0
+        ]
+      },
+      
+      {"name": "152mm_us_tow_2",
+        "calibre": 152,
+        "rounds": 
+        [
+          {"bulletName": "127mm_tow_2b",
+            "display": "127 mm Tow 2B",
+            "kind": "ATGM",
+            "mass": 22.59,
+            "speed": 0,
+            "explosive": 2.4,
+            "caliber": 0.152,
+            "penetration": 5
+          }
+        ]
+      },
+      
+      {"name": "152mm_us_tow_2a",
+        "calibre": 152,
+        "rounds": 
+        [
+          {"bulletName": "152mm_tow_2a",
+            "display": "152 mm Tow 2A",
+            "kind": "ATGM",
+            "mass": 37,
+            "speed": 0,
+            "explosive": 3.2,
+            "caliber": 0.152,
+            "penetration": 800
           }
         ]
       }
@@ -52512,7 +53127,7 @@
     {
     },
     "beltSizes": 
-    {"7": 250
+    {
     },
     "beltTypeLimit": 1
   },
@@ -54799,6 +55414,28 @@
     },
     "beltTypeLimit": 1
   },
+  "us_ai_coastal_asm_hcds_harpoon": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/343mm_rgm_84d_rocket_launcher.blk",
+        "nativeAmmo": 4
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {
+    },
+    "beltTypeLimit": 1
+  },
   "it_sherman_vii": 
   {"weapons": 
     [
@@ -55501,7 +56138,7 @@
       
       {"trigger": "gunner2",
         "blk": "gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun.blk",
-        "nativeAmmo": 2200
+        "nativeAmmo": 600
       },
       
       {"trigger": "gunner3",
@@ -58001,6 +58638,96 @@
     },
     "beltSizes": 
     {
+    },
+    "beltTypeLimit": 1
+  },
+  "ussr_t_80bv_rm": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/125mm_2A46_M1_T_80BVMRM_user_cannon.blk",
+        "nativeAmmo": 38
+      },
+      
+      {"trigger": "gunner1",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_PKTM_user_machinegun.blk",
+        "nativeAmmo": 1250
+      },
+      
+      {"trigger": "gunner2",
+        "blk": "gamedata/weapons/groundModels_weapons/12_7mm_NSV_t_80_user_cannon.blk",
+        "nativeAmmo": 300
+      },
+      
+      {"trigger": "gunner3",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 0
+      },
+      
+      {"trigger": "gunner4",
+        "blk": "gamedata/weapons/groundModels_weapons/81mm_tucha_launcher.blk",
+        "nativeAmmo": 8
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "125mm_ussr_HE",
+        "calibre": 125,
+        "rounds": 
+        [
+          {"bulletName": "125mm_3of_26_edkv",
+            "display": "125 mm 3Of 26 Edkv",
+            "kind": "HE-FRAG (proximity fuse)",
+            "mass": 23,
+            "speed": 850,
+            "explosive": 3.402,
+            "caliber": 0.125,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "125mm_ussr_ATGM",
+        "calibre": 125,
+        "rounds": 
+        [
+          {"bulletName": "125mm_9m_119m1",
+            "display": "125 mm 9M 119M1",
+            "kind": "ATGM",
+            "mass": 17.2,
+            "speed": 0,
+            "explosive": 3.6,
+            "caliber": 0.125,
+            "penetration": 850
+          }
+        ]
+      },
+      
+      {"name": "125mm_ussr_3BM42_APDS_FS",
+        "calibre": 125,
+        "rounds": 
+        [
+          {"bulletName": "125mm_3bm60",
+            "display": "125 mm 3Bm60",
+            "kind": "APFSDS",
+            "mass": 5.12,
+            "speed": 1660,
+            "explosive": 0,
+            "caliber": 0.125,
+            "penetration": 0
+          }
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {"7": 250,
+      "12": 100
     },
     "beltTypeLimit": 1
   },
@@ -63822,7 +64549,7 @@
       },
       
       {"trigger": "gunner2",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_PKT_user_machinegun.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_PKTM_user_machinegun.blk",
         "nativeAmmo": 2000
       },
       
@@ -66316,17 +67043,27 @@
     },
     "beltTypeLimit": 1
   },
-  "ussr_t_34e": 
+  "ussr_object_268": 
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/76mm_F34_user_cannon.blk",
-        "nativeAmmo": 77
+        "blk": "gamedata/weapons/groundModels_weapons/152mm_M64_user_cannon.blk",
+        "nativeAmmo": 35
       },
       
       {"trigger": "gunner1",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_DT_user_machinegun.blk",
-        "nativeAmmo": 1890
+        "blk": "gamedata/weapons/groundModels_weapons/14_5mm_KPVT_user_machinegun.blk",
+        "nativeAmmo": 500
+      },
+      
+      {"trigger": "gunner2",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 0
+      },
+      
+      {"trigger": "gunner3",
+        "blk": "gamedata/weapons/groundModels_weapons/object_268_smoke_barrel_launcher.blk",
+        "nativeAmmo": 2
       }
     ],
     "missiles": 
@@ -66334,78 +67071,41 @@
     ],
     "beltOptions": 
     [
-      {"name": "76mm_AP_1941",
-        "calibre": 76,
+      {"name": "152mm_ussr_HE",
+        "calibre": 152,
         "rounds": 
         [
-        ]
-      },
-      
-      {"name": "76mm_AP_1942",
-        "calibre": 76,
-        "rounds": 
-        [
-        ]
-      },
-      
-      {"name": "76mm_APCR_1943",
-        "calibre": 76,
-        "rounds": 
-        [
-        ]
-      },
-      
-      {"name": "76mm_HEAT_1944",
-        "calibre": 76,
-        "rounds": 
-        [
-        ]
-      },
-      
-      {"name": "76mm_ussr_HE",
-        "calibre": 76,
-        "rounds": 
-        [
-          {"bulletName": "76mm_of_350m",
-            "display": "76 mm Of 350M",
+          {"bulletName": "152mm_of_540",
+            "display": "152 mm Of 540",
             "kind": "HE-FRAG",
-            "mass": 6.2,
-            "speed": 680,
-            "explosive": 0.621,
-            "caliber": 0.0762,
+            "mass": 43.56,
+            "speed": 750,
+            "explosive": 5.86,
+            "caliber": 0.152,
             "penetration": 0
           }
         ]
       },
       
-      {"name": "76mm_ussr_Shrapnel",
-        "calibre": 76,
+      {"name": "152mm_ussr_M64_APBC",
+        "calibre": 152,
         "rounds": 
         [
-          {"bulletName": "76mm_sh_354t",
-            "display": "76 mm Sh 354T",
-            "kind": "Shrapnel",
-            "mass": 6.44,
-            "speed": 618,
-            "explosive": 0.085,
-            "caliber": 0.0762,
-            "penetration": 0
-          }
         ]
       },
       
-      {"name": "76mm_ussr_Smoke",
-        "calibre": 76,
+      {"name": "152mm_ussr_M64_HEAT",
+        "calibre": 152,
         "rounds": 
         [
-          {"bulletName": "76mm_d350a",
-            "display": "76 mm D350a",
-            "kind": "Smoke",
-            "mass": 6.45,
-            "speed": 680,
-            "explosive": 0.05,
-            "caliber": 0.076,
-            "penetration": 0
+          {"bulletName": "152mm_bp_540",
+            "display": "152 mm Bp 540",
+            "kind": "HEAT-FS",
+            "mass": 27.4,
+            "speed": 770,
+            "explosive": 3.839,
+            "caliber": 0.152,
+            "penetration": 5
           }
         ]
       }
@@ -66414,7 +67114,7 @@
     {
     },
     "beltSizes": 
-    {"7": 63
+    {"14": 50
     },
     "beltTypeLimit": 1
   },
@@ -66674,7 +67374,7 @@
             "display": "76 mm 1910 Shrapnel",
             "kind": "Shrapnel",
             "mass": 6.5,
-            "speed": 381,
+            "speed": 275,
             "explosive": 0.085,
             "caliber": 0.0762,
             "penetration": 0
@@ -67629,7 +68329,7 @@
       
       {"trigger": "gunner2",
         "blk": "gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun.blk",
-        "nativeAmmo": 2200
+        "nativeAmmo": 600
       },
       
       {"trigger": "gunner3",
@@ -67799,27 +68499,32 @@
     },
     "beltTypeLimit": 1
   },
-  "ussr_object_268": 
+  "fr_vbci_philoctetes": 
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/152mm_M64_user_cannon.blk",
-        "nativeAmmo": 35
+        "blk": "gamedata/weapons/groundModels_weapons/40mm_CTC_user_cannon.blk",
+        "nativeAmmo": 210
       },
       
       {"trigger": "gunner1",
-        "blk": "gamedata/weapons/groundModels_weapons/14_5mm_KPVT_user_machinegun.blk",
-        "nativeAmmo": 500
+        "blk": "gamedata/weapons/groundModels_weapons/140mm_akeron_mp_rocket_launchr_user_cannon.blk",
+        "nativeAmmo": 4
       },
       
       {"trigger": "gunner2",
+        "blk": "gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun_for_400.blk",
+        "nativeAmmo": 400
+      },
+      
+      {"trigger": "gunner4",
         "blk": "gamedata/weapons/dummy_weapon.blk",
         "nativeAmmo": 0
       },
       
-      {"trigger": "gunner3",
-        "blk": "gamedata/weapons/groundModels_weapons/object_268_smoke_barrel_launcher.blk",
-        "nativeAmmo": 2
+      {"trigger": "gunner5",
+        "blk": "gamedata/weapons/groundModels_weapons/80mm_galix_smoke_grenade_launcher.blk",
+        "nativeAmmo": 8
       }
     ],
     "missiles": 
@@ -67827,42 +68532,58 @@
     ],
     "beltOptions": 
     [
-      {"name": "152mm_ussr_HE",
-        "calibre": 152,
+      {"name": "40mm_ctc_ahead",
+        "calibre": 40,
         "rounds": 
         [
-          {"bulletName": "152mm_of_540",
-            "display": "152 mm Of 540",
-            "kind": "HE-FRAG",
-            "mass": 43.56,
-            "speed": 750,
-            "explosive": 5.86,
-            "caliber": 0.152,
+          {"bulletName": "40mm_ke_ab_ahead",
+            "display": "40 mm Ke Ab Ahead",
+            "kind": "HE",
+            "mass": 1.4,
+            "speed": 900,
+            "explosive": 0.0008,
+            "caliber": 0.04,
             "penetration": 0
           }
         ]
       },
       
-      {"name": "152mm_ussr_M64_APBC",
-        "calibre": 152,
+      {"name": "40mm_ctc_he_ab",
+        "calibre": 40,
         "rounds": 
         [
+          {"bulletName": "40mm_gpr_ab_t_he",
+            "display": "40 mm Gpr Ab T He",
+            "kind": "HE-FRAG (proximity fuse)",
+            "mass": 0.98,
+            "speed": 1000,
+            "explosive": 0.115,
+            "caliber": 0.04,
+            "penetration": 0
+          }
         ]
       },
       
-      {"name": "152mm_ussr_M64_HEAT",
-        "calibre": 152,
+      {"name": "40mm_ctc_he",
+        "calibre": 40,
         "rounds": 
         [
-          {"bulletName": "152mm_bp_540",
-            "display": "152 mm Bp 540",
-            "kind": "HEAT-FS",
-            "mass": 27.4,
-            "speed": 770,
-            "explosive": 3.839,
-            "caliber": 0.152,
-            "penetration": 5
+          {"bulletName": "40mm_gpr_pd_t_he",
+            "display": "40 mm Gpr Pd T He",
+            "kind": "HE-FRAG",
+            "mass": 0.98,
+            "speed": 1000,
+            "explosive": 0.115,
+            "caliber": 0.04,
+            "penetration": 0
           }
+        ]
+      },
+      
+      {"name": "140mm_akeron_mp",
+        "calibre": 140,
+        "rounds": 
+        [
         ]
       }
     ],
@@ -67870,7 +68591,7 @@
     {
     },
     "beltSizes": 
-    {"14": 50
+    {"12": 400
     },
     "beltTypeLimit": 1
   },
@@ -68885,6 +69606,85 @@
     },
     "beltTypeLimit": 1
   },
+  "cn_t_34_85_tpo_50": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/85mm_Type_56_user_cannon.blk",
+        "nativeAmmo": 60
+      },
+      
+      {"trigger": "gunner1",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_DT_user_machinegun.blk",
+        "nativeAmmo": 1890
+      },
+      
+      {"trigger": "gunner2",
+        "blk": "gamedata/weapons/groundModels_weapons/tpo_50_flamethrower.blk",
+        "nativeAmmo": 12
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "85mm_ussr_APHE",
+        "calibre": 85,
+        "rounds": 
+        [
+          {"bulletName": "type_56_apbc",
+            "display": "Type 56 Apbc",
+            "kind": "APHE",
+            "mass": 9.2,
+            "speed": 792,
+            "explosive": 0.164,
+            "caliber": 0.085,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "85mm_ussr_APCR",
+        "calibre": 85,
+        "rounds": 
+        [
+          {"bulletName": "type_56_apcr",
+            "display": "Type 56 Apcr",
+            "kind": "AP",
+            "mass": 4.99,
+            "speed": 1050,
+            "explosive": 0,
+            "caliber": 0.085,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "85mm_ussr_HE",
+        "calibre": 85,
+        "rounds": 
+        [
+          {"bulletName": "type_56_he",
+            "display": "Type 56 He",
+            "kind": "HE-FRAG",
+            "mass": 9.54,
+            "speed": 785,
+            "explosive": 0.741,
+            "caliber": 0.085,
+            "penetration": 0
+          }
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {"7": 63
+    },
+    "beltTypeLimit": 1
+  },
   "sw_asrad_r": 
   {"weapons": 
     [
@@ -69508,6 +70308,58 @@
       "7": 600
     },
     "beltTypeLimit": 2
+  },
+  "ussr_garford_putilov": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/76mm_1910_16_user_cannon.blk",
+        "nativeAmmo": 44
+      },
+      
+      {"trigger": "gunner3",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_maxim_garford_user_machinegun.blk",
+        "nativeAmmo": 2000
+      },
+      
+      {"trigger": "gunner1",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_maxim_garford_user_machinegun.blk",
+        "nativeAmmo": 2000
+      },
+      
+      {"trigger": "gunner2",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_maxim_garford_user_machinegun.blk",
+        "nativeAmmo": 2000
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "76mm_ussr_Shrapnel",
+        "calibre": 76,
+        "rounds": 
+        [
+          {"bulletName": "76mm_1910_shrapnel",
+            "display": "76 mm 1910 Shrapnel",
+            "kind": "Shrapnel",
+            "mass": 6.5,
+            "speed": 275,
+            "explosive": 0.085,
+            "caliber": 0.0762,
+            "penetration": 0
+          }
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {"7": 250
+    },
+    "beltTypeLimit": 1
   },
   "us_mbt_70": 
   {"weapons": 
@@ -74300,12 +75152,12 @@
     },
     "beltTypeLimit": 1
   },
-  "ussr_btr_152d": 
+  "sw_aero_mr_vp": 
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/14_5mm_KPVT_BTR_152_user_machinegun.blk",
-        "nativeAmmo": 2400
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_dt_aero_user_machinegun.blk",
+        "nativeAmmo": 693
       }
     ],
     "missiles": 
@@ -74313,41 +75165,12 @@
     ],
     "beltOptions": 
     [
-      {"name": "14mm_ussr_KPVT_universal",
-        "calibre": 14,
-        "rounds": 
-        [
-          {"bulletName": "14mm_api",
-            "display": "14 mm Api",
-            "kind": "AP",
-            "mass": 0.064,
-            "speed": 990,
-            "explosive": 0,
-            "caliber": 0.0145,
-            "penetration": 0
-          }
-        ]
-      },
-      
-      {"name": "14mm_ussr_KPVT_API",
-        "calibre": 14,
-        "rounds": 
-        [
-        ]
-      },
-      
-      {"name": "14mm_ussr_KPVT_HEI",
-        "calibre": 14,
-        "rounds": 
-        [
-        ]
-      }
     ],
     "rackRounds": 
     {
     },
     "beltSizes": 
-    {"14": 150
+    {"7": 63
     },
     "beltTypeLimit": 1
   },
@@ -76105,17 +76928,42 @@
     },
     "beltTypeLimit": 2
   },
-  "jp_hiro_sha": 
+  "uk_challenger_2_bn": 
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/120mm_Schneider_Canet_1898_user_cannon.blk",
-        "nativeAmmo": 16
+        "blk": "gamedata/weapons/groundModels_weapons/120mm_L30A1_2e_user_cannon.blk",
+        "nativeAmmo": 50
       },
       
       {"trigger": "gunner1",
-        "blk": "gamedata/weapons/groundModels_weapons/7_7mm_Type_97_user_machinegun.blk",
-        "nativeAmmo": 1960
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_L94A1_user_machinegun.blk",
+        "nativeAmmo": 4000
+      },
+      
+      {"trigger": "gunner2",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_L37A2_user_machinegun.blk",
+        "nativeAmmo": 1700
+      },
+      
+      {"trigger": "gunner3",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 0
+      },
+      
+      {"trigger": "gunner5",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 1
+      },
+      
+      {"trigger": "gunner6",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 1
+      },
+      
+      {"trigger": "gunner4",
+        "blk": "gamedata/weapons/groundModels_weapons/66mm_modern_uk_smoke_grenade_launcher.blk",
+        "nativeAmmo": 20
       }
     ],
     "missiles": 
@@ -76123,26 +76971,51 @@
     ],
     "beltOptions": 
     [
-      {"name": "120mm_jp_HE",
+      {"name": "120mm_britain_Smoke",
         "calibre": 120,
         "rounds": 
         [
-          {"bulletName": "120mm_schneider_canet_he",
-            "display": "120 mm Schneider Canet He",
-            "kind": "HE-FRAG",
-            "mass": 20.4,
-            "speed": 580,
-            "explosive": 1.79,
+          {"bulletName": "120mm_smoke_l34",
+            "display": "120 mm Smoke L34",
+            "kind": "Smoke",
+            "mass": 17.1,
+            "speed": 670,
+            "explosive": 0.05,
             "caliber": 0.12,
             "penetration": 0
           }
         ]
       },
       
-      {"name": "120mm_jp_SAP",
+      {"name": "120mm_britain_L37A7_HESH",
         "calibre": 120,
         "rounds": 
         [
+          {"bulletName": "120mm_l37a7",
+            "display": "120 mm L37A7",
+            "kind": "HESH",
+            "mass": 17.34,
+            "speed": 670,
+            "explosive": 4.08,
+            "caliber": 0.12,
+            "penetration": 8
+          }
+        ]
+      },
+      
+      {"name": "120mm_britain_L27_APDSFS",
+        "calibre": 120,
+        "rounds": 
+        [
+          {"bulletName": "120mm_l27a1",
+            "display": "120 mm L27A1",
+            "kind": "APFSDS",
+            "mass": 4.3,
+            "speed": 1650,
+            "explosive": 0,
+            "caliber": 0.12,
+            "penetration": 0
+          }
         ]
       }
     ],
@@ -76150,7 +77023,7 @@
     {
     },
     "beltSizes": 
-    {"7": 20
+    {"7": 2000
     },
     "beltTypeLimit": 1
   },
@@ -79094,6 +79967,34 @@
     },
     "beltTypeLimit": 1
   },
+  "us_himag": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/Weapons/groundModels_weapons/75mm_admag_user_cannon.blk",
+        "nativeAmmo": 30
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "75mm_usa_APDSFS",
+        "calibre": 75,
+        "rounds": 
+        [
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {
+    },
+    "beltTypeLimit": 1
+  },
   "germ_stug_iii_ausf_f": 
   {"weapons": 
     [
@@ -79327,32 +80228,17 @@
     },
     "beltTypeLimit": 1
   },
-  "uk_challenger_2_megatron_sm": 
+  "jp_type_95_ha_go": 
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/120mm_L30A1_user_cannon.blk",
-        "nativeAmmo": 49
+        "blk": "gamedata/weapons/groundModels_weapons/37mm_type_94_user_cannon.blk",
+        "nativeAmmo": 119
       },
       
       {"trigger": "gunner1",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_L94A1_user_machinegun.blk",
-        "nativeAmmo": 2000
-      },
-      
-      {"trigger": "gunner2",
-        "blk": "gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun.blk",
-        "nativeAmmo": 1000
-      },
-      
-      {"trigger": "gunner3",
-        "blk": "gamedata/weapons/dummy_weapon.blk",
-        "nativeAmmo": 0
-      },
-      
-      {"trigger": "gunner4",
-        "blk": "gamedata/weapons/groundModels_weapons/66mm_modern_uk_smoke_grenade_launcher.blk",
-        "nativeAmmo": 10
+        "blk": "gamedata/weapons/groundModels_weapons/7_7mm_Type_97_user_machinegun.blk",
+        "nativeAmmo": 3000
       }
     ],
     "missiles": 
@@ -79360,67 +80246,10 @@
     ],
     "beltOptions": 
     [
-      {"name": "120mm_britain_Smoke",
-        "calibre": 120,
+      {"name": "37mm_type_94_APHE",
+        "calibre": 37,
         "rounds": 
         [
-          {"bulletName": "120mm_smoke_l34",
-            "display": "120 mm Smoke L34",
-            "kind": "Smoke",
-            "mass": 17.1,
-            "speed": 670,
-            "explosive": 0.05,
-            "caliber": 0.12,
-            "penetration": 0
-          }
-        ]
-      },
-      
-      {"name": "120mm_britain_L37A7_HESH",
-        "calibre": 120,
-        "rounds": 
-        [
-          {"bulletName": "120mm_l37a7",
-            "display": "120 mm L37A7",
-            "kind": "HESH",
-            "mass": 17.34,
-            "speed": 670,
-            "explosive": 4.08,
-            "caliber": 0.12,
-            "penetration": 8
-          }
-        ]
-      },
-      
-      {"name": "120mm_britain_L26_APDSFS",
-        "calibre": 120,
-        "rounds": 
-        [
-          {"bulletName": "120mm_l26",
-            "display": "120 mm L26",
-            "kind": "APFSDS",
-            "mass": 4.3,
-            "speed": 1650,
-            "explosive": 0,
-            "caliber": 0.12,
-            "penetration": 0
-          }
-        ]
-      },
-      
-      {"name": "120mm_britain_L27_APDSFS",
-        "calibre": 120,
-        "rounds": 
-        [
-          {"bulletName": "120mm_l27a1",
-            "display": "120 mm L27A1",
-            "kind": "APFSDS",
-            "mass": 4.3,
-            "speed": 1650,
-            "explosive": 0,
-            "caliber": 0.12,
-            "penetration": 0
-          }
         ]
       }
     ],
@@ -79428,8 +80257,7 @@
     {
     },
     "beltSizes": 
-    {"7": 2000,
-      "12": 100
+    {"7": 20
     },
     "beltTypeLimit": 1
   },
@@ -81398,101 +82226,6 @@
     },
     "beltTypeLimit": 1
   },
-  "it_centauro_rgo_120": 
-  {"weapons": 
-    [
-      {"trigger": "gunner0",
-        "blk": "gamedata/weapons/groundModels_weapons/120mm_OTO_Melara_120_45_MGS_user_cannon.blk",
-        "nativeAmmo": 33
-      },
-      
-      {"trigger": "gunner1",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_M240_user_machinegun.blk",
-        "nativeAmmo": 4600
-      },
-      
-      {"trigger": "gunner2",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_Beretta_MG42_59_user_machinegun.blk",
-        "nativeAmmo": 2000
-      },
-      
-      {"trigger": "gunner3",
-        "blk": "gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun.blk",
-        "nativeAmmo": 1200
-      },
-      
-      {"trigger": "gunner4",
-        "blk": "gamedata/weapons/dummy_weapon.blk",
-        "nativeAmmo": 0
-      },
-      
-      {"trigger": "gunner5",
-        "blk": "gamedata/weapons/groundModels_weapons/76mm_modern_germ_smoke_grenade_launcher.blk",
-        "nativeAmmo": 8
-      }
-    ],
-    "missiles": 
-    [
-    ],
-    "beltOptions": 
-    [
-      {"name": "120mm_NATO_HE_FS",
-        "calibre": 120,
-        "rounds": 
-        [
-          {"bulletName": "120mm_f1_he",
-            "display": "120 mm F1 He",
-            "kind": "HE-FRAG",
-            "mass": 16.8,
-            "speed": 1050,
-            "explosive": 3,
-            "caliber": 0.12,
-            "penetration": 0
-          }
-        ]
-      },
-      
-      {"name": "120mm_NATO_APDS_FS",
-        "calibre": 120,
-        "rounds": 
-        [
-          {"bulletName": "120mm_dm33",
-            "display": "120 mm Dm33",
-            "kind": "APFSDS",
-            "mass": 4.3,
-            "speed": 1640,
-            "explosive": 0,
-            "caliber": 0.12,
-            "penetration": 0
-          }
-        ]
-      },
-      
-      {"name": "120mm_DM_APDS_FS",
-        "calibre": 120,
-        "rounds": 
-        [
-          {"bulletName": "120mm_m322",
-            "display": "120 mm M322",
-            "kind": "APFSDS",
-            "mass": 5.6,
-            "speed": 1705,
-            "explosive": 0,
-            "caliber": 0.12,
-            "penetration": 0
-          }
-        ]
-      }
-    ],
-    "rackRounds": 
-    {
-    },
-    "beltSizes": 
-    {"7": 200,
-      "12": 100
-    },
-    "beltTypeLimit": 1
-  },
   "cn_plz_83_130": 
   {"weapons": 
     [
@@ -83343,7 +84076,7 @@
       },
       
       {"trigger": "gunner2",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_PKT_user_machinegun.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_PKTM_user_machinegun.blk",
         "nativeAmmo": 2000
       },
       
@@ -84893,7 +85626,7 @@
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/Weapons/groundModels_weapons/610mm_atacms_rocket_launcher.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/610mm_atacms_rocket_launcher.blk",
         "nativeAmmo": 2
       }
     ],
@@ -85892,6 +86625,28 @@
     },
     "beltSizes": 
     {"7": 150
+    },
+    "beltTypeLimit": 1
+  },
+  "ussr_ai_coastal_asm_4k51_rubezh": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/760mm_4k40_rubezh_rocket_launcher.blk",
+        "nativeAmmo": 2
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {
     },
     "beltTypeLimit": 1
   },
@@ -87137,7 +87892,7 @@
       },
       
       {"trigger": "gunner2",
-        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_M1919A4_user_machinegun.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_M1919A4E1_user_machinegun.blk",
         "nativeAmmo": 4000
       },
       
@@ -89689,7 +90444,7 @@
       
       {"trigger": "gunner2",
         "blk": "gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun.blk",
-        "nativeAmmo": 2200
+        "nativeAmmo": 600
       },
       
       {"trigger": "gunner3",
@@ -92667,7 +93422,7 @@
       
       {"trigger": "gunner2",
         "blk": "gamedata/weapons/groundModels_weapons/7_92mm_mg08_user_machinegun.blk",
-        "nativeAmmo": 4000
+        "nativeAmmo": 2000
       }
     ],
     "missiles": 
@@ -92683,7 +93438,7 @@
             "display": "76 mm 1910 Shrapnel",
             "kind": "Shrapnel",
             "mass": 6.5,
-            "speed": 381,
+            "speed": 275,
             "explosive": 0.085,
             "caliber": 0.0762,
             "penetration": 0
@@ -93641,7 +94396,7 @@
   {"weapons": 
     [
       {"trigger": "gunner0",
-        "blk": "gamedata/Weapons/groundModels_weapons/20mm_FlaK38_wirbelwind_user_cannon.blk",
+        "blk": "gamedata/weapons/groundModels_weapons/20mm_FlaK38_wirbelwind_user_cannon.blk",
         "nativeAmmo": 2640
       }
     ],
@@ -93943,6 +94698,153 @@
     "beltSizes": 
     {"7": 250,
       "12": 100
+    },
+    "beltTypeLimit": 1
+  },
+  "cn_vn_20": 
+  {"weapons": 
+    [
+      {"trigger": "gunner0",
+        "blk": "gamedata/weapons/groundModels_weapons/30mm_zpt_99_user_cannon.blk",
+        "nativeAmmo": 500
+      },
+      
+      {"trigger": "gunner1",
+        "blk": "gamedata/weapons/groundModels_weapons/100mm_2a70_zbd_user_cannon.blk",
+        "nativeAmmo": 38
+      },
+      
+      {"trigger": "gunner2",
+        "blk": "gamedata/weapons/groundModels_weapons/5_8mm_QJT_user_machinegun.blk",
+        "nativeAmmo": 2000
+      },
+      
+      {"trigger": "gunner3",
+        "blk": "gamedata/weapons/groundModels_weapons/140mm_red_arrow_12_rocket_launchr_user_cannon.blk",
+        "nativeAmmo": 4
+      },
+      
+      {"trigger": "gunner4",
+        "blk": "gamedata/weapons/groundModels_weapons/7_62mm_Type86_user_machinegun.blk",
+        "nativeAmmo": 1500
+      },
+      
+      {"trigger": "gunner5",
+        "blk": "gamedata/weapons/groundModels_weapons/12_7mm_QJC_88A_user_machinegun.blk",
+        "nativeAmmo": 1200
+      },
+      
+      {"trigger": "gunner6",
+        "blk": "gamedata/weapons/dummy_weapon.blk",
+        "nativeAmmo": 600
+      },
+      
+      {"trigger": "gunner7",
+        "blk": "gamedata/weapons/groundModels_weapons/76mm_modern_cn_smoke_grenade_launcher.blk",
+        "nativeAmmo": 22
+      }
+    ],
+    "missiles": 
+    [
+    ],
+    "beltOptions": 
+    [
+      {"name": "30mm_2a42_HE",
+        "calibre": 30,
+        "rounds": 
+        [
+          {"bulletName": "30mm_zpz02_apds",
+            "display": "30 mm Zpz02 Apds",
+            "kind": "APDS",
+            "mass": 0.286,
+            "speed": 1180,
+            "explosive": 0,
+            "caliber": 0.03,
+            "penetration": 0
+          },
+          
+          {"bulletName": "30mm_zpz02_hei",
+            "display": "30 mm Zpz02 Hei",
+            "kind": "HE-FRAG",
+            "mass": 0.389,
+            "speed": 960,
+            "explosive": 0.049,
+            "caliber": 0.03,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "30mm_2a42_APDS",
+        "calibre": 30,
+        "rounds": 
+        [
+        ]
+      },
+      
+      {"name": "30mm_2a42_APDS_FS",
+        "calibre": 30,
+        "rounds": 
+        [
+          {"bulletName": "30mm_dtc10_30",
+            "display": "30 mm Dtc10 30",
+            "kind": "APFSDS",
+            "mass": 0.1298,
+            "speed": 1310,
+            "explosive": 0,
+            "caliber": 0.03,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "100mm_3of_32",
+        "calibre": 100,
+        "rounds": 
+        [
+        ]
+      },
+      
+      {"name": "100mm_3of70",
+        "calibre": 100,
+        "rounds": 
+        [
+          {"bulletName": "100mm_3of_70",
+            "display": "100 mm 3Of 70",
+            "kind": "HE-FRAG",
+            "mass": 13.41,
+            "speed": 355,
+            "explosive": 2.3,
+            "caliber": 0.1,
+            "penetration": 0
+          }
+        ]
+      },
+      
+      {"name": "100mm_9m117",
+        "calibre": 100,
+        "rounds": 
+        [
+          {"bulletName": "100mm_aps_03",
+            "display": "100 mm Aps 03",
+            "kind": "ATGM",
+            "mass": 18.8,
+            "speed": 0,
+            "explosive": 3,
+            "caliber": 0.1,
+            "penetration": 600
+          }
+        ]
+      }
+    ],
+    "rackRounds": 
+    {
+    },
+    "beltSizes": 
+    {"5": 200,
+      "7": 250,
+      "12": 150,
+      "30": 250
     },
     "beltTypeLimit": 1
   },

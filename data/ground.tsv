@@ -59,6 +59,7 @@ cn_t_26_1940	T-26	ussr_t_26_1940_default	China	1	typeLightTank	gamedata/weapons/
 cn_t_26_no531	T-26 No.531	ussr_t_26_1940_default	China	1	typeLightTank	gamedata/weapons/groundModels_weapons/45mm_20K_user_cannon.blk	107	9800	90	75	10	0	0
 cn_t_34_1942	T-34 (1943)	ussr_t_34_1942_default	China	3	typeMediumTank	gamedata/weapons/groundModels_weapons/76mm_F34_user_cannon.blk	100	26500	500	75	10	6.451613	0
 cn_t_34_85_d_5t	T-34-85 (S-53)	ussr_t_34_85_zis_53_default	China	3	typeMediumTank	gamedata/weapons/groundModels_weapons/85mm_ZiS_S_53_user_cannon.blk	60	30000	500	75	10	0	0
+cn_t_34_85_tpo_50	T-34-85 (TPO-50)	tank_weapon_preset_default	China	3	typeMediumTank	gamedata/weapons/groundModels_weapons/85mm_Type_56_user_cannon.blk	60	30000	520	75	10	0	0
 cn_t_34_85_zis_53_no215	T-34-85 No.215	ussr_t_34_85_zis_53_default	China	4	typeMediumTank	gamedata/weapons/groundModels_weapons/85mm_ZiS_S_53_user_cannon.blk	60	30000	500	75	10	0	0
 cn_t_62	T-62 N545	t_62_default	China	6	typeMediumTank	gamedata/weapons/groundModels_weapons/115mm_U5TS_user_cannon.blk	40	37000	580	75	10	0	0
 cn_t_80ud_478be	T-80UD/BE	tank_weapon_preset_default	China	7	typeMediumTank	gamedata/weapons/groundModels_weapons/125mm_2A46_M1_T_80UD_user_cannon.blk	45	50000	1000	75	10	0	0
@@ -77,6 +78,7 @@ cn_type_86	ZBD86	tank_weapon_preset_default	China	5	typeLightTank	gamedata/weapo
 cn_type_95_ha_go	Ha-Go	tank_weapon_preset_default	China	1	typeLightTank	gamedata/weapons/groundModels_weapons/37mm_type_94_user_cannon.blk	119	9700	120	75	10	2.857143	0
 cn_type_97_chi_ha	Chi-Ha	tank_weapon_preset_default	China	1	typeLightTank	gamedata/weapons/groundModels_weapons/57mm_Type97_user_cannon.blk	120	9700	200	75	10	3.333333	0
 cn_type_97_kai	Chi-Ha Kai	jp_type_97_kai_default	China	2	typeLightTank	gamedata/weapons/groundModels_weapons/47mm_Type1_user_cannon.blk	104	9700	200	75	10	0	0
+cn_vn_20	VN20	tank_weapon_preset_default	China	7	typeLightTank	gamedata/weapons/groundModels_weapons/30mm_zpt_99_user_cannon.blk	500	50000	1300	75	10	0	0.045
 cn_vt_4	VT4	tank_weapon_preset_default	China	8	typeMediumTank	gamedata/weapons/groundModels_weapons/125mm_ZPT_98_user_cannon.blk	38	50000	1200	75	10	6.666667	0
 cn_vt_4b	VT4A1	tank_weapon_preset_default	China	8	typeMediumTank	gamedata/weapons/groundModels_weapons/125mm_ZPT_98_vt4b_user_cannon.blk	38	50000	1300	75	10	6.666667	0
 cn_vt_5	VT5	tank_weapon_preset_default	China	7	typeLightTank	gamedata/weapons/groundModels_weapons/105mm_ZPL151A_user_cannon.blk	38	50000	884	75	10	0	0
@@ -206,6 +208,7 @@ fr_somua_sm	Somua SM	tank_weapon_preset_default	France	5	typeHeavyTank	gamedata/
 fr_tpk_641_vpc	TPK 6.41	tank_weapon_preset_default	France	3	typeSPAA	gamedata/weapons/groundModels_weapons/20mm_Oerlikon_KAD_B17_user_cannon.blk	600	11050	160	75	30	0	0.02
 fr_vab_santal	SANTAL	tank_weapon_preset_default	France	6	typeSPAA	gamedata/weapons/groundModels_weapons/90mm_atam_mistral_user_cannon.blk	12	5500	300	75	30	0	0
 fr_vbci	VBCI	tank_weapon_preset_default	France	6	typeLightTank	gamedata/weapons/groundModels_weapons/25mm_cn25_m811_user_cannon.blk	600	5500	550	75	30	0	0.01
+fr_vbci_philoctetes	VBCI/T40	tank_weapon_preset_default	France	7	typeLightTank	gamedata/weapons/groundModels_weapons/40mm_CTC_user_cannon.blk	210	50000	650	75	30	0	0.05
 fr_vbci2_mct30	VBCI-2 (MCT30)	tank_weapon_preset_default	France	6	typeLightTank	gamedata/weapons/groundModels_weapons/30mm_Bushmaster_2_Mk_44_MCT30_user_cannon.blk	450	5500	600	75	30	0	0.02
 fr_vcac_mephisto	MEPHISTO	tank_weapon_preset_default	France	6	typeTankDestroyer	gamedata/weapons/groundModels_weapons/136mm_mephisto_launcher_user_cannon.blk	12	5500	300	75	30	0	0
 fr_vextra_105	Vextra 105	tank_weapon_preset_default	France	7	typeLightTank	gamedata/weapons/groundModels_weapons/105mm_giat_105_g1_user_cannon.blk	35	5500	700	75	30	0	0
@@ -258,6 +261,7 @@ germ_kv_1b_finland	KV-IB	tank_weapon_preset_default	Germany	3	typeHeavyTank	game
 germ_kv_2_754r	KW II 754 (r)	tank_weapon_preset_default	Germany	3	typeHeavyTank	gamedata/weapons/groundModels_weapons/152mm_M10T_user_cannon.blk	36	52000	600	75	10	0	0
 germ_le_kpz_m41	leKPz M41	tank_weapon_preset_default	Germany	4	typeLightTank	gamedata/weapons/groundModels_weapons/76mm_KwK_M32_user_cannon.blk	65	23040	500	75	10	0	0
 germ_leichter_ladungstrager_303a	Goliath 303a	germ_leichter_ladungstrager_303a_default	Event / Experimental	0	typeTankDestroyer		0	365	12.5	75	10	0	0
+germ_leopard_1a3	Leopard A3A1	tank_weapon_preset_default	Germany	5	typeMediumTank	gamedata/weapons/groundModels_weapons/105mm_L7A3_user_cannon.blk	60	47000	830	75	10	0	0
 germ_leopard_1a5	Leopard 1A5	tank_weapon_preset_default	Germany	6	typeMediumTank	gamedata/weapons/groundModels_weapons/105mm_L7A3_Radpanzer_user_cannon.blk	60	47000	830	75	10	0	0
 germ_leopard_2_pt14	PT-16/T14 mod.	tank_weapon_preset_default	Germany	7	typeMediumTank	gamedata/weapons/groundModels_weapons/120mm_Rheinmetall_L44_autoloader_user_cannon.blk	41	31800	1500	75	10	4	0
 germ_leopard_2a4	Leopard 2A4	germ_leopard_2a4_default	Germany	7	typeMediumTank	gamedata/weapons/groundModels_weapons/120mm_Rheinmetall_L44_user_cannon.blk	42	47000	1500	75	10	5.9988	0.37
@@ -287,7 +291,7 @@ germ_marder_clovis	CLOVIS	tank_weapon_preset_default	Germany	5	typeLightTank	gam
 germ_marder_df_105	DF105	tank_weapon_preset_default	Germany	5	typeLightTank	gamedata/weapons/groundModels_weapons/105mm_CN_105_57_user_cannon.blk	38	28500	720	75	10	0	0.2
 germ_mkpz_m47	mKPz M47 G	tank_weapon_preset_default	Germany	5	typeMediumTank	gamedata/weapons/groundModels_weapons/90mm_M36_user_cannon.blk	71	43650	810	75	10	7.500188	0
 germ_mkpz_m48a2c	M48A2 C	germ_mkpz_m48a2c_default	Germany	5	typeMediumTank	gamedata/weapons/groundModels_weapons/90mm_Kanone_M41_user_cannon.blk	64	43650	825	75	10	5.9988	0
-germ_mkpz_m48a2ga2	M48A2 G A2	tank_weapon_preset_default	Germany	6	typeMediumTank	gamedata/weapons/groundModels_weapons/105mm_L7A3_GA_2_user_cannon.blk	46	43650	825	75	10	0	0
+germ_mkpz_m48a2ga2	M48A2 G A2	tank_weapon_preset_default	Germany	5	typeMediumTank	gamedata/weapons/groundModels_weapons/105mm_L7A3_GA_2_user_cannon.blk	46	43650	825	75	10	0	0
 germ_mkpz_super_m48	M48 Super	tank_weapon_preset_default	Germany	6	typeMediumTank	gamedata/weapons/groundModels_weapons/105mm_L7A3_Radpanzer_user_cannon.blk	46	43650	1000	75	10	0	0
 germ_nbfz_vi	Nb.Fz.	tank_weapon_preset_default	Germany	1	typeMediumTank	gamedata/weapons/groundModels_weapons/75mm_KwK37_for_nbfz_user_cannon.blk	80	23400	290	75	10	0	0
 germ_panther_ii	Panther II	germ_panther_II_default	Germany	4	typeMediumTank	gamedata/weapons/groundModels_weapons/88mm_Kwk43_for_panther_II_user_cannon.blk	50	47000	900	75	10	7.496252	0
@@ -479,10 +483,11 @@ it_as_42_metropolitana	AS 42	tank_weapon_preset_default	Italy	1	typeSPAA	gamedat
 it_aubl_74_60_70m	AUBL/74 HVG	tank_weapon_preset_default	Italy	5	typeLightTank	gamedata/weapons/groundModels_weapons/60mm_OTO_HVG_user_cannon.blk	38	5500	160	75	30	0	0.5
 it_b1_centauro	Centauro I 105	tank_weapon_preset_default	Italy	6	typeLightTank	gamedata/weapons/groundModels_weapons/105mm_OTO_Melara_ROMOR_user_cannon.blk	38	5500	520	75	30	0	0
 it_b1_centauro_romor	Centauro I 105 R	tank_weapon_preset_default	Italy	6	typeLightTank	gamedata/weapons/groundModels_weapons/105mm_OTO_Melara_ROMOR_user_cannon.blk	38	5500	520	75	30	0	0
-it_breda_52_autocannone	Breda 90/53	tank_weapon_preset_default	Italy	3	typeTankDestroyer	gamedata/weapons/groundModels_weapons/90mm_90_53_mod41_user_cannon.blk	30	11050	115	75	30	0	0.8
+it_breda_52_autocannone	Breda 90/53	tank_weapon_preset_default	Italy	3	typeTankDestroyer	gamedata/weapons/groundModels_weapons/90mm_90_53_mod41_user_cannon.blk	42	11050	115	75	30	0	0.8
 it_btr_80a_hungary	BTR-80A	tank_weapon_preset_default	Italy	5	typeLightTank	gamedata/weapons/groundModels_weapons/30mm_2A72_BTR_user_cannon.blk	300	5500	260	75	30	0	0.3
 it_c1_ariete	Ariete	tank_weapon_preset_default	Italy	7	typeMediumTank	gamedata/weapons/groundModels_weapons/120mm_OTO_Breda_120_44_Ariete_AMV_user_cannon.blk	42	47000	1300	75	10	0	0.37
 it_c1_ariete_certezza	Ariete Certezza	tank_weapon_preset_default	Italy	7	typeMediumTank	gamedata/weapons/groundModels_weapons/120mm_OTO_Breda_120_44_Ariete_AMV_user_cannon.blk	42	47000	1300	75	10	0	0.37
+it_c1_ariete_hitfact_mk2	C1 Hitfact Mk.2	tank_weapon_preset_default	Italy	8	typeLightTank	gamedata/weapons/groundModels_weapons/120mm_OTO_Leonardo_120_45_user_cannon.blk	39	47000	1300	75	10	0	0
 it_c1_ariete_preserie	Ariete (P)	tank_weapon_preset_default	Italy	7	typeMediumTank	gamedata/weapons/groundModels_weapons/120mm_OTO_Breda_120_44_user_cannon.blk	42	47000	1300	75	10	5.9988	0.37
 it_c1_ariete_pso	Ariete PSO	tank_weapon_preset_default	Italy	7	typeMediumTank	gamedata/weapons/groundModels_weapons/120mm_OTO_Breda_120_44_Ariete_AMV_user_cannon.blk	42	47000	1300	75	10	0	0.37
 it_c13_t90	C13 T90	tank_weapon_preset_default	Italy	5	typeLightTank	gamedata/weapons/groundModels_weapons/90mm_Cockerill_Mk_3_user_cannon.blk	28	14250	360	75	10	0	0
@@ -502,7 +507,7 @@ it_kf_41	KF41	tank_weapon_preset_default	Italy	7	typeLightTank	gamedata/weapons/
 it_l3_cc	L3/33 CC	tank_weapon_preset_default	Italy	1	typeTankDestroyer	gamedata/weapons/groundModels_weapons/20mm_Fucile_Controcarri_S_user_cannon.blk	110	31800	43	75	10	0	0.2
 it_l6	L6/40	tank_weapon_preset_default	Italy	1	typeLightTank	gamedata/weapons/groundModels_weapons/20mm_Breda_M35_L6_user_cannon.blk	296	31800	68	75	10	0	0.02
 it_l6_leone	L6/40 (31 Rgt.)	tank_weapon_preset_default	Italy	1	typeLightTank	gamedata/weapons/groundModels_weapons/20mm_Breda_M35_L6_user_cannon.blk	296	31800	68	75	10	0	0.02
-it_lancia_flak38	Lancia 3Ro (Flak.)	tank_weapon_preset_default	Italy	2	typeSPAA	gamedata/Weapons/groundModels_weapons/20mm_FlaK38_wirbelwind_user_cannon.blk	660	11050	93	75	30	0	0.045
+it_lancia_flak38	Lancia 3Ro (Flak.)	tank_weapon_preset_default	Italy	2	typeSPAA	gamedata/weapons/groundModels_weapons/20mm_FlaK38_wirbelwind_user_cannon.blk	660	11050	93	75	30	0	0.045
 it_lancia3ro_100	Lancia 3Ro (100/17)	tank_weapon_preset_default	Italy	1	typeTankDestroyer	gamedata/weapons/groundModels_weapons/100mm_Mod_1914_100_17_user_cannon.blk	72	11050	93	75	30	0	0.5
 it_leopard_1a2	Leopard 1A2	tank_weapon_preset_default	Italy	5	typeMediumTank	gamedata/weapons/groundModels_weapons/105mm_L7A3_user_cannon.blk	60	47000	830	75	10	0	0
 it_leopard_1a5	Leopard 1A5	tank_weapon_preset_default	Italy	6	typeMediumTank	gamedata/weapons/groundModels_weapons/105mm_L7A3_Radpanzer_user_cannon.blk	55	47000	830	75	10	0	0
@@ -591,6 +596,7 @@ jp_m44	M44	tank_weapon_preset_default	Japan	3	typeTankDestroyer	gamedata/weapons
 jp_m47_patton_ii	M47	us_m47_patton_II_default	Japan	5	typeMediumTank	gamedata/weapons/groundModels_weapons/90mm_M36_user_cannon.blk	71	43650	810	75	10	7.496252	0
 jp_m4a3e8_76w_sherman	M4A3 (76) W	jp_m4a3e8_76w_sherman_default	Japan	4	typeMediumTank	gamedata/weapons/groundModels_weapons/76mm_M1_user_cannon.blk	71	33390	500	75	10	0	0
 jp_m60a3_tts	M60A3 TTS	tank_weapon_preset_default	Japan	6	typeMediumTank	gamedata/weapons/groundModels_weapons/105mm_M68_XM_user_cannon.blk	63	43650	750	75	10	0	0
+jp_mmpm	MMPM	tank_weapon_preset_default	Japan	7	typeTankDestroyer	gamedata/weapons/groundModels_weapons/140mm_mpm_mr_rocket_launchr_user_cannon.blk	6	50000	170	75	30	0	0
 jp_navy_120mm_spg	Chi-Ha LG	tank_weapon_preset_default	Japan	2	typeTankDestroyer	gamedata/weapons/groundModels_weapons/120mm_10th_Year_type_user_cannon.blk	10	9700	200	75	10	0	0
 jp_oplot_t	BM Oplot-T	tank_weapon_preset_default	Japan	8	typeMediumTank	gamedata/weapons/groundModels_weapons/125mm_KBA_3_user_cannon.blk	46	51100	1200	75	10	0	0
 jp_pzkpfw_vi_ausf_e_tiger	Heavy Tank No.6	jp_pzkpfw_VI_ausf_e_tiger_default	Japan	4	typeHeavyTank	gamedata/weapons/groundModels_weapons/88mm_Kwk36_user_cannon.blk	92	56500	700	75	10	0	0
@@ -663,6 +669,7 @@ jp_type_98_ke_ni	Ke-Ni	tank_weapon_preset_default	Japan	1	typeLightTank	gamedata
 jp_type_98_ta_se	Ta-Se	tank_weapon_preset_default	Japan	1	typeLightTank	gamedata/weapons/groundModels_weapons/20mm_Type98_user_cannon.blk	400	9700	130	75	10	0	0.04
 jp_type_99	Type 99	tank_weapon_preset_default	Japan	5	typeTankDestroyer	gamedata/weapons/groundModels_weapons/155mm_type_99_l52_user_cannon.blk	30	47000	600	75	10	0	0
 sw_a_34_comet	Comet I	uk_a_34_comet_default	Sweden	3	typeMediumTank	gamedata/weapons/groundModels_weapons/77mm_QQF_Mk_II_L50_user_cannon.blk	61	47000	600	75	10	6.993007	0
+sw_aero_mr_vp	MR-VP	tank_weapon_preset_default	Sweden	1	typeLightTank	gamedata/weapons/groundModels_weapons/7_62mm_dt_aero_user_machinegun.blk	693	50000	110	60	10	0	0
 sw_asrad_r	ASRAD-R	tank_weapon_preset_default	Sweden	7	typeSPAA	gamedata/weapons/groundModels_weapons/105mm_Rbs_70_ASRAD_launcher_user_cannon.blk	8	17550	215	75	10	0	0
 sw_bkan_1c	Bkan 1C	tank_weapon_preset_default	Sweden	4	typeTankDestroyer	gamedata/weapons/groundModels_weapons/155mm_Bkan_user_cannon.blk	14	35000	600	75	10	0	0
 sw_bmp_2md	BMP-2MD	tank_weapon_preset_default	Sweden	6	typeLightTank	gamedata/weapons/groundModels_weapons/30mm_2a42_md_user_cannon.blk	500	13200	300	75	10	0	0.03
@@ -680,7 +687,7 @@ sw_ikv_103	Ikv 103	tank_weapon_preset_default	Sweden	3	typeTankDestroyer	gamedat
 sw_ikv_72	Ikv 72	tank_weapon_preset_default	Sweden	1	typeTankDestroyer	gamedata/weapons/groundModels_weapons/75mm_kan_m41_open_turret_user_cannon.blk	42	24000	145	75	10	0	0
 sw_ikv_73	Ikv 73	tank_weapon_preset_default	Sweden	2	typeMediumTank	gamedata/weapons/groundModels_weapons/75mm_kan_m41_user_cannon.blk	59	13700	410	75	10	0	0
 sw_ikv_91	Ikv 91	tank_weapon_preset_default	Sweden	5	typeLightTank	gamedata/weapons/groundModels_weapons/90mm_Bofors_ikv_user_cannon.blk	59	47000	330	75	10	0	0
-sw_ikv_91_105	Ikv 91-105	sw_ikv_91_105_default	Sweden	6	typeLightTank	gamedata/weapons/groundModels_weapons/105mm_Bofors_Ikv_user_cannon.blk	40	47000	360	75	10	0	0
+sw_ikv_91_105	Ikv 91-105	sw_ikv_91_105_default	Sweden	6	typeLightTank	gamedata/weapons/groundModels_weapons/105mm_Bofors_ikv_user_cannon.blk	40	47000	360	75	10	0	0
 sw_itpsv_90	ItPsV Leopard	tank_weapon_preset_default	Sweden	6	typeSPAA	gamedata/weapons/groundModels_weapons/35mm_Oerlikon_KDA_marksman_user_cannon.blk	250	47000	1500	75	10	0	0.045
 sw_k9_vidar	VIDAR	tank_weapon_preset_default	Sweden	5	typeTankDestroyer	gamedata/weapons/groundModels_weapons/155mm_CN98_user_cannon.blk	48	13700	1000	75	10	0	1
 sw_kungstiger	Kungstiger	tank_weapon_preset_default	Sweden	4	typeHeavyTank	gamedata/weapons/groundModels_weapons/88mm_Kwk43_user_cannon.blk	70	68000	600	75	10	7.496252	0.3
@@ -851,7 +858,7 @@ uk_fv102_striker	Striker	tank_weapon_preset_default	Great Britain	6	typeTankDest
 uk_fv107_scimitar	Scimitar	tank_weapon_preset_default	Great Britain	5	typeLightTank	gamedata/weapons/groundModels_weapons/30mm_L21A1_RARDEN_user_cannon.blk	165	13200	195	75	10	0	0
 uk_fv107_scimitar_mk2	Scimitar Mk.2	tank_weapon_preset_default	Great Britain	6	typeLightTank	gamedata/weapons/groundModels_weapons/30mm_L21A1_RARDEN_user_cannon.blk	165	13200	235	75	10	0	0
 uk_fv221_caernarvon	Caernarvon	uk_fv221_caernarvon_default	Great Britain	5	typeHeavyTank	gamedata/weapons/groundModels_weapons/84mm_QQF_20pdr_Mk_I_user_cannon.blk	65	47000	821	75	10	6.25	0
-uk_fv4004_conway	Conway	tank_weapon_preset_default	Great Britain	4	typeMediumTank	gamedata/weapons/groundModels_weapons/120mm_QQF_Tk_L1A1_user_cannon.blk	20	30000	635	75	10	0	0
+uk_fv4004_conway	Conway	tank_weapon_preset_default	Great Britain	4	typeMediumTank	gamedata/weapons/groundModels_weapons/120mm_QQF_Tk_L1A1_user_cannon.blk	20	30000	640	75	10	0	0
 uk_fv4005	FV4005	tank_weapon_preset_default	Great Britain	4	typeTankDestroyer	gamedata/weapons/groundModels_weapons/183mm_QF_L4_user_cannon.blk	12	47000	650	75	10	0	0
 uk_fv4202	FV4202	tank_weapon_preset_default	Great Britain	4	typeMediumTank	gamedata/weapons/groundModels_weapons/84mm_QQF_20pdr_Mk_I_fume_extractor_user_cannon.blk	50	54000	510	75	10	6.25	0
 uk_fv438_swingfire	Swingfire	tank_weapon_preset_default	Great Britain	5	typeTankDestroyer	gamedata/weapons/groundModels_weapons/170mm_bae_swingfire_fv438_launcher_user_cannon.blk	7	24000	240	75	10	0	0
@@ -876,7 +883,7 @@ uk_matilda_hedgehog	Matilda Hedgehog	tank_weapon_preset_default	Great Britain	2	
 uk_mk1_grant	Grant I	tank_weapon_preset_default	Great Britain	2	typeMediumTank	gamedata/weapons/groundModels_weapons/37mm_M5_user_cannon_for_M3_Lee.blk	128	31800	400	75	10	0	0
 uk_olifant_mk_1a	Olifant Mk.1A	tank_weapon_preset_default	Great Britain	6	typeMediumTank	gamedata/weapons/groundModels_weapons/105mm_GT3_user_cannon.blk	72	47000	750	75	10	0	0
 uk_olifant_mk_2	Olifant Mk.2	uk_olifant_mk_2_default	Great Britain	6	typeMediumTank	gamedata/weapons/groundModels_weapons/105mm_GT_8_user_cannon.blk	64	5500	1050	75	10	0	0.5
-uk_olifant_optimering	Optimering	tank_weapon_preset_default	Great Britain	6	typeMediumTank	gamedata/Weapons/groundModels_weapons/105mm_GT_8_user_cannon.blk	57	50000	1050	75	10	5	0.5
+uk_olifant_optimering	Optimering	tank_weapon_preset_default	Great Britain	6	typeMediumTank	gamedata/weapons/groundModels_weapons/105mm_GT_8_user_cannon.blk	57	50000	1050	75	10	5	0.5
 uk_ram_90mm_aa	QF 3.7 Ram	tank_weapon_preset_default	Great Britain	3	typeTankDestroyer	gamedata/weapons/groundModels_weapons/94mm_QF_Mk1_user_cannon.blk	44	9500	800	75	10	0	0
 uk_ratel_20	Ratel 20	tank_weapon_preset_default	Great Britain	4	typeLightTank	gamedata/weapons/groundModels_weapons/20mm_GI_2_user_cannon.blk	1200	5500	310	75	30	0	0.1
 uk_ratel_90	Ratel 90	tank_weapon_preset_default	Great Britain	4	typeLightTank	gamedata/weapons/groundModels_weapons/90mm_GT_2_user_cannon.blk	53	5500	310	75	30	0	1
@@ -920,7 +927,8 @@ uk_ystervark_spaa	Ystervark	tank_weapon_preset_default	Great Britain	3	typeSPAA	
 us_adats_bradley	ADATS	tank_weapon_preset_default	USA	8	typeSPAA	gamedata/weapons/groundModels_weapons/25mm_M242_HR_user_cannon.blk	200	17550	507	75	10	0	0.01
 us_ags_teledyne	AGS	tank_weapon_preset_default	USA	7	typeLightTank	gamedata/weapons/groundModels_weapons/105mm_M68A1_AGS_user_cannon.blk	30	23040	600	75	10	0	0
 us_ai_aew_radar_tps_59	AN/TPS-59 radar	tank_weapon_preset_default	Event / Experimental	0	typeLightTank		0	5000	1	0	0	0	0
-us_ai_mlrs_atacms_m270	TBM ATACMS	tank_weapon_preset_default	Event / Experimental	0	typeTankDestroyer	gamedata/Weapons/groundModels_weapons/610mm_atacms_rocket_launcher.blk	2	24756	600	75	10	0	0
+us_ai_coastal_asm_hcds_harpoon	Harpoon" CDMS	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/weapons/groundModels_weapons/343mm_rgm_84d_rocket_launcher.blk	4	43700	525	75	10	0	0
+us_ai_mlrs_atacms_m270	TBM ATACMS	tank_weapon_preset_default	Event / Experimental	0	typeTankDestroyer	gamedata/weapons/groundModels_weapons/610mm_atacms_rocket_launcher.blk	2	24756	600	75	10	0	0
 us_ai_mlrs_m270	M270 MLRS	tank_weapon_preset_default	Event / Experimental	0	typeTankDestroyer	gamedata/weapons/groundModels_weapons/227mm_m270_rocket_launcher.blk	12	24756	600	75	10	0	0
 us_ai_sam_launcher_m192	I-HAWK" launcher	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/weapons/groundModels_weapons/370mm_I_HAWK_rocket_launcher.blk	3	5000	1	0	0	0	0
 us_ai_sam_launcher_m192_early	HAWK" launcher	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/weapons/groundModels_weapons/370mm_MIM_23A_HAWK_rocket_launcher.blk	3	5000	1	0	0	0	0
@@ -942,6 +950,7 @@ us_halftrack_m13	M13 MGMC	us_halftrack_m13_default	USA	1	typeSPAA	gamedata/weapo
 us_halftrack_m15	M15 CGMC	us_halftrack_m15_default	USA	1	typeSPAA	gamedata/weapons/groundModels_weapons/37mm_M1A2_user_cannon.blk	240	9000	148	75	10	0	0
 us_halftrack_m16	M16 MGMC	us_halftrack_m16_default	USA	2	typeSPAA	gamedata/weapons/groundModels_weapons/12_7mm_M2_HB_user_machinegun_for_M15.blk	1200	11050	148	75	10	0	0.03
 us_halftrack_m3_75mm_gmc	M3 GMC	tank_weapon_preset_default	USA	1	typeTankDestroyer	gamedata/weapons/groundModels_weapons/75mm_m1897a4_user_cannon.blk	60	9000	148	75	10	0	0
+us_himag	HIMAG	tank_weapon_preset_default	USA	7	typeLightTank	gamedata/Weapons/groundModels_weapons/75mm_admag_user_cannon.blk	30	50000	1521	75	10	1	0
 us_hstv_l	HSTV-L	us_hstv_l_default	USA	7	typeLightTank	gamedata/weapons/groundModels_weapons/75mm_XM274_Ares_user_cannon.blk	26	23040	650	75	10	1	0
 us_lav_ad	LAV-AD	tank_weapon_preset_default	USA	7	typeSPAA	gamedata/weapons/groundModels_weapons/25mm_GAU_12U_Equalizer_user_cannon.blk	1155	5500	275	75	30	0	0
 us_losat_ccv	LOSAT	tank_weapon_preset_default	USA	7	typeTankDestroyer	gamedata/weapons/groundModels_weapons/162mm_MGM166_launcher_user_cannon.blk	12	20000	575	75	10	0	0
@@ -959,6 +968,7 @@ us_m103	M103	tank_weapon_preset_default	USA	5	typeHeavyTank	gamedata/weapons/gro
 us_m109a1	M109A1	tank_weapon_preset_default	USA	4	typeTankDestroyer	gamedata/weapons/groundModels_weapons/155mm_M185_user_cannon.blk	28	47000	405	75	10	0	0
 us_m1128_mgs	M1128	tank_weapon_preset_default	USA	7	typeLightTank	gamedata/weapons/groundModels_weapons/105mm_M68A1_E8_user_cannon.blk	18	5500	350	75	30	0	0
 us_m1128_wolfpack	M1128 Wolfpack	tank_weapon_preset_default	USA	7	typeLightTank	gamedata/weapons/groundModels_weapons/105mm_M68A1_E8_user_cannon.blk	18	5500	350	75	30	0	0
+us_m1134	M1134	tank_weapon_preset_default	USA	6	typeTankDestroyer	gamedata/weapons/groundModels_weapons/127mm_BGM_71_tow_M3A3_launcher_user_cannon.blk	12	50000	350	75	30	0	0
 us_m1296_dragoon	M1296	tank_weapon_preset_default	USA	6	typeLightTank	gamedata/weapons/groundModels_weapons/30mm_xm_813_user_cannon.blk	624	5500	350	75	30	0	0.02
 us_m163_vulcan	M163	us_m163_vulcan_default	USA	5	typeSPAA	gamedata/weapons/groundModels_weapons/20mm_M168_user_cannon.blk	2200	17550	212	75	10	0	0
 us_m18_hellcat	M18 GMC	us_m18_hellcat_default	USA	3	typeLightTank	gamedata/weapons/groundModels_weapons/76mm_M1_open_turret_user_cannon.blk	45	17690	460	75	10	6.060606	0
@@ -1064,7 +1074,7 @@ us_skink_aa_kit_3rank	Skink (Hell)	uk_skink_aa_default	USA	3	typeSPAA	gamedata/w
 us_sl_amraam_fcs	CLAWS (TADS)	tank_weapon_preset_default	USA	8	typeSPAA		0	5500	160	75	30	0	0
 us_sl_amraam_launcher	CLAWS (TEL)	tank_weapon_preset_default	USA	8	typeSPAA	gamedata/weapons/groundModels_weapons/178mm_sl_amraam_user_cannon.blk	4	5500	160	75	30	0	0
 us_stingray	Stingray	tank_weapon_preset_default	USA	6	typeLightTank	gamedata/weapons/groundModels_weapons/105mm_LRF_user_cannon.blk	32	23040	535	75	10	0	0.2
-us_stingray_2	Stingray II	tank_weapon_preset_default	USA	6	typeLightTank	gamedata/Weapons/groundModels_weapons/105mm_LRF_user_cannon.blk	32	50000	550	75	10	0	0
+us_stingray_2	Stingray II	tank_weapon_preset_default	USA	6	typeLightTank	gamedata/weapons/groundModels_weapons/105mm_LRF_user_cannon.blk	32	50000	550	75	10	0	0
 us_t114	T114	tank_weapon_preset_default	USA	5	typeLightTank	gamedata/weapons/groundModels_weapons/106mm_M40A1C_T114_user_cannon.blk	20	54000	160	75	10	0	0
 us_t14	T14	us_t14_default	USA	3	typeHeavyTank	gamedata/weapons/groundModels_weapons/75mm_m3_user_cannon.blk	72	31800	500	75	10	0	0
 us_t18_e2	T18E2	tank_weapon_preset_default	USA	2	typeLightTank	gamedata/weapons/groundModels_weapons/57mm_M1_user_cannon.blk	64	5500	250	75	30	0	1
@@ -1111,7 +1121,11 @@ ussr_9a35_m2	Strela-10M2	ussr_9a35_m2_default	USSR / Russia	7	typeSPAA	gamedata/
 ussr_9p149	Shturm-S	tank_weapon_preset_default	USSR / Russia	6	typeTankDestroyer	gamedata/weapons/groundModels_weapons/130mm_9M114_launcher_user_cannon.blk	12	16500	240	75	10	0	0
 ussr_9p157	Khrizantema-S	tank_weapon_preset_default	USSR / Russia	6	typeTankDestroyer	gamedata/weapons/groundModels_weapons/152mm_9M123_launcher_user_cannon.blk	16	24000	500	75	10	0	0
 ussr_a_12_mk_2_matilda_2a_f96	MK-II "Matilda"	tank_weapon_preset_default	USSR / Russia	2	typeHeavyTank	gamedata/weapons/groundModels_weapons/76mm_F96_user_cannon.blk	54	50000	190	75	10	0	0
+ussr_aero_nkl_26	NKL-26	tank_weapon_preset_default	USSR / Russia	1	typeLightTank	gamedata/weapons/groundModels_weapons/7_62mm_dt_aero_user_machinegun.blk	693	50000	110	60	10	0	0
+ussr_aero_nkl_26_42	NKL-26-42	tank_weapon_preset_default	USSR / Russia	1	typeLightTank	gamedata/weapons/groundModels_weapons/7_62mm_dt_aero_user_machinegun.blk	378	50000	110	60	10	0	0
 ussr_ai_aew_radar_55j6	Nebo" radar	tank_weapon_preset_default	Event / Experimental	0	typeLightTank		0	5000	1	0	0	0	0
+ussr_ai_coastal_asm_3k60_bal	Bal" CDMS	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/weapons/groundModels_weapons/420mm_3k60_bal_rocket_launcher.blk	8	43700	525	75	10	0	0
+ussr_ai_coastal_asm_4k51_rubezh	Rubezh" CDMS	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/weapons/groundModels_weapons/760mm_4k40_rubezh_rocket_launcher.blk	2	43700	525	75	10	0	0
 ussr_ai_mlrs_9a52_2_smerch	Smerch" MLRS	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/weapons/groundModels_weapons/300mm_9k58_rocket_launcher.blk	12	43700	525	75	10	0	0
 ussr_ai_sam_launcher_5p85se	S-300" launcher	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/weapons/groundModels_weapons/508mm_s300ps_5v55_rocket_launcher.blk	4	43240	1	0	0	0	0
 ussr_ai_sam_launcher_9a310	BUK" TELAR	tank_weapon_preset_default	Event / Experimental	0	typeSPAA	gamedata/weapons/groundModels_weapons/400mm_buk_9m38_early_rocket_launcher.blk	4	40400	840	75	10	0	0
@@ -1123,8 +1137,9 @@ ussr_ai_sam_radar_9s18	BUK" TADS	tank_weapon_preset_default	Event / Experimental
 ussr_ai_sam_radar_9s18m1	BUK-M1" TADS	tank_weapon_preset_default	Event / Experimental	0	typeSPAA		0	40400	840	75	10	0	0
 ussr_ai_sam_radar_p_12	P-12 radar	tank_weapon_preset_default	Event / Experimental	0	typeLightTank		0	5000	1	0	0	0	0
 ussr_ai_sam_radar_snr_75	SNR-75 radar	tank_weapon_preset_default	Event / Experimental	0	typeLightTank		0	5000	1	0	0	0	0
-ussr_ai_tbm_9k720_k_iskander	Iskander-K" GLCM	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/Weapons/groundModels_weapons/500mm_9k720_k_rocket_launcher.blk	2	18145	300	75	10	0	0
-ussr_ai_tbm_9k720_m_iskander	Iskander-M" TBM	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/Weapons/groundModels_weapons/920mm_9k720_m_rocket_launcher.blk	2	18145	300	75	10	0	0
+ussr_ai_tbm_9k72_elbrus	Elbrus" TBM	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/weapons/groundModels_weapons/880mm_9k72_rocket_launcher.blk	1	18145	300	75	10	0	0
+ussr_ai_tbm_9k720_k_iskander	Iskander-K" GLCM	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/weapons/groundModels_weapons/500mm_9k720_k_rocket_launcher.blk	2	18145	300	75	10	0	0
+ussr_ai_tbm_9k720_m_iskander	Iskander-M" TBM	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/weapons/groundModels_weapons/920mm_9k720_m_rocket_launcher.blk	2	18145	300	75	10	0	0
 ussr_ai_tbm_9k79_tochka	Tochka" TBM	tank_weapon_preset_default	Event / Experimental	0	typeLightTank	gamedata/weapons/groundModels_weapons/650mm_9k79_rocket_launcher.blk	1	18145	300	75	10	0	0
 ussr_apc_bmp_1	BMP-1	ussr_bmp_1_default	Event / Experimental	0	typeLightTank	gamedata/weapons/groundModels_weapons/73mm_2A28_user_cannon.blk	40	13200	300	75	10	0	0.1
 ussr_apc_btr_152	BTR-152	ussr_btr_152a_default	Event / Experimental	0	typeLightTank		0	9000	110	75	30	0	0
@@ -1289,6 +1304,7 @@ ussr_t_72b3_arena_m	T-72B3A	tank_weapon_preset_default	USSR / Russia	8	typeMediu
 ussr_t_72m2_moderna	T-72M2 Moderna	ussr_t_72m2_moderna_default	USSR / Russia	7	typeMediumTank	gamedata/weapons/groundModels_weapons/125mm_2A46MS_user_cannon.blk	44	50000	850	75	10	0	0
 ussr_t_80	T-80	tank_weapon_preset_default	USSR / Russia	2	typeLightTank	gamedata/weapons/groundModels_weapons/45mm_20K_user_cannon.blk	94	11600	170	75	10	2.5	0
 ussr_t_80b	T-80B	ussr_t_80b_default	USSR / Russia	7	typeMediumTank	gamedata/weapons/groundModels_weapons/125mm_2A46_2_user_cannon.blk	38	50000	1100	75	10	0	0
+ussr_t_80bv_rm	T-80BV-RM	tank_weapon_preset_default	USSR / Russia	8	typeMediumTank	gamedata/weapons/groundModels_weapons/125mm_2A46_M1_T_80BVMRM_user_cannon.blk	38	50000	1400	75	10	0	0
 ussr_t_80bvm	T-80BVM	ussr_t_80bvm_default	USSR / Russia	8	typeMediumTank	gamedata/weapons/groundModels_weapons/125mm_2A46_M1_T_80BVM_user_cannon.blk	38	50000	1250	75	10	0	0
 ussr_t_80u	T-80U	tank_weapon_preset_default	USSR / Russia	7	typeMediumTank	gamedata/weapons/groundModels_weapons/125mm_2A46_M1_T_80U_user_cannon.blk	45	50000	1250	75	10	0	0
 ussr_t_80u_race	T-80U	tank_weapon_preset_default	USSR / Russia	7	typeMediumTank	gamedata/weapons/groundModels_weapons/125mm_2A46_M1_T_80U_user_cannon.blk	45	50000	1250	75	10	0	0

@@ -13,6 +13,7 @@ cn_hq_11_search_ai	HQ-11 TA	5	search	45000	radar	tws	4
 cn_hq_17_search	HQ-17 TA	5	search	45000	radar	search		
 cn_hq_17_track	HQ-17 TT	9	track	30000	radar	lock,radarTrack,track	2	1
 cn_j_16_mlws	S740				mlws			
+cn_j_35_mlws	MLWS				mlws			
 cn_jl_10a	JL-10A	8	search	150000	radar	acmLock,bvrLock,gtmTrack,illumination,main,search,searchModes,track,tws,velocityLock	4	
 cn_jl_10ag	JL-10A	8	search	150000	radar	acmLock,bvrLock,gtmTrack,helmetDesignation,illumination,main,search,searchModes,track,tws,velocityLock	4	
 cn_jl_7a	JL-7A	8	search	30000	radar	lock,search,track		
@@ -21,6 +22,7 @@ cn_kj8602a	KJ8602A				rwr
 cn_klj_10a	KLJ-10A	8	search	200000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,track,tws,velocityLock	8	1
 cn_klj_7	KLJ-7	8	search	100000	radar	acmLock,bvrLock,illumination,main,search,searchModes,track,tws,velocityLock	2	
 cn_klj_j16	KLJ-16	8	search	200000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,track,tws,velocityLock	8	1
+cn_klj_j35	KLJ-35	8	search	150000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws	8	1
 cn_krkz2200	K/RKZ				rwr			
 cn_krkz2200_j_15t	K/RKZ				rwr			
 cn_pgz_09_search	PGZ-09 TA	8	search	20000	radar	search		
@@ -127,6 +129,7 @@ jp_j_apr_3	J/APR-3				rwr
 jp_j_apr_4	J/APR-4				rwr			
 jp_j_apr_6	J/APR-6				rwr			
 jp_j_asq_2	J/ASQ-2				rwr			
+jp_mmpm_track	MMPM TA	10	search	10000	radar	lock,search,searchModes,track		
 jp_type_03_search	Type 03 TA	5	search	100000	radar	tws	4	
 jp_type_81_search	Type 81 TA	8	search	60000	radar	tws	4	
 jp_type_87_track	Type-87 TT	9	track	20000	radar	lock,track		1
@@ -154,6 +157,7 @@ su_1rs1_ai	1RS1	5	search	10	radar	search
 su_1rs2	1RS2	10	track	40000	radar	lock,radarTrack,track	4	1
 su_1rs2_3	1RS2-3	10	track	90000	radar	lock,radarTrack,track	4	1
 su_1rs2_ai	1RS2	10	track	30000	radar	lock,radarTrack,track	4	1
+su_3ts51_garpun_rubezh_search_and_track_ai	3Ts25 Garpun	0	search	150000	radar	lock,search,standbyOrSearch,track		
 su_55zh6	55ZH6	5	search	200000	radar	search		
 su_5n63s	5N63S	8	track	180000	radar	illumination,lock,track		
 su_5n63s_search_and_track	5N63S	8	search	180000	radar	illumination,lock,search,standbyOrSearch,track		
@@ -193,6 +197,7 @@ su_kopio_25	N019	8	search	45000	radar	acmLock,bvrLock,gtmTrack,illumination,main
 su_l_370_2	L-370-2				mlws			
 su_l-082	L-082				mlws			
 su_l-140	L-140				lws			
+su_mig_29_m_2_mlws	MLWS				mlws			
 su_mig_35_lws	LWS				lws			
 su_mig_35_mlws	MLWS				mlws			
 su_mr_123	MR-123	8	track	45000	radar	lock,track		
@@ -202,8 +207,9 @@ su_n_001ve	N001	8	search	50000	radar	gtmTrack,helmetDesignation,illumination,irs
 su_n_001vep	N001	8	search	50000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws	2	1
 su_n_010	N010	8	search	55000	radar	helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws	1	1
 su_n_010a	N010A	8	search	200000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,track,tws,velocityLock	6	1
-su_n_010m	N010	8	search	55000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws	4	1
-su_n_010m_ols_ue	N010	8	search	55000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws	4	1
+su_n_010m	N010	8	search	55000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws,velocityLock	4	1
+su_n_010m_ols_ue	N010	8	search	55000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws,velocityLock	4	1
+su_n_010me_ols_ue	N010	8	search	55000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws,velocityLock	4	1
 su_n_011m	N011M	8	search	120000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,track,tws,velocityLock	4	1
 su_n_011r	N011R	8	search	120000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,track,tws,velocityLock	8	1
 su_n_019	N019	8	search	50000	radar	helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws	1	1
@@ -211,6 +217,7 @@ su_n_019e	N019	8	search	50000	radar	helmetDesignation,illumination,irstSearchMod
 su_n_019me	N019	8	search	50000	radar	helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws	2	1
 su_n_025	N-025	10	search	12000	radar	mode,search		
 su_n_035e	N035	8	search	300000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,track,tws,velocityLock	8	1
+su_n_035e_ols_35	N035	8	search	300000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,track,tws,velocityLock	8	1
 su_orion	Orion	8	search	15000	radar	mode,search		
 su_orion_phantasmagoria	ESM	2	search	250000	radar	lock,track,tws		
 su_p_12ma	S75 P12MA	6	search	200000	radar	search		
@@ -240,6 +247,7 @@ su_spo-150-30	SPO-150-30				rwr
 su_spo-150-30m	SPO-150-30M				rwr			
 su_spo-150-30m1	SPO-150-30M.1				rwr			
 su_spo-150-30sm	SPO-150-30SM				rwr			
+su_spo-150-35	SPO-150-35				rwr			
 su_spo-150m_02	SPO-150M-02				rwr			
 su_spo-15l	SPO-15				rwr			
 su_spo-15le	SPO-15LM				rwr			
@@ -249,6 +257,8 @@ su_spo-15s	SPO-15S				rwr
 su_spo-2	SPO-2				rwr			
 su_srd-1	SRD-1	8	track	2000	radar	lock,track		
 su_srd-5	SRD-5	8	track	7000	radar	lock,track		
+su_su_35s_lws	LWS				lws			
+su_su_35s_mlws	MLWS				mlws			
 su_tarang	TARANG				rwr			
 su_thorium	Thorium	8	search	15000	radar	search		
 su_tshu_1_11	su_tshu_1_11				lws			
@@ -278,6 +288,7 @@ sw_utaas_track	UTAAS	-1	track	14000	radar	lock,track
 swd_app_27	APP-27				rwr			
 swd_app_73	APP-73				rwr			
 swd_ar830	AR830				rwr			
+swd_arexis_rwr	Arexis				rwr			
 swd_bow_21	BOW-21				rwr			
 swd_paws_2_jas_39e	PAWS-2				mlws			
 tv_tracker	Auto tracker		track	15000	radar	lock,track		
@@ -335,6 +346,7 @@ us_2caws	2CAWS				mlws
 us_adats_search	ADATS TA	8	search	30000	radar	search		
 us_adats_track	ADATS	-1	track	14000	radar	lock,track		
 us_altas_2q	ALTAS-2Q				lws			
+us_an_aaq_37_das	AN/AAQ-37				mlws			
 us_an_aar_32	AN/AAR-32				mlws			
 us_an_aar_47	AN/AAR-47				mlws			
 us_an_aar_47a_v2	AN/AAR-47A(V)2				mlws			
@@ -412,6 +424,8 @@ us_an_apg_76_an_asx_1	AN/APG-76 / AN/ASX-1	9	search	150000	radar	lock,search,tra
 us_an_apg_78	AN/APG-78	10	search	8000	radar	mode,search		
 us_an_apg_78_v6	AN/APG-78	10	search	16000	radar	mode,search		
 us_an_apg_79	AN/APG-79	8	search	150000	radar	acmLock,bvrLock,gtmTrack,helmetDesignation,illumination,main,search,searchModes,track,tws,velocityLock	12	
+us_an_apg_81	AN/APG-81	8	search	150000	radar	gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws	8	1
+us_an_apg_81_esm	AN/APG-81 ESM	2	search	250000	radar	lock,track,tws		
 us_an_apg_82_v_1	AN/APG-63	8	search	150000	radar	acmLock,bvrLock,gtmTrack,helmetDesignation,illumination,main,search,searchModes,track,tws,velocityLock	12	
 us_an_apg_83	AN/APG-83	8	search	150000	radar	acmLock,bvrLock,gtmTrack,helmetDesignation,illumination,main,search,searchModes,track,tws,velocityLock	12	
 us_an_apq_100	AN/APQ-72	8	search	100000	radar	illumination,lock,search,track		
@@ -451,6 +465,7 @@ us_an_aps_67	AN/APS-67	8	search	45000	radar	search
 us_an_asg_14	AN/ASG-14	8	search	37000	radar	lock,search,track		
 us_an_asg_19	AN/ASG-19	8	search	37000	radar	lock,search,track		
 us_an_asq_213_esm	AN/ASQ-213	2	search	250000	radar	lock,track,tws		
+us_an_asq_239	AN/ASQ-239				rwr			
 us_an_avr-2	AN/AVR-2				lws			
 us_an_avr-2a	AN/AVR-2A				lws			
 us_an_avr-2a_v1	AN/AVR-2A(V)1				lws			

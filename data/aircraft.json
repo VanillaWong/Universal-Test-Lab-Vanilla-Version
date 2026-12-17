@@ -3480,6 +3480,16 @@
     "kind": "Aircraft"
   },
   {
+    "id": "f_16bm_indonesia",
+    "display": "F-16BM Block 20 eMLU Fighting Falcon",
+    "type": "typeFighter",
+    "defaultPreset": "f_16bm_indonesia_default",
+    "nation": "Japan",
+    "rank": 8,
+    "maxLoad": 5420,
+    "kind": "Aircraft"
+  },
+  {
     "id": "f_16c_block_40_barak_2",
     "display": "F-16C Block 40 Barak II",
     "type": "typeFighter",
@@ -3620,6 +3630,86 @@
     "kind": "Aircraft"
   },
   {
+    "id": "f_35a",
+    "display": "F-35A",
+    "type": "typeFighter",
+    "defaultPreset": "f_35a_default",
+    "nation": "USA",
+    "rank": 9,
+    "maxLoad": 8160,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "f_35a_finland",
+    "display": "F-35A",
+    "type": "typeFighter",
+    "defaultPreset": "f_35a_default",
+    "nation": "Sweden",
+    "rank": 9,
+    "maxLoad": 8160,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "f_35a_germany",
+    "display": "F-35A",
+    "type": "typeFighter",
+    "defaultPreset": "f_35a_default",
+    "nation": "Germany",
+    "rank": 9,
+    "maxLoad": 8160,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "f_35a_italy",
+    "display": "F-35A",
+    "type": "typeFighter",
+    "defaultPreset": "f_35a_default",
+    "nation": "Italy",
+    "rank": 9,
+    "maxLoad": 8160,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "f_35a_japan",
+    "display": "F-35A",
+    "type": "typeFighter",
+    "defaultPreset": "f_35a_default",
+    "nation": "Japan",
+    "rank": 9,
+    "maxLoad": 8160,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "f_35a_netherlands",
+    "display": "F-35A",
+    "type": "typeFighter",
+    "defaultPreset": "f_35a_default",
+    "nation": "France",
+    "rank": 9,
+    "maxLoad": 8160,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "f_35a_raaf",
+    "display": "F-35A",
+    "type": "typeFighter",
+    "defaultPreset": "f_35a_default",
+    "nation": "Great Britain",
+    "rank": 9,
+    "maxLoad": 8160,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "f_35i_adir",
+    "display": "F-35I Adir",
+    "type": "typeFighter",
+    "defaultPreset": "f_35a_default",
+    "nation": "Israel",
+    "rank": 9,
+    "maxLoad": 8160,
+    "kind": "Aircraft"
+  },
+  {
     "id": "f_47n_25_re_china",
     "display": "F-47N-25-RE Thunderbolt",
     "type": "typeFighter",
@@ -3646,6 +3736,16 @@
     "defaultPreset": "f_4e_event_default",
     "nation": "USA",
     "rank": 7,
+    "maxLoad": 7257,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "f_4f_kws_lv_wtd61",
+    "display": "F-4F KWS LV (ICE) Phantom II WTD61",
+    "type": "typeFighter",
+    "defaultPreset": "f_4f_kws_lv_wtd61_default",
+    "nation": "Germany",
+    "rank": 8,
     "maxLoad": 7257,
     "kind": "Aircraft"
   },
@@ -7360,6 +7460,16 @@
     "kind": "Aircraft"
   },
   {
+    "id": "j_15",
+    "display": "J-15 Flying Shark",
+    "type": "typeFighter",
+    "defaultPreset": "j_15_default",
+    "nation": "China",
+    "rank": 8,
+    "maxLoad": 6500,
+    "kind": "Aircraft"
+  },
+  {
     "id": "j_15t",
     "display": "J-15T Flying Shark",
     "type": "typeFighter",
@@ -7387,6 +7497,16 @@
     "nation": "USSR / Russia",
     "rank": 6,
     "maxLoad": 7711,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "j_35",
+    "display": "J-35 Blue Shark",
+    "type": "typeFighter",
+    "defaultPreset": "j_35_default",
+    "nation": "China",
+    "rank": 9,
+    "maxLoad": 6500,
     "kind": "Aircraft"
   },
   {
@@ -10140,6 +10260,16 @@
     "kind": "Aircraft"
   },
   {
+    "id": "mig_29k_india",
+    "display": "MiG-29K",
+    "type": "typeFighter",
+    "defaultPreset": "mig_29k_india_default",
+    "nation": "Great Britain",
+    "rank": 8,
+    "maxLoad": 4500,
+    "kind": "Aircraft"
+  },
+  {
     "id": "mig_29kr_9_41r",
     "display": "MiG-29KR (9-41R)",
     "type": "typeFighter",
@@ -10157,6 +10287,16 @@
     "nation": "USSR / Russia",
     "rank": 8,
     "maxLoad": 4500,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "mig_29m2_egypt",
+    "display": "MiG-29M2",
+    "type": "typeFighter",
+    "defaultPreset": "mig_29m2_egypt_default",
+    "nation": "USSR / Russia",
+    "rank": 8,
+    "maxLoad": 6500,
     "kind": "Aircraft"
   },
   {
@@ -10616,6 +10756,16 @@
     "defaultPreset": "mirage_2000_5f_4x_mica_em_2x_r_550_magic_2_default",
     "nation": "Other",
     "rank": 0,
+    "maxLoad": 6200,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "mirage_2000_9ead_uae",
+    "display": "Mirage 2000-9EAD",
+    "type": "typeFighter",
+    "defaultPreset": "mirage_2000_9ead_uae_default",
+    "nation": "France",
+    "rank": 8,
     "maxLoad": 6200,
     "kind": "Aircraft"
   },
@@ -11196,6 +11346,16 @@
     "defaultPreset": "p_108b_34x50kg_t",
     "nation": "Italy",
     "rank": 3,
+    "maxLoad": 0,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "p_35a",
+    "display": "P-35A",
+    "type": "typeFighter",
+    "defaultPreset": "p_35a_default",
+    "nation": "USA",
+    "rank": 2,
     "maxLoad": 0,
     "kind": "Aircraft"
   },
@@ -12417,6 +12577,16 @@
     "nation": "China",
     "rank": 4,
     "maxLoad": 4400,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "r_38_belgium",
+    "display": "R-38",
+    "type": "typeFighter",
+    "defaultPreset": "r_38_belgium_default",
+    "nation": "France",
+    "rank": 2,
+    "maxLoad": 0,
     "kind": "Aircraft"
   },
   {
@@ -13774,6 +13944,16 @@
     "display": "SPAD S.XIII",
     "type": "typeFighter",
     "defaultPreset": "spad_13_default",
+    "nation": "France",
+    "rank": 1,
+    "maxLoad": 0,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "spad_13_event",
+    "display": "SPAD S.XIII",
+    "type": "typeFighter",
+    "defaultPreset": "spad_13_default",
     "nation": "Great Britain",
     "rank": 1,
     "maxLoad": 0,
@@ -14200,6 +14380,16 @@
     "kind": "Aircraft"
   },
   {
+    "id": "su_22m4_iriaf",
+    "display": "Su-22M4",
+    "type": "typeFighter",
+    "defaultPreset": "su_22m4_iriaf_default",
+    "nation": "USSR / Russia",
+    "rank": 7,
+    "maxLoad": 4160,
+    "kind": "Aircraft"
+  },
+  {
     "id": "su_22um3k",
     "display": "Su-22UM3K",
     "type": "typeFighter",
@@ -14386,6 +14576,16 @@
     "defaultPreset": "su_34_default",
     "nation": "USSR / Russia",
     "rank": 8,
+    "maxLoad": 8040,
+    "kind": "Aircraft"
+  },
+  {
+    "id": "su_35s",
+    "display": "Su-35S",
+    "type": "typeFighter",
+    "defaultPreset": "su_35s_default",
+    "nation": "USSR / Russia",
+    "rank": 9,
     "maxLoad": 8040,
     "kind": "Aircraft"
   },

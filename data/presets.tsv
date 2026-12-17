@@ -21,6 +21,7 @@ a_10a_early	a_10a_early_suu_23a	suu 23a pod slot5; suu 23a pod slot6
 a_10a_early	a_10a_early_suu_23a_aim_9l	us aim9l sidewinder lm default; suu 23a pod slot5; suu 23a pod slot6; us aim9l sidewinder rm default
 a_10a_early	a_10a_early_2000lb_mk_84_air	6x us 2000lb mk 84 ldgp air
 a_10a_early	a_10a_early_2000lb_mk_84_air_aim_9l	us aim9l sidewinder lm default; 6x us 2000lb mk 84 ldgp air; us aim9l sidewinder rm default
+a_10a_early	a_10a_early_bl755	10x bl755
 a_10a_early	a_10a_early_cbu_87b	10x cbu 87b
 a_10a_early	a_10a_early_cbu_58b	6x cbu 58b; 4x cbu 58b x3
 a_10a_late	a_10a_default	no suspended armament
@@ -38,6 +39,7 @@ a_10a_late	a_10a_late_3x_agm_65d	2x us agm 65d x 3
 a_10a_late	a_10a_late_3x_agm_65d_aim_9l	2x us aim9l sidewinder; 2x us agm 65d x 3
 a_10a_late	a_10a_late_aim_9l	2x us aim9l sidewinder
 a_10a_late	a_10a_late_2000lb_mk_84_air	6x us 2000lb mk 84 ldgp air
+a_10a_late	a_10a_late_bl755	10x bl755
 a_10a_late	a_10a_late_cbu_87b	10x cbu 87b
 a_10a_late	a_10a_late_cbu_58b	6x cbu 58b; 4x cbu 58b x3
 a_10c	a_10c_default	ptb slot4; ptb slot6; ptb slot8
@@ -815,7 +817,7 @@ amx	amx_mk82_default	4x mk 82; mk 82 fuse
 amx	amx_mk82	2x mk 82; 2x mk 82 x2; mk 82 x2 fuse
 amx	amx_mk82_snakeye	2x mk 82 snakeye; 2x mk 82 snakeye x2; mk 82 snakeye x2 fuse
 amx	amx_mk83	4x mk 83; mk 83 x2
-amx	amx_bl755	4x bl755; bl755 fuse
+amx	amx_bl755	2x bl755; 2x bl755 x2; bl755 x2 fuse
 amx	amx_mk84	2x mk 84; mk 84 fuse
 amx	amx_gbu_12	2x gbu 12; 2x gbu 12 x2; pdlct s pod
 amx	amx_gbu_16	4x gbu 16; pdlct s pod
@@ -899,6 +901,8 @@ av_8b_na	av_8b_plus_gbu_12	2x us gbu 12 x2; 2x us gbu 12 x3; litening pod
 av_8b_na	av_8b_plus_gbu_12_aim_9l	2x aim9l default; 2x us gbu 12 x2; 2x us gbu 12 x3; litening pod
 av_8b_na	av_8b_plus_gbu_16	4x us gbu 16; litening pod
 av_8b_na	av_8b_plus_agm_154a1	4x agm 154a1
+av_8b_na	av_8b_plus_agm_154c1	4x agm 154c1
+av_8b_na	av_8b_plus_agm_154a	4x agm 154a
 av_8b_na	av_8b_plus_gbu_16_aim_9l	2x aim9l default; 4x us gbu 16; litening pod
 av_8b_na	av_8b_na_agm_65e	4x agm 65e
 av_8b_na	av_8b_na_agm_65e_aim_9l	2x aim9l default; 4x agm 65e
@@ -925,6 +929,8 @@ av_8b_plus	av_8b_plus_gbu_54	2x us gbu 54; 2x us gbu 54 x2; litening pod
 av_8b_plus	av_8b_plus_gbu_12	2x us gbu 12 x2; 2x us gbu 12 x3; litening pod
 av_8b_plus	av_8b_plus_gbu_16	4x us gbu 16; litening pod
 av_8b_plus	av_8b_plus_agm_154a1	4x agm 154a1
+av_8b_plus	av_8b_plus_agm_154c1	4x agm 154c1
+av_8b_plus	av_8b_plus_agm_154a	4x agm 154a
 av_8b_plus	av_8b_plus_agm_65d	4x agm 65d
 av_8b_plus	av_8b_plus_agm_65f	4x agm 65f
 av_8b_plus	av_8b_plus_agm_65e	4x agm 65e
@@ -950,6 +956,8 @@ av_8b_plus_italy	av_8b_plus_gbu_54	2x us gbu 54; 2x us gbu 54 x2; litening pod
 av_8b_plus_italy	av_8b_plus_gbu_12	2x us gbu 12 x2; 2x us gbu 12 x3; litening pod
 av_8b_plus_italy	av_8b_plus_gbu_16	4x us gbu 16; litening pod
 av_8b_plus_italy	av_8b_plus_agm_154a1	4x agm 154a1
+av_8b_plus_italy	av_8b_plus_agm_154c1	4x agm 154c1
+av_8b_plus_italy	av_8b_plus_agm_154a	4x agm 154a
 av_8b_plus_italy	av_8b_plus_agm_65d	4x agm 65d
 av_8b_plus_italy	av_8b_plus_mk77	2x us mk 77; mk77 x2 left wing inside; mk77 x2 left wing; mk77 x2 right wing; mk77 x2 right wing inside
 av_8b_plus_italy	av_8b_plus_italy_agm_65g	4x agm 65g
@@ -968,6 +976,7 @@ av_8c	av_8c_bomb_mk82_snakeye	5x 500lbs snakeye
 av_8c	av_8c_bomb_mk83	2x 1000lbs
 av_8c	av_8c_fire_bomb_mk77_mod4	5x mk77 mod4
 av_8s_late_thailand	av_8s_late_thailand_default	2x aim9l default
+av_8s_late_thailand	av_8s_late_thailand_bl755	2x bl755; ltc
 av_8s_late_thailand	av_8s_late_thailand_aim9l	aim9l x2 left wing; aim9l x2 right wing
 av_8s_late_thailand	av_8s_late_thailand_rocket_aero_6a	4x aero 6a; ltc
 av_8s_late_thailand	av_8s_late_thailand_rocket_aero_7	4x aero 7; ltc
@@ -980,6 +989,7 @@ av_8s_late_thailand	av_8s_late_thailand_bomb_mk83	2x 1000lbs; ltc
 av_8s_late_thailand	av_8s_late_thailand_fire_bomb_mk77_mod4	5x mk77 mod4
 av_8s_late_thailand	av_8s_late_thailand_ltc	ltc
 av_8s_thailand	av_8s_thailand_default	2x aim9p
+av_8s_thailand	av_8s_thailand_bl755	2x aim9p; 2x bl755; ltc
 av_8s_thailand	av_8s_thailand_rocket_aero_6a	4x aero 6a; ltc
 av_8s_thailand	av_8s_thailand_rocket_aero_7	4x aero 7; ltc
 av_8s_thailand	av_8s_thailand_rocket_lau_10a	4x lau 10a; ltc
@@ -1501,6 +1511,7 @@ btd-1	btd_1_2x_mine_mk13_mod0	mine
 btd-1	btd_1_mine_mk13_mod0	mine x2
 btd-1	btd_1_mk13_torpedo	torpedo
 buccaneer_s1	buccaneer_s1_default	4x 1000lbs default
+buccaneer_s1	buccaneer_s1_bl755	bl755 slot1; bl755 slot2; bl755 slot3; bl755 slot4; bl755 slot5
 buccaneer_s1	buccaneer_s1_1000lb_bombs_n117	4x 1000lbs n117; 1000lbs centr n117
 buccaneer_s1	buccaneer_s1_matra7	4x matra 7
 buccaneer_s1	buccaneer_s1_matra155	4x matra 155
@@ -1508,6 +1519,7 @@ buccaneer_s1	buccaneer_s1_rp3	4x rp3
 buccaneer_s1	buccaneer_s1_agm_12	4x agm12b
 buccaneer_s1	buccaneer_s1_1000lb_bombs_internal	1000lbs
 buccaneer_s2	buccaneer_s2_default	4x 500lbs mer
+buccaneer_s2	buccaneer_s2_bl755	bl755 slot1; bl755 slot2; bl755 slot3; bl755 slot4; bl755 slot5
 buccaneer_s2	buccaneer_s2_500lb_bombs	4x 500lbs mer; 500lbs fuse
 buccaneer_s2	buccaneer_s2_540lb_bombs	4x 540lbs mer; 540lbs fuse
 buccaneer_s2	buccaneer_s2_1000lb_bombs	4x 1000lbs ter
@@ -1585,6 +1597,7 @@ cf_188a_canada	cf_188a_mk83	2x aim 9l default; us mk83 x2 slot2; us mk83 x2 slot
 cf_188a_canada	cf_188a_mk84	2x aim 9l default; 4x us mk84; aim 7p default slot4; ptb fuse; aim 7p default slot6
 cf_188a_canada	cf_188a_mk82_snakeye	2x aim 9l default; us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; aim 7p default slot4; us mk82 x2 snakeye slot5; aim 7p default slot6; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8
 cf_188a_canada	cf_188a_mk83_air	2x aim 9l default; us mk83 air x2 slot2; us mk83 air x2 slot3; aim 7p default slot4; us mk83 air x1 slot5; aim 7p default slot6; us mk83 air x2 slot7; us mk83 air x2 slot8
+cf_188a_canada	cf_188a_canada_bl755	2x aim 9l default; 4x bl755; aim 7p default slot4; aim 7p default slot6
 cf_188a_canada	cf_188a_mk77_mod4	2x aim 9l default; us 500lb mk77 mod4 x2 slot2; us 500lb mk77 mod4 x2 slot3; aim 7p default slot4; us 500lb mk77 mod4 slot5; aim 7p default slot6; us 500lb mk77 mod4 x2 slot7; us 500lb mk77 mod4 x2 slot8
 cf_188a_canada	cf_188a_lau_10	2x aim 9l default; 4x lau 10 x2; aim 7p default slot4; ptb fuse; aim 7p default slot6
 cf_188a_canada	cf_188a_lau_5003	2x aim 9l default; 4x lau 5003 crv7 x2; aim 7p default slot4; ptb fuse; aim 7p default slot6
@@ -1835,9 +1848,11 @@ douglas_ad_4na_france	douglas_ad_4na_2x_mk78_mod2	2x mk78
 dummy_plane	dummy_plane_default	no suspended armament
 e7k2	e7k2_default	no suspended armament
 e8n2	e8n2_default	no suspended armament
-ef_2000_aesa	ef_2000_aesa_default	aim 9m default slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; aim 9m default slot13
+ef_2000_aesa	ef_2000_aesa_default	de aim2000 iris t slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; de aim2000 iris t slot13
+ef_2000_aesa	ef_2000_aesa_bl755	bl755 slot2; bl755 slot3; bl755 slot4 x2; bl755 slot10 x2; bl755 slot11; bl755 slot12
 ef_2000_aesa	ef_2000_aesa_aim_9m	aim 9m default slot1; aim 9m slot2; aim 9m slot12; aim 9m default slot13
 ef_2000_aesa	ef_2000_aesa_aim_9m_x2	aim 9m default slot1; aim 9m slot2 x2; aim 9m slot12 x2; aim 9m default slot13
+ef_2000_aesa	ef_2000_aesa_de_aim2000_iris_t_x2	de aim2000 iris t slot1; de aim2000 iris t slot2 x2; de aim2000 iris t slot12 x2; de aim2000 iris t slot13
 ef_2000_aesa	ef_2000_aesa_aim_120	aim 120 slot2 x2; aim 120 slot5; aim 120 default slot6; aim 120 default slot8; aim 120 slot9; aim 120 slot12 x2
 ef_2000_aesa	ef_2000_aesa_aim_120c	aim 120c slot2 x2; aim 120c slot5; aim 120c default slot6; aim 120c default slot8; aim 120c slot9; aim 120c slot12 x2
 ef_2000_aesa	ef_2000_aesa_mk83	mk83 slot2; mk83 slot3; mk83 slot4; mk83 slot10; mk83 slot11; mk83 slot12
@@ -1851,8 +1866,10 @@ ef_2000_aesa	ef_2000_aesa_hosbo	hosbo slot2; hosbo slot3; hosbo slot4; hosbo slo
 ef_2000_aesa	ef_2000_aesa_brimstone_dm	brimstone dm slot2; brimstone dm slot3; brimstone dm slot4; litening; brimstone dm slot10; brimstone dm slot11; brimstone dm slot12
 ef_2000_aesa	ef_2000_aesa_agm_88c	agm 88 slot2; agm 88 slot12
 ef_2000_block_10	ef_2000_block_10_default	aim 9m default slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; aim 9m default slot13
+ef_2000_block_10	ef_2000_block_10_bl755	bl755 slot2; bl755 slot3; bl755 slot4 x2; bl755 slot10 x2; bl755 slot11; bl755 slot12
 ef_2000_block_10	ef_2000_block_10_aim_9m	aim 9m default slot1; aim 9m slot2; aim 9m slot12; aim 9m default slot13
 ef_2000_block_10	ef_2000_block_10_aim_9m_x2	aim 9m default slot1; aim 9m slot2 x2; aim 9m slot12 x2; aim 9m default slot13
+ef_2000_block_10	ef_2000_block_10_de_aim2000_iris_t_x2	de aim2000 iris t slot1; de aim2000 iris t slot2 x2; de aim2000 iris t slot12 x2; de aim2000 iris t slot13
 ef_2000_block_10	ef_2000_block_10_aim_120	aim 120 slot2 x2; aim 120 slot5; aim 120 default slot6; aim 120 default slot8; aim 120 slot9; aim 120 slot12 x2
 ef_2000_block_10	ef_2000_block_10_aim_120c	aim 120c slot2 x2; aim 120c slot5; aim 120c default slot6; aim 120c default slot8; aim 120c slot9; aim 120c slot12 x2
 ef_2000_block_10	ef_2000_block_10_mk83	mk83 slot2; mk83 slot3; mk83 slot4; mk83 slot10; mk83 slot11; mk83 slot12
@@ -1865,7 +1882,9 @@ ef_2000_block_10	ef_2000_block_10_hosbo	hosbo slot2; hosbo slot3; hosbo slot4; h
 ef_2000_block_10	ef_2000_block_10_brimstone_dm	brimstone dm slot2; brimstone dm slot3; brimstone dm slot4; litening; brimstone dm slot10; brimstone dm slot11; brimstone dm slot12
 ef_2000_block_10	ef_2000_block_10_agm_88c	agm 88 slot2; agm 88 slot12
 ef_2000_fgr4	typhoon_fgr4_default	aim 9m default slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; aim 9m default slot13
+ef_2000_fgr4	ef_2000_fgr4_bl755	bl755 slot2; bl755 slot3; bl755 slot4 x2; bl755 slot10 x2; bl755 slot11; bl755 slot12
 ef_2000_fgr4	typhoon_fgr4_aim_9m	aim 9m default slot1; aim 9m slot2 x2; aim 9m slot12 x2; aim 9m default slot13
+ef_2000_fgr4	typhoon_fgr4_uk_aim132_asraam_x2	uk aim132 asraam slot1; uk aim132 asraam slot2 x2; uk aim132 asraam slot12 x2; uk aim132 asraam slot13
 ef_2000_fgr4	typhoon_fgr4_aim_120	aim 120 slot2 x2; aim 120 slot5; aim 120 default slot6; aim 120 default slot8; aim 120 slot9; aim 120 slot12 x2
 ef_2000_fgr4	typhoon_fgr4_aim_120c	aim 120c slot2 x2; aim 120c slot5; aim 120c default slot6; aim 120c default slot8; aim 120c slot9; aim 120c slot12 x2
 ef_2000_fgr4	typhoon_fgr4_1000lb_mk13	1000lbs slot2; 1000lbs slot3; 1000lbs slot4; 1000lbs slot10; 1000lbs slot11; 1000lbs slot12
@@ -1878,9 +1897,11 @@ ef_2000_fgr4	typhoon_fgr4_gbu_54b	500lbs gbu 54b slot2; 500lbs gbu 54b slot3; 50
 ef_2000_fgr4	typhoon_fgr4_gbu_62	500lbs gbu 62 slot2; 500lbs gbu 62 slot3; 500lbs gbu 62 slot4; litening; 500lbs gbu 62 slot10; 500lbs gbu 62 slot11; 500lbs gbu 62 slot12
 ef_2000_fgr4	typhoon_fgr4_brimstone_dm	brimstone dm slot2; brimstone dm slot3; brimstone dm slot4; litening; brimstone dm slot10; brimstone dm slot11; brimstone dm slot12
 ef_2000_fgr4	typhoon_fgr4_agm_88c	agm 88 slot2; agm 88 slot12
-ef_2000_typhoon_aesa	ef_2000_aesa_default	aim 9m default slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; aim 9m default slot13
+ef_2000_typhoon_aesa	ef_2000_aesa_default	uk aim132 asraam slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; uk aim132 asraam slot13
+ef_2000_typhoon_aesa	ef_2000_typhoon_aesa_bl755	bl755 slot2; bl755 slot3; bl755 slot4 x2; bl755 slot10 x2; bl755 slot11; bl755 slot12
 ef_2000_typhoon_aesa	ef_2000_aesa_aim_9m	aim 9m default slot1; aim 9m slot2; aim 9m slot12; aim 9m default slot13
 ef_2000_typhoon_aesa	ef_2000_aesa_aim_9m_x2	aim 9m default slot1; aim 9m slot2 x2; aim 9m slot12 x2; aim 9m default slot13
+ef_2000_typhoon_aesa	ef_2000_typhoon_aesa_uk_aim132_asraam_x2	uk aim132 asraam slot1; uk aim132 asraam slot2 x2; uk aim132 asraam slot12 x2; uk aim132 asraam slot13
 ef_2000_typhoon_aesa	ef_2000_aesa_aim_120	aim 120 slot2 x2; aim 120 slot5; aim 120 default slot6; aim 120 default slot8; aim 120 slot9; aim 120 slot12 x2
 ef_2000_typhoon_aesa	ef_2000_aesa_aim_120c	aim 120c slot2 x2; aim 120c slot5; aim 120c default slot6; aim 120c default slot8; aim 120c slot9; aim 120c slot12 x2
 ef_2000_typhoon_aesa	ef_2000_aesa_typhoon_1000lb_mk13	1000lbs slot2; 1000lbs slot3; 1000lbs slot4; 1000lbs slot10; 1000lbs slot11; 1000lbs slot12
@@ -1895,7 +1916,9 @@ ef_2000_typhoon_aesa	ef_2000_aesa_gbu_62	500lbs gbu 62 slot2; 500lbs gbu 62 slot
 ef_2000_typhoon_aesa	ef_2000_aesa_brimstone_dm	brimstone dm slot2; brimstone dm slot3; brimstone dm slot4; litening; brimstone dm slot10; brimstone dm slot11; brimstone dm slot12
 ef_2000_typhoon_aesa	ef_2000_block_10_agm_88c	agm 88 slot2; agm 88 slot12
 ef_2000a	f_2000a_default	aim 9m default slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; aim 9m default slot13
+ef_2000a	ef_2000a_bl755	bl755 slot2; bl755 slot3; bl755 slot4 x2; bl755 slot10 x2; bl755 slot11; bl755 slot12
 ef_2000a	f_2000a_aim_9m	aim 9m default slot1; aim 9m slot2 x2; aim 9m slot12 x2; aim 9m default slot13
+ef_2000a	f_2000a_de_aim2000_iris_t_x2	de aim2000 iris t slot1; de aim2000 iris t slot2 x2; de aim2000 iris t slot12 x2; de aim2000 iris t slot13
 ef_2000a	f_2000a_aim_120	aim 120 slot2 x2; aim 120 slot5; aim 120 default slot6; aim 120 default slot8; aim 120 slot9; aim 120 slot12 x2
 ef_2000a	f_2000a_aim_120c	aim 120c slot2 x2; aim 120c slot5; aim 120c default slot6; aim 120c default slot8; aim 120c slot9; aim 120c slot12 x2
 ef_2000a	f_2000a_mk83	mk83 slot2; mk83 slot3; mk83 slot4; mk83 slot10; mk83 slot11; mk83 slot12
@@ -1906,9 +1929,11 @@ ef_2000a	f_2000a_gbu_54b	500lbs gbu 54b slot2; 500lbs gbu 54b slot3; 500lbs gbu 
 ef_2000a	f_2000a_gbu_62	500lbs gbu 62 slot2; 500lbs gbu 62 slot3; 500lbs gbu 62 slot4; litening; 500lbs gbu 62 slot10; 500lbs gbu 62 slot11; 500lbs gbu 62 slot12
 ef_2000a	f_2000a_brimstone_dm	brimstone dm slot2; brimstone dm slot3; brimstone dm slot4; litening; brimstone dm slot10; brimstone dm slot11; brimstone dm slot12
 ef_2000a	f_2000a_agm_88c	agm 88 slot2; agm 88 slot12
-ef_2000a_aesa	ef_2000_aesa_default	aim 9m default slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; aim 9m default slot13
+ef_2000a_aesa	ef_2000_aesa_default	de aim2000 iris t slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; de aim2000 iris t slot13
+ef_2000a_aesa	ef_2000a_aesa_bl755	bl755 slot2; bl755 slot3; bl755 slot4 x2; bl755 slot10 x2; bl755 slot11; bl755 slot12
 ef_2000a_aesa	ef_2000_aesa_aim_9m	aim 9m default slot1; aim 9m slot2; aim 9m slot12; aim 9m default slot13
 ef_2000a_aesa	ef_2000_aesa_aim_9m_x2	aim 9m default slot1; aim 9m slot2 x2; aim 9m slot12 x2; aim 9m default slot13
+ef_2000a_aesa	ef_2000_aesa_de_aim2000_iris_t_x2	de aim2000 iris t slot1; de aim2000 iris t slot2 x2; de aim2000 iris t slot12 x2; de aim2000 iris t slot13
 ef_2000a_aesa	ef_2000_aesa_aim_120	aim 120 slot2 x2; aim 120 slot5; aim 120 default slot6; aim 120 default slot8; aim 120 slot9; aim 120 slot12 x2
 ef_2000a_aesa	ef_2000_aesa_aim_120c	aim 120c slot2 x2; aim 120c slot5; aim 120c default slot6; aim 120c default slot8; aim 120c slot9; aim 120c slot12 x2
 ef_2000a_aesa	ef_2000_aesa_mk83	mk83 slot2; mk83 slot3; mk83 slot4; mk83 slot10; mk83 slot11; mk83 slot12
@@ -2057,6 +2082,7 @@ f_111f	f_111f_m117_bru_supersonic	2x bru 3a m117 x6 supersonic; 2x bru 3a m117 x
 f_111f	f_111f_mk84	4x us mk84
 f_111f	f_111f_mk82_snakeye_bru_supersonic	2x bru 3a mk82 snakeye x6 supersonic; 2x bru 3a mk82 snakeye x6 supersonic fuse
 f_111f	f_111f_mk84_air	4x us mk84 air
+f_111f	f_111f_bl755	4x bl755
 f_111f	f_111f_cbu_87b	bru 3a cbu 87b x4 left; 2x cbu 87b; bru 3a cbu 87b x4 right
 f_111f	f_111f_cbu_58b	cbu 58b x6 slot2; cbu 58b x4 slot3; cbu 58b x4 slot5; cbu 58b x6 slot6
 f_111f	f_111f_agm_65d	2x agm 65d x3
@@ -2187,10 +2213,10 @@ f_14d_vf_11	f_14b_gbu31	us gbu 31 x2 slot4; us gbu 31 x2 slot5
 f_14d_vf_11	f_14b_gbu38	us gbu 38 x2 slot4; us gbu 38 x2 slot5
 f_14d_vf_11	f_14b_mk84_air	2x us mk84 air x2
 f_15a	f_15a_default	ptb left; ptb fuse; ptb right
-f_15a	f_15a_aim_9l_default	2x aim 9l default; 2x aim 7m default
+f_15a	f_15a_aim_9l_default	2x aim 9l default; aim 7m slot4 default; aim 7m slot8 default
 f_15a	f_15a_aim_9l	2x aim 9l default; 2x aim 9l
 f_15a	f_15a_aim_9m	4x aim 9m
-f_15a	f_15a_aim_7m	2x aim 7m default; 2x aim 7m
+f_15a	f_15a_aim_7m	aim 7m slot4 default; aim 7m slot5; aim 7m slot7; aim 7m slot8 default
 f_15a	f_15a_mk82	3x mer mk82 x6
 f_15a	f_15a_mk82_snakeye	3x mer mk82 x6 snakeye
 f_15a	f_15a_mk84	3x us mk84
@@ -2198,11 +2224,11 @@ f_15a	f_15a_cbu_58b	mer cbu 58b x4 slot2; mer cbu 58b x4 slot6; mer cbu 58b x4 s
 f_15a	f_15a_gbu_8	3x us 2000lb gbu 8
 f_15a	f_15a_blu_27	3x ter us blu 27
 f_15a_iaf	f_15a_default	ptb left; ptb fuse; ptb right
-f_15a_iaf	f_15a_aim_9l_default	2x aim 9l default; 2x aim 7m default
+f_15a_iaf	f_15a_aim_9l_default	2x aim 9l default; aim 7m slot4 default; aim 7m slot8 default
 f_15a_iaf	f_15a_aim_9l	2x aim 9l default; 2x aim 9l
 f_15a_iaf	f_15a_aim_9m	4x aim 9m
 f_15a_iaf	f_15a_iaf_python3	python3 slot1; python3 slot3; python3 slot9; python3 slot11
-f_15a_iaf	f_15a_aim_7m	2x aim 7m default; 2x aim 7m
+f_15a_iaf	f_15a_aim_7m	aim 7m slot4 default; aim 7m slot5; aim 7m slot7; aim 7m slot8 default
 f_15a_iaf	f_15a_mk82	3x mer mk82 x6
 f_15a_iaf	f_15a_mk82_snakeye	3x mer mk82 x6 snakeye
 f_15a_iaf	f_15a_mk84	3x us mk84
@@ -2231,8 +2257,9 @@ f_15c_baz_msip	f_15c_baz_msip_gbu_62	us gbu 62 slot2; us gbu 62 slot7; us gbu 62
 f_15c_baz_msip	f_15c_baz_msip_gbu_64	us gbu 64 slot2; us gbu 64 slot7; us gbu 64 slot12
 f_15c_baz_msip	f_15c_baz_msip_blu_27	ter us blu 27 slot2; ter us blu 27 slot7; ter us blu 27 slot12
 f_15c_golden_eagle	f_15c_golden_eagle_default	ptb left; fueltank fuse slot6; ptb fuse; fueltank fuse slot8; ptb right
-f_15c_golden_eagle	f_15c_golden_eagle_aim_9m_default	aim 9m slot1; aim 120d slot3 default; aim 120d slot11 default; aim 9m slot13
+f_15c_golden_eagle	f_15c_golden_eagle_aim_9m_default	aim 9x slot1; aim 120d slot3 default; aim 120d slot11 default; aim 9x slot13
 f_15c_golden_eagle	f_15c_golden_eagle_aim_9m	aim 9m slot1 bol; aim 9m slot3 bol; aim 9m slot11 bol; aim 9m slot13 bol
+f_15c_golden_eagle	f_15c_golden_eagle_aim_9x	aim 9x slot1 bol; aim 9x slot3 bol; aim 9x slot11 bol; aim 9x slot13 bol
 f_15c_golden_eagle	f_15c_golden_eagle_aim_120c	aim 120c slot4; aim 120c slot5; aim 120c slot9; aim 120c slot10
 f_15c_golden_eagle	f_15c_golden_eagle_aim_120c_tank	aim 120c slot1 bol; aim 120c x2 slot2; aim 120c slot3 default bol; aim 120c tank slot4; aim 120c tank slot5; fueltank fuse slot6; fueltank fuse slot8; aim 120c tank slot9; aim 120c tank slot10; aim 120c slot11 default bol; aim 120c x2 slot12; aim 120c slot13 bol
 f_15c_golden_eagle	f_15c_golden_eagle_aim_120d	aim 120d slot4; aim 120d slot5; aim 120d slot9; aim 120d slot10
@@ -2304,6 +2331,8 @@ f_15e	f_15e_gbu_62	us gbu 62 slot2; us gbu 62 slot5; ltc left; us gbu 62 slot7; 
 f_15e	f_15e_gbu_62_ljdam	us gbu 62 ljdam slot2; us gbu 62 ljdam slot5; sniper; us gbu 62 ljdam slot7; us gbu 62 ljdam slot9; us gbu 62 ljdam slot12
 f_15e	f_15e_gbu_64	us gbu 64 slot2; us gbu 64 slot5; ltc left; us gbu 64 slot7; us gbu 64 slot9; 2x us gbu 64 slot12
 f_15e	f_15e_agm_154a1	agm 154a1 slot2; agm 154a1 slot5; ltc left; agm 154a1 slot7; agm 154a1 slot9; agm 154a1 slot12
+f_15e	f_15e_agm_154c1	agm 154c1 slot2; agm 154c1 slot5; ltc left; agm 154c1 slot7; agm 154c1 slot9; agm 154c1 slot12
+f_15e	f_15e_agm_154a	agm 154a slot2; agm 154a slot5; ltc left; agm 154a slot7; agm 154a slot9; agm 154a slot12
 f_15e	f_15e_agm_65d	3x agm 65d x3; ltc left
 f_15e	f_15e_agm_65g	3x agm 65g; ltc left
 f_15e	f_15e_apkws_m151	2x us apkws m151; sniper
@@ -2316,8 +2345,9 @@ f_15e	f_15e_gbu_15v2_tutorial	2x gbu15v2; is asw 55 pod
 f_15e	f_15e_agm_130	2x agm 130; ltc left; is asw 55 pod
 f_15e	f_15e_agm_130_tutorial	2x agm 130; is asw 55 pod
 f_15e	f_15e_aim_120c_single	aim 120c slot1; aim 120c tank slot4; aim 120c tank slot10; aim 120c slot13
-f_15ex	f_15ex_default	aim 9m default slot2; ptb left; aim 120c default slot4; fueltank fuse slot6; ltc left; ptb fuse; fueltank fuse slot10; aim 120c default slot12; ptb right; aim 9m default slot14
+f_15ex	f_15ex_default	aim 9x default slot2; ptb left; aim 120c default slot4; fueltank fuse slot6; ltc left; ptb fuse; fueltank fuse slot10; aim 120c default slot12; ptb right; aim 9x default slot14
 f_15ex	f_15ex_aim_9m	aim 9m slot1; aim 9m default slot2; aim 9m slot4; aim 9m slot12; aim 9m default slot14; aim 9m slot15
+f_15ex	f_15ex_aim_9x	aim 9x slot1; aim 9x default slot2; aim 9x slot4; aim 9x slot12; aim 9x default slot14; aim 9x slot15
 f_15ex	f_15ex_aim_120b	aim 120b slot1; aim 120b slot2; aim 120b default slot4; aim 120b slot5; aim 120b slot11; aim 120b default slot12; aim 120b slot14; aim 120b slot15
 f_15ex	f_15ex_aim_120c	aim 120c slot1; aim 120c slot2; aim 120c default slot4; aim 120c slot5; aim 120c slot11; aim 120c default slot12; aim 120c slot14; aim 120c slot15
 f_15ex	f_15ex_aim_120d	aim 120d slot1; aim 120d slot2; aim 120d slot4; aim 120d slot5; aim 120d slot11; aim 120d slot12; aim 120d slot14; aim 120d slot15
@@ -2326,7 +2356,7 @@ f_15ex	f_15ex_mk82_snakeye	mer mk82 snakeye x6 slot3; us mk82 x6 snakeye tank sl
 f_15ex	f_15ex_mk84	us mk84 slot3; us mk84 tank slot6; us mk84 slot8; us mk84 tank slot10; us mk84 slot13
 f_15ex	f_15ex_mk84_air	us mk84 air slot3; us mk84 air tank slot6; us mk84 air slot8; us mk84 air tank slot10; us mk84 air slot13
 f_15ex	f_15ex_cbu_87b	us cbu 87b tank slot6; ltc left; us cbu 87b tank slot10
-f_15ex	f_15ex_cbu_87b_wings	mer cbu 87b x4 slot3; ltc left; mer cbu 87b x4 slot13
+f_15ex	f_15ex_cbu_87b_wings	mer cbu 87b x4 slot3; us cbu 87b x3 tank slot6; ltc left; us cbu 87b x3 tank slot10; mer cbu 87b x4 slot13
 f_15ex	f_15ex_gbu_38	us gbu 38 slot3; us gbu 38 slot6; us gbu 38 slot8; us gbu 38 slot10; us gbu 38 slot13
 f_15ex	f_15ex_gbu_54	us gbu 54 slot3; us gbu 54 slot6; sniper; us gbu 54 slot8; us gbu 54 slot10; us gbu 54 slot13
 f_15ex	f_15ex_gbu_32	us gbu 32 slot3; us gbu 32 slot6; us gbu 32 slot8; us gbu 32 slot10; us gbu 32 slot13
@@ -2337,6 +2367,8 @@ f_15ex	f_15ex_gbu_62	us gbu 62 slot3; us gbu 62 slot6; us gbu 62 slot8; us gbu 6
 f_15ex	f_15ex_gbu_62_ljdam	us gbu 62 ljdam slot3; us gbu 62 ljdam slot6; sniper; us gbu 62 ljdam slot8; us gbu 62 ljdam slot10; us gbu 62 ljdam slot13
 f_15ex	f_15ex_gbu_64	us gbu 64 slot3; us gbu 64 slot6; us gbu 64 slot8; us gbu 64 slot10; us gbu 64 slot13
 f_15ex	f_15ex_agm_154a1	agm 154a1 slot3; agm 154a1 slot6; agm 154a1 slot8; agm 154a1 slot10; agm 154a1 slot13
+f_15ex	f_15ex_agm_154c1	agm 154c1 slot3; agm 154c1 slot6; agm 154c1 slot8; agm 154c1 slot10; agm 154c1 slot13
+f_15ex	f_15ex_agm_154a	agm 154a slot3; agm 154a slot6; agm 154a slot8; agm 154a slot10; agm 154a slot13
 f_15ex	f_15ex_agm_65d	2x agm 65d x3
 f_15ex	f_15ex_agm_65g	2x agm 65g
 f_15ex	f_15ex_agm_130	2x agm 130; is asw 55 pod
@@ -2354,6 +2386,7 @@ f_15ex	f_15ex_gbu_15v2	2x gbu15v2; is asw 55 pod
 f_15i_raam	f_15i_raam_default	3x aim 9l default; ptb left; aim 120b slot3 default; fueltank fuse slot5; ltc left; ptb fuse; fueltank fuse slot9; aim 120b slot11 default; ptb right
 f_15i_raam	f_15i_raam_aim_9l	3x aim 9l default; aim 9l slot3; ltc left; aim 9l slot11
 f_15i_raam	f_15i_raam_aim_9m	aim 9m slot1; aim 9m slot3; ltc left; aim 9m slot11; 2x aim 9m slot13
+f_15i_raam	f_15i_raam_python_4	python 4 slot1; python 4 slot3; ltc left; python 4 slot11; python 4 slot13
 f_15i_raam	f_15i_raam_aim_7m	aim 7m tank slot4; ltc left; 2x aim 7m tank slot10
 f_15i_raam	f_15i_raam_aim_120	aim 120b slot1; aim 120b slot3 default; aim 120b tank slot4; aim 120b tank slot10; aim 120b slot11 default; aim 120b slot13
 f_15i_raam	f_15i_raam_aim_120_ltc	aim 120b slot1; aim 120b slot3 default; aim 120b tank slot4; ltc left; aim 120b tank slot10; aim 120b slot11 default; 2x aim 120b slot13
@@ -2380,8 +2413,9 @@ f_15i_raam	f_15i_raam_gbu_15v2_tutorial	2x gbu15v2; is asw 55 pod
 f_15i_raam	f_15i_raam_spice_250	il spice 250 slot5; ltc left; 2x il spice 250 slot9
 f_15i_raam	f_15i_raam_spice_1000	spice 1000 slot2; spice 1000 slot5; ltc left; spice 1000 slot7; spice 1000 slot9; 2x spice 1000 slot12
 f_15i_raam	f_15i_raam_spice_2000	spice 2000 slot2; spice 2000 slot5; ltc left; spice 2000 slot7; spice 2000 slot9; 2x spice 2000 slot12
-f_15ia	f_15ia_default	aim 9m default slot2; ptb left; aim 120c default slot4; fueltank fuse slot6; ltc left; ptb fuse; fueltank fuse slot10; aim 120c default slot12; ptb right; aim 9m default slot14
+f_15ia	f_15ia_default	python 5 slot2; ptb left; aim 120c default slot4; fueltank fuse slot6; ltc left; ptb fuse; fueltank fuse slot10; aim 120c default slot12; ptb right; python 5 slot14
 f_15ia	f_15ia_aim_9m	aim 9m slot1; aim 9m default slot2; aim 9m slot4; aim 9m slot12; aim 9m default slot14; aim 9m slot15
+f_15ia	f_15ia_python_5	python 5 slot1; python 5 slot2; python 5 slot4; python 5 slot12; python 5 slot14; python 5 slot15
 f_15ia	f_15ia_derby	derby slot1; derby slot2; derby default slot4; derby default slot12; derby slot14; derby slot15
 f_15ia	f_15ia_aim_120b	aim 120b slot1; aim 120b slot2; aim 120b default slot4; aim 120b slot5; aim 120b slot11; aim 120b default slot12; aim 120b slot14; aim 120b slot15
 f_15ia	f_15ia_aim_120c	aim 120c slot1; aim 120c slot2; aim 120c default slot4; aim 120c slot5; aim 120c slot11; aim 120c default slot12; aim 120c slot14; aim 120c slot15
@@ -2399,7 +2433,7 @@ f_15ia	f_15ia_mk82_snakeye	mer mk82 snakeye x6 slot3; us mk82 x6 snakeye tank sl
 f_15ia	f_15ia_mk84	us mk84 slot3; us mk84 tank slot6; us mk84 slot8; us mk84 tank slot10; us mk84 slot13
 f_15ia	f_15ia_mk84_air	us mk84 air slot3; us mk84 air tank slot6; us mk84 air slot8; us mk84 air tank slot10; us mk84 air slot13
 f_15ia	f_15ia_cbu_58b	us cbu 58b tank slot6; ltc left; us cbu 58b tank slot10
-f_15ia	f_15ia_cbu_58b_wings	mer cbu 58b x4 slot3; ltc left; mer cbu 58b x4 slot13
+f_15ia	f_15ia_cbu_58b_wings	mer cbu 58b x4 slot3; us cbu 58b x3 tank slot6; ltc left; us cbu 58b x3 tank slot10; mer cbu 58b x4 slot13
 f_15ia	f_15ia_gbu_38	us gbu 38 slot3; us gbu 38 slot6; us gbu 38 slot8; us gbu 38 slot10; us gbu 38 slot13
 f_15ia	f_15ia_gbu_54	us gbu 54 slot3; us gbu 54 slot6; litening; us gbu 54 slot8; us gbu 54 slot10; us gbu 54 slot13
 f_15ia	f_15ia_gbu_32	us gbu 32 slot3; us gbu 32 slot6; us gbu 32 slot8; us gbu 32 slot10; us gbu 32 slot13
@@ -2409,6 +2443,8 @@ f_15ia	f_15ia_gbu_62	us gbu 62 slot3; us gbu 62 slot6; us gbu 62 slot8; us gbu 6
 f_15ia	f_15ia_gbu_62_ljdam	us gbu 62 ljdam slot3; us gbu 62 ljdam slot6; litening; us gbu 62 ljdam slot8; us gbu 62 ljdam slot10; us gbu 62 ljdam slot13
 f_15ia	f_15ia_gbu_64	us gbu 64 slot3; us gbu 64 slot6; us gbu 64 slot8; us gbu 64 slot10; us gbu 64 slot13
 f_15ia	f_15ia_agm_154a1	agm 154a1 slot3; agm 154a1 slot6; agm 154a1 slot8; agm 154a1 slot10; agm 154a1 slot13
+f_15ia	f_15ia_agm_154c1	agm 154c1 slot3; agm 154c1 slot6; agm 154c1 slot8; agm 154c1 slot10; agm 154c1 slot13
+f_15ia	f_15ia_agm_154a	agm 154a slot3; agm 154a slot6; agm 154a slot8; agm 154a slot10; agm 154a slot13
 f_15ia	f_15ia_gbu_12	us gbu 12 slot3; us gbu 12 slot6; litening; us gbu 12 slot8; us gbu 12 slot10; us gbu 12 slot13
 f_15ia	f_15ia_gbu_49	us gbu 49 slot3; us gbu 49 slot6; litening; us gbu 49 slot8; us gbu 49 slot10; us gbu 49 slot13
 f_15ia	f_15ia_gbu_10	us gbu 10 slot3; us gbu 10 slot6; litening; us gbu 10 slot8; us gbu 10 slot10; us gbu 10 slot13
@@ -2419,11 +2455,11 @@ f_15ia	f_15ia_spice_250	il spice 250 slot6; il spice 250 slot8; il spice 250 slo
 f_15ia	f_15ia_spice_1000	spice 1000 slot3; spice 1000 slot6; spice 1000 slot8; spice 1000 slot10; spice 1000 slot13
 f_15ia	f_15ia_spice_2000	spice 2000 slot3; spice 2000 slot6; spice 2000 slot8; spice 2000 slot10; spice 2000 slot13
 f_15j	f_15j_default	ptb left; ptb fuse; ptb right
-f_15j	f_15a_aim_9l_default	2x aim 9l default; 2x aim 7m default
+f_15j	f_15a_aim_9l_default	2x aim 9l default; aim 7m slot4 default; aim 7m slot8 default
 f_15j	f_15a_aim_9l	2x aim 9l default; 2x aim 9l
 f_15j	f_15a_aim_9m	4x aim 9m
 f_15j	f_15j_aam3	4x aam3
-f_15j	f_15a_aim_7m	2x aim 7m default; 2x aim 7m
+f_15j	f_15a_aim_7m	aim 7m slot4 default; aim 7m slot5; aim 7m slot7; aim 7m slot8 default
 f_15j	f_15a_mk82	3x mer mk82 x6
 f_15j	f_15a_mk82_snakeye	3x mer mk82 x6 snakeye
 f_15j	f_15a_mk84	3x us mk84
@@ -2451,6 +2487,7 @@ f_16a_block_10	f_16a_block_10_mk82_snakeye	2x ter mk82 snakeye; 2x mer mk82 snak
 f_16a_block_10	f_16a_block_10_cbu_58b	ter cbu 58b x2 left; mer cbu 58b x4 left; us cbu 58b; mer cbu 58b x4 right; ter cbu 58b x2 right
 f_16a_block_10	f_16a_block_10_mk84	4x us mk84
 f_16a_block_10	f_16a_block_10_mk84_air	4x us mk84 air
+f_16a_block_10	f_16a_block_10_bl755	2x ter bl755; 2x bl755
 f_16a_block_10	f_16a_block_10_blu_27	4x blu 27
 f_16a_block_10	f_16a_block_10_gbu_8	4x us 2000lb gbu 8
 f_16a_block_10	f_16a_lau3a	2x ter lau 3a
@@ -2489,6 +2526,7 @@ f_16a_block_10_norway	f_16a_block_10_norway_mk82_snakeye	2x ter mk82 snakeye; 2x
 f_16a_block_10_norway	f_16a_block_10_norway_cbu_58b	ter cbu 58b x2 left; mer cbu 58b x4 left; us cbu 58b; mer cbu 58b x4 right; ter cbu 58b x2 right
 f_16a_block_10_norway	f_16a_block_10_norway_mk84	4x us mk84
 f_16a_block_10_norway	f_16a_block_10_norway_mk84_air	4x us mk84 air
+f_16a_block_10_norway	f_16a_block_10_norway_bl755	2x ter bl755; 2x bl755
 f_16a_block_10_norway	f_16a_block_10_norway_blu_27	4x blu 27
 f_16a_block_10_norway	f_16a_block_10_norway_gbu_8	4x us 2000lb gbu 8
 f_16a_block_10_norway	f_16a_lau3a	2x ter lau 3a
@@ -2541,6 +2579,8 @@ f_16a_block_15_belgium	f_16a_block_10_mk84	4x us mk84
 f_16a_block_15_belgium	f_16a_block_15_belgium_mk84_pids	2x us mk84 pids; 2x us mk84
 f_16a_block_15_belgium	f_16a_block_15_belgium_mk82_snakeye	2x ter mk82 snakeye; 2x mer mk82 snakeye x6; mer mk82 snakeye x1
 f_16a_block_15_belgium	f_16a_block_15_belgium_mk82_snakeye_pids	2x ter mk82 snakeye pids; 2x mer mk82 snakeye x6; mer mk82 snakeye x1
+f_16a_block_15_belgium	f_16a_block_15_belgium_bl755	2x ter bl755; 2x bl755
+f_16a_block_15_belgium	f_16a_block_15_belgium_bl755_ltc	ter bl755 left pids; 2x bl755; ter bl755 right pids
 f_16a_block_15_belgium	f_16a_block_15_belgium_cbu_58b	ter cbu 58b x2 left; mer cbu 58b x4 left; us cbu 58b; mer cbu 58b x4 right; ter cbu 58b x2 right
 f_16a_block_15_belgium	f_16a_block_15_belgium_cbu_58b_pids	ter cbu 58b x2 left pids; mer cbu 58b x4 left; us cbu 58b; mer cbu 58b x4 right; ter cbu 58b x2 right pids
 f_16a_block_15_belgium	f_16a_block_15_belgium_mk84_air	4x us mk84 air
@@ -2560,6 +2600,7 @@ f_16a_block_15_ocu_belgium	f_16a_block_15_ocu_belgium_aim_9m	2x aim 9m wingtip d
 f_16a_block_15_ocu_belgium	f_16a_block_15_ocu_belgium_aim_magic_2	magic 2 wingtip slot1; 2x magic 2; magic 2 wingtip slot10
 f_16a_block_15_ocu_belgium	f_16a_block_15_ocu_belgium_as30	2x as 30l; atlis pod
 f_16a_block_15_ocu_thailand	f_16a_block_15_ocu_thailand_default	2x python 3 wingtip default; 2x aim 120 default; ptb slot4; ptb; ptb slot7
+f_16a_block_15_ocu_thailand	f_16a_block_15_ocu_thailand_bl755	2x ter bl755; 2x bl755
 f_16a_block_15_ocu_thailand	f_16a_block_15_ocu_thailand_aim_9l	2x aim 9l wingtip; 4x aim 9l
 f_16a_block_15_ocu_thailand	f_16a_block_15_ocu_thailand_aim_9m	2x aim 9m wingtip; 4x aim 9m
 f_16a_block_15_ocu_thailand	f_16a_block_15_ocu_thailand_python_3	2x python 3 wingtip default; 4x python 3
@@ -2602,6 +2643,7 @@ f_16a_block_5_netherlands	f_16a_block_10_mk82_snakeye	2x ter mk82 snakeye; 2x me
 f_16a_block_5_netherlands	f_16a_block_5_netherlands_cbu_58b	ter cbu 58b x2 left; mer cbu 58b x4 left; us cbu 58b; mer cbu 58b x4 right; ter cbu 58b x2 right
 f_16a_block_5_netherlands	f_16a_block_10_mk84	4x us mk84
 f_16a_block_5_netherlands	f_16a_block_10_mk84_air	4x us mk84 air
+f_16a_block_5_netherlands	f_16a_block_5_netherlands_bl755	2x ter bl755; 2x bl755
 f_16a_block_5_netherlands	f_16a_block_10_blu_27	4x blu 27
 f_16a_block_5_netherlands	f_16a_lau3a	2x ter lau 3a
 f_16a_block_5_netherlands	f_16a_block_10_agm_65b	2x agm 65b x3
@@ -2649,7 +2691,11 @@ f_16a_block_72v_china	f_16a_block_72v_china_gbu_54b_pids	us gbu 54 x2 pids slot3
 f_16a_block_72v_china	f_16a_block_72v_china_gbu_62_laser	us gbu 62 laser x2 slot3; 2x us gbu 62 laser; sniper pod; us gbu 62 laser x2 slot8
 f_16a_block_72v_china	f_16a_block_72v_china_gbu_62_laser_pids	us gbu 62 laser x2 pids slot3; 2x us gbu 62 laser; sniper pod; us gbu 62 laser x2 pids slot8
 f_16a_block_72v_china	f_16a_block_72v_china_agm154	agm 154a1 x2 slot3; agm 154a1 x2 slot8
+f_16a_block_72v_china	f_16a_block_72v_china_agm154c1	agm 154c1 x2 slot3; agm 154c1 x2 slot8
+f_16a_block_72v_china	f_16a_block_72v_china_agm154a	agm 154a x2 slot3; agm 154a x2 slot8
 f_16a_block_72v_china	f_16a_block_72v_china_agm154_pids	agm 154a1 x2 pids slot3; agm 154a1 x2 pids slot8
+f_16a_block_72v_china	f_16a_block_72v_china_agm154c1_pids	agm 154c1 x2 pids slot3; agm 154c1 x2 pids slot8
+f_16a_block_72v_china	f_16a_block_72v_china_agm154a_pids	agm 154a x2 pids slot3; agm 154a x2 pids slot8
 f_16a_block_72v_china	f_16a_block_72v_china_blu_1	blu 27 slot3; blu 27 slot4; blu 27 slot6; blu 27 slot7
 f_16a_block_72v_china	f_16a_block_72v_china_blu_1_pids	blu 27 slot3 pids; blu 27 slot4; blu 27 slot6; blu 27 slot7 pids
 f_16a_block_72v_china	f_16a_block_72v_china_agm_88	4x agm 88; asq 213
@@ -2684,6 +2730,8 @@ f_16am_block_15_mlu_belgium	f_16am_block_15_mlu_belgium_mk82_snakeye	4x ter mk82
 f_16am_block_15_mlu_belgium	f_16am_block_15_mlu_belgium_mk82_snakeye_pids	2x ter mk82 snakeye pids; 2x ter mk82 snakeye
 f_16am_block_15_mlu_belgium	f_16am_block_15_mlu_belgium_mk84_air	4x us mk84 air
 f_16am_block_15_mlu_belgium	f_16am_block_15_mlu_belgium_mk84_air_pids	2x us mk84 air pids; 2x us mk84 air
+f_16am_block_15_mlu_belgium	f_16am_block_15_mlu_belgium_bl755	2x ter bl755; 2x bl755
+f_16am_block_15_mlu_belgium	f_16am_block_15_mlu_belgium_bl755_ltc_maws	ter bl755 left pids; 2x bl755; ter bl755 right pids
 f_16am_block_15_mlu_belgium	f_16am_block_15_mlu_belgium_cbu_87b	2x ter cbu 87b x2 left; 2x ter cbu 87b x2 right
 f_16am_block_15_mlu_belgium	f_16am_block_15_mlu_belgium_cbu_87b_pids	ter cbu 87b x2 left pids; ter cbu 87b x2 left; ter cbu 87b x2 right; ter cbu 87b x2 right pids
 f_16am_block_15_mlu_belgium	f_16am_block_15_mlu_belgium_gbu_12	gbu12 slot3; 2x gbu12; lantirn pod; gbu12 slot8
@@ -2725,6 +2773,8 @@ f_16am_block_20_mlu_netherlands	f_16am_block_20_mlu_netherlands_mk82_snakeye	2x 
 f_16am_block_20_mlu_netherlands	f_16am_block_20_mlu_netherlands_mk82_snakeye_pids	2x aim 9m wingtip default; 2x aim 120a default; 2x ter mk82 snakeye pids; 2x ter mk82 snakeye
 f_16am_block_20_mlu_netherlands	f_16am_block_20_mlu_netherlands_mk84_air	2x aim 9m wingtip default; 2x aim 120a default; 4x us mk84 air
 f_16am_block_20_mlu_netherlands	f_16am_block_20_mlu_netherlands_mk84_air_pids	2x aim 9m wingtip default; 2x aim 120a default; 2x us mk84 air pids; 2x us mk84 air
+f_16am_block_20_mlu_netherlands	f_16am_block_20_mlu_netherlands_bl755	2x ter bl755; 2x bl755
+f_16am_block_20_mlu_netherlands	f_16am_block_20_mlu_netherlands_bl755_ltc_maws	ter bl755 left pids; 2x bl755; ter bl755 right pids
 f_16am_block_20_mlu_netherlands	f_16am_block_20_mlu_netherlands_cbu_87b	2x aim 9m wingtip default; 2x aim 120a default; 2x ter cbu 87b x2 left; 2x ter cbu 87b x2 right
 f_16am_block_20_mlu_netherlands	f_16am_block_20_mlu_netherlands_cbu_87b_pids	2x aim 9m wingtip default; 2x aim 120a default; ter cbu 87b x2 left pids; ter cbu 87b x2 left; ter cbu 87b x2 right; ter cbu 87b x2 right pids
 f_16am_block_20_mlu_netherlands	f_16am_block_20_mlu_netherlands_gbu_12	gbu12 slot3; 2x gbu12; litening pod; gbu12 slot8
@@ -2761,6 +2811,8 @@ f_16am_block_20_mlu_norway	f_16am_block_15_mlu_belgium_mk82_ter	4x ter mk82
 f_16am_block_20_mlu_norway	f_16am_block_15_mlu_belgium_mk84	4x us mk84
 f_16am_block_20_mlu_norway	f_16am_block_15_mlu_belgium_mk82_snakeye	4x ter mk82 snakeye
 f_16am_block_20_mlu_norway	f_16am_block_15_mlu_belgium_mk84_air	4x us mk84 air
+f_16am_block_20_mlu_norway	f_16am_block_20_mlu_norway_bl755	2x ter bl755; 2x bl755
+f_16am_block_20_mlu_norway	f_16am_block_20_mlu_norway_bl755_ltc_maws	ter bl755 left pids; 2x bl755; ter bl755 right pids
 f_16am_block_20_mlu_norway	f_16am_block_15_mlu_belgium_cbu_87b	2x ter cbu 87b x2 left; 2x ter cbu 87b x2 right
 f_16am_block_20_mlu_norway	f_16am_block_20_mlu_norway_gbu_12	gbu12 slot3; 2x gbu12; sniper pod; gbu12 slot8
 f_16am_block_20_mlu_norway	f_16am_block_20_mlu_norway_gbu_24	4x gbu24; sniper pod
@@ -2788,6 +2840,24 @@ f_16am_block_20_mlu_norway	f_16am_block_20_mlu_norway_gbu_54	us gbu 54 x2 slot3;
 f_16am_block_20_mlu_norway	f_16am_block_20_mlu_norway_gbu_62_laser	us gbu 62 laser x2 slot3; 2x us gbu 62 laser; sniper pod; us gbu 62 laser x2 slot8
 f_16am_block_20_mlu_norway	f_16am_block_20_mlu_norway_gbu_54_pids	us gbu 54 x2 pids slot3; 2x us gbu 54; sniper pod; us gbu 54 x2 pids slot8
 f_16am_block_20_mlu_norway	f_16am_block_20_mlu_norway_gbu_62_laser_pids	us gbu 62 laser x2 pids slot3; 2x us gbu 62 laser; sniper pod; us gbu 62 laser x2 pids slot8
+f_16bm_indonesia	f_16bm_indonesia_default	2x aim 9p5 wingtip default; 2x aim 120b default; 2x aim 120b; ptb slot4; ptb; ptb slot7
+f_16bm_indonesia	f_16bm_indonesia_aim_9p5	2x aim 9p5 wingtip default; 4x aim 9p5
+f_16bm_indonesia	f_16bm_indonesia_aim_120b	aim 120b wingtip left; 2x aim 120b default; 2x aim 120b; aim 120b wingtip right
+f_16bm_indonesia	f_16bm_indonesia_lau_3	2x aim 9p5 wingtip default; 2x aim 120b default; 2x ter lau 3a
+f_16bm_indonesia	f_16bm_indonesia_lau_68	2x aim 9p5 wingtip default; 2x aim 120b default; 2x us hydra 70 lau 68
+f_16bm_indonesia	f_16bm_indonesia_agm65	2x agm 65d
+f_16bm_indonesia	f_16bm_indonesia_agm65_x3	2x agm 65d x3
+f_16bm_indonesia	f_16bm_indonesia_agm65g	2x agm 65g
+f_16bm_indonesia	f_16bm_indonesia_mk82_ter	2x aim 9p5 wingtip default; 2x aim 120b default; 4x ter mk82
+f_16bm_indonesia	f_16bm_indonesia_mk84	2x aim 9p5 wingtip default; 2x aim 120b default; 4x us mk84
+f_16bm_indonesia	f_16bm_indonesia_mk82_snakeye	2x aim 9p5 wingtip default; 2x aim 120b default; 4x ter mk82 snakeye
+f_16bm_indonesia	f_16bm_indonesia_mk84_air	2x aim 9p5 wingtip default; 2x aim 120b default; 4x us mk84 air
+f_16bm_indonesia	f_16bm_indonesia_bl755	2x aim 9p5 wingtip default; 2x aim 120b default; 2x ter bl755; 2x bl755
+f_16bm_indonesia	f_16bm_indonesia_blu_1	2x aim 9p5 wingtip default; 2x aim 120b default; blu 27 slot3; blu 27 slot4; blu 27 slot6; blu 27 slot7
+f_16bm_indonesia	f_16bm_indonesia_gbu_38	us gbu 38 x2 slot3; 2x us gbu 38; us gbu 38 x2 slot8
+f_16bm_indonesia	f_16bm_indonesia_gbu_54	us gbu 54 x2 slot3; 2x us gbu 54; sniper pod; us gbu 54 x2 slot8
+f_16bm_indonesia	f_16bm_indonesia_aim_120b_aim_9p5	2x aim 9p5 wingtip default; 2x aim 120b default; 2x aim 120b
+f_16bm_indonesia	f_16bm_indonesia_gbu_54_mk_84_aim_120_aim_9p5	2x aim 9p5 wingtip default; 2x aim 120b default; us gbu 54 x2 slot3; 2x us mk84 air; sniper pod; us gbu 54 x2 slot8
 f_16c_block_40_barak_2	f_16c_block_40_barak_2_default	2x aim 9m wingtip default; 2x aim 120a default; ptb slot4; ptb; ptb slot7
 f_16c_block_40_barak_2	f_16c_block_40_barak_2_aim_9l	2x aim 9l wingtip default; 4x aim 9l
 f_16c_block_40_barak_2	f_16c_block_40_barak_2_aim_9m	2x aim 9m wingtip default; 4x aim 9m
@@ -2914,7 +2984,11 @@ f_16c_block_52_aesa	f_16c_block_52_aesa_gbu_54b_pids	us gbu 54 x2 pids slot3; 2x
 f_16c_block_52_aesa	f_16c_block_52_aesa_gbu_62_laser	us gbu 62 laser x2 slot3; 2x us gbu 62 laser; sniper pod; us gbu 62 laser x2 slot8
 f_16c_block_52_aesa	f_16c_block_52_aesa_gbu_62_laser_pids	us gbu 62 laser x2 pids slot3; 2x us gbu 62 laser; sniper pod; us gbu 62 laser x2 pids slot8
 f_16c_block_52_aesa	f_16c_block_52_aesa_agm154	agm 154a1 x2 slot3; agm 154a1 x2 slot8
+f_16c_block_52_aesa	f_16c_block_52_aesa_agm154c1	agm 154c1 x2 slot3; agm 154c1 x2 slot8
+f_16c_block_52_aesa	f_16c_block_52_aesa_agm154a	agm 154a x2 slot3; agm 154a x2 slot8
 f_16c_block_52_aesa	f_16c_block_52_aesa_agm154_pids	agm 154a1 x2 pids slot3; agm 154a1 x2 pids slot8
+f_16c_block_52_aesa	f_16c_block_52_aesa_agm154c1_pids	agm 154c1 x2 pids slot3; agm 154c1 x2 pids slot8
+f_16c_block_52_aesa	f_16c_block_52_aesa_agm154a_pids	agm 154a x2 pids slot3; agm 154a x2 pids slot8
 f_16c_block_52_aesa	f_16c_block_52_aesa_blu_1	blu 27 slot3; blu 27 slot4; blu 27 slot6; blu 27 slot7
 f_16c_block_52_aesa	f_16c_block_52_aesa_blu_1_pids	blu 27 slot3 pids; blu 27 slot4; blu 27 slot6; blu 27 slot7 pids
 f_16c_block_52_aesa	f_16c_block_52_aesa_agm_88	4x agm 88; asq 213
@@ -2954,6 +3028,7 @@ f_16i_sufa	f_16i_sufa_default	ptb slot4; comfor left; ptb; comfor right; ptb slo
 f_16i_sufa	f_16i_sufa_aim_9m_default	2x aim 9m wingtip default; 2x aim 120c default; comfor left; comfor right
 f_16i_sufa	f_16i_sufa_aim_9l	2x aim 9l wingtip default; 4x aim 9l
 f_16i_sufa	f_16i_sufa_aim_9m	2x aim 9m wingtip default; 4x aim 9m
+f_16i_sufa	f_16i_sufa_python_4	python 4 slot1; python 4 slot2; python 4 slot3; python 4 slot10; python 4 slot11; python 4 slot12
 f_16i_sufa	f_16i_sufa_6x_aim_120b	aim 120b slot1; aim 120b slot2; aim 120b slot3; aim 120b slot10; aim 120b slot11; aim 120b slot12
 f_16i_sufa	f_16i_sufa_6x_aim_120c	aim 120c slot1; 2x aim 120c default; aim 120c slot3; aim 120c slot8; aim 120c slot10
 f_16i_sufa	f_16i_sufa_mk82	4x ver mk82; comfor left; comfor right
@@ -3059,6 +3134,167 @@ f_2a_killstreak	f_2a_killstreak_default	no suspended armament
 f_2a_killstreak	f_2a_1xb61	2x jp aam3 default; 2x jp aam4 default; b61; ptb slot5; ptb slot8
 f_2a_killstreak	f_2a_killstreak_b61_5kt_nt	2x jp aam3 default; 2x jp aam4 default; b61 5kt; ptb slot5; ptb slot8
 f_2a_killstreak	f_2a_killstreak_b61_30kt_nt	2x jp aam3 default; 2x jp aam4 default; b61 30kt; ptb slot5; ptb slot8
+f_35a	f_35a_default	aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default
+f_35a	f_35a_aim_120c	aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7
+f_35a	f_35a_aim_120d	aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7
+f_35a	f_35a_aim_120c_beast_mode	aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9
+f_35a	f_35a_aim_120d_beast_mode	aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9
+f_35a	f_35a_aim_9x	aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default
+f_35a	f_35a_gbu_12	4x us gbu 12; 2x us gbu 12 inner
+f_35a	f_35a_gbu_48	4x us gbu 48; 2x us gbu 48 inner
+f_35a	f_35a_gbu_49	4x us gbu 49; 2x us gbu 49 inner
+f_35a	f_35a_gbu_31	4x us gbu 31; 2x us gbu 31 inner
+f_35a	f_35a_gbu_32	4x us gbu 32; 2x us gbu 32 inner
+f_35a	f_35a_gbu_38	us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9
+f_35a	f_35a_gbu_64	4x us gbu 64
+f_35a	f_35a_gbu_39	4x us gbu 39; 2x us gbu 39 inner
+f_35a	f_35a_gbu_53	4x us gbu 53; 2x us gbu 53 inner
+f_35a	f_35a_gbu_54	us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9
+f_35a	f_35a_agm_88g	2x us agm 88g; 2x us agm 88g inner
+f_35a	f_35a_agm_154	4x us agm 154a; 2x us agm 154a inner
+f_35a	f_35a_agm_154_1	4x us agm 154a1; 2x us agm 154a1 inner
+f_35a	f_35a_agm_154_c1	4x us agm 154c1; 2x us agm 154c1 inner
+f_35a_finland	f_35a_default	aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default
+f_35a_finland	f_35a_aim_120c	aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7
+f_35a_finland	f_35a_aim_120d	aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7
+f_35a_finland	f_35a_aim_120c_beast_mode	aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9
+f_35a_finland	f_35a_aim_120d_beast_mode	aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9
+f_35a_finland	f_35a_aim_9x	aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default
+f_35a_finland	f_35a_gbu_12	4x us gbu 12; 2x us gbu 12 inner
+f_35a_finland	f_35a_gbu_48	4x us gbu 48; 2x us gbu 48 inner
+f_35a_finland	f_35a_gbu_49	4x us gbu 49; 2x us gbu 49 inner
+f_35a_finland	f_35a_gbu_31	4x us gbu 31; 2x us gbu 31 inner
+f_35a_finland	f_35a_gbu_32	4x us gbu 32; 2x us gbu 32 inner
+f_35a_finland	f_35a_gbu_38	us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9
+f_35a_finland	f_35a_gbu_64	4x us gbu 64
+f_35a_finland	f_35a_gbu_39	4x us gbu 39; 2x us gbu 39 inner
+f_35a_finland	f_35a_gbu_53	4x us gbu 53; 2x us gbu 53 inner
+f_35a_finland	f_35a_gbu_54	us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9
+f_35a_finland	f_35a_agm_88g	2x us agm 88g; 2x us agm 88g inner
+f_35a_finland	f_35a_agm_154	4x us agm 154a; 2x us agm 154a inner
+f_35a_finland	f_35a_agm_154_1	4x us agm 154a1; 2x us agm 154a1 inner
+f_35a_finland	f_35a_agm_154_c1	4x us agm 154c1; 2x us agm 154c1 inner
+f_35a_germany	f_35a_default	aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default
+f_35a_germany	f_35a_aim_120c	aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7
+f_35a_germany	f_35a_aim_120d	aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7
+f_35a_germany	f_35a_aim_120c_beast_mode	aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9
+f_35a_germany	f_35a_aim_120d_beast_mode	aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9
+f_35a_germany	f_35a_aim_9x	aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default
+f_35a_germany	f_35a_gbu_12	4x us gbu 12; 2x us gbu 12 inner
+f_35a_germany	f_35a_gbu_48	4x us gbu 48; 2x us gbu 48 inner
+f_35a_germany	f_35a_gbu_49	4x us gbu 49; 2x us gbu 49 inner
+f_35a_germany	f_35a_gbu_31	4x us gbu 31; 2x us gbu 31 inner
+f_35a_germany	f_35a_gbu_32	4x us gbu 32; 2x us gbu 32 inner
+f_35a_germany	f_35a_gbu_38	us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9
+f_35a_germany	f_35a_gbu_64	4x us gbu 64
+f_35a_germany	f_35a_gbu_39	4x us gbu 39; 2x us gbu 39 inner
+f_35a_germany	f_35a_gbu_53	4x us gbu 53; 2x us gbu 53 inner
+f_35a_germany	f_35a_gbu_54	us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9
+f_35a_germany	f_35a_agm_88g	2x us agm 88g; 2x us agm 88g inner
+f_35a_germany	f_35a_agm_154	4x us agm 154a; 2x us agm 154a inner
+f_35a_germany	f_35a_agm_154_1	4x us agm 154a1; 2x us agm 154a1 inner
+f_35a_germany	f_35a_agm_154_c1	4x us agm 154c1; 2x us agm 154c1 inner
+f_35a_italy	f_35a_default	aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default
+f_35a_italy	f_35a_aim_120c	aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7
+f_35a_italy	f_35a_aim_120d	aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7
+f_35a_italy	f_35a_aim_120c_beast_mode	aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9
+f_35a_italy	f_35a_aim_120d_beast_mode	aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9
+f_35a_italy	f_35a_aim_9x	aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default
+f_35a_italy	f_35a_gbu_12	4x us gbu 12; 2x us gbu 12 inner
+f_35a_italy	f_35a_gbu_48	4x us gbu 48; 2x us gbu 48 inner
+f_35a_italy	f_35a_gbu_49	4x us gbu 49; 2x us gbu 49 inner
+f_35a_italy	f_35a_gbu_31	4x us gbu 31; 2x us gbu 31 inner
+f_35a_italy	f_35a_gbu_32	4x us gbu 32; 2x us gbu 32 inner
+f_35a_italy	f_35a_gbu_38	us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9
+f_35a_italy	f_35a_gbu_64	4x us gbu 64
+f_35a_italy	f_35a_gbu_39	4x us gbu 39; 2x us gbu 39 inner
+f_35a_italy	f_35a_gbu_53	4x us gbu 53; 2x us gbu 53 inner
+f_35a_italy	f_35a_gbu_54	us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9
+f_35a_italy	f_35a_agm_88g	2x us agm 88g; 2x us agm 88g inner
+f_35a_italy	f_35a_agm_154	4x us agm 154a; 2x us agm 154a inner
+f_35a_italy	f_35a_agm_154_1	4x us agm 154a1; 2x us agm 154a1 inner
+f_35a_italy	f_35a_agm_154_c1	4x us agm 154c1; 2x us agm 154c1 inner
+f_35a_japan	f_35a_default	aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default
+f_35a_japan	f_35a_aim_120c	aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7
+f_35a_japan	f_35a_aim_120d	aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7
+f_35a_japan	f_35a_aim_120c_beast_mode	aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9
+f_35a_japan	f_35a_aim_120d_beast_mode	aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9
+f_35a_japan	f_35a_aim_9x	aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default
+f_35a_japan	f_35a_gbu_12	4x us gbu 12; 2x us gbu 12 inner
+f_35a_japan	f_35a_gbu_48	4x us gbu 48; 2x us gbu 48 inner
+f_35a_japan	f_35a_gbu_49	4x us gbu 49; 2x us gbu 49 inner
+f_35a_japan	f_35a_gbu_31	4x us gbu 31; 2x us gbu 31 inner
+f_35a_japan	f_35a_gbu_32	4x us gbu 32; 2x us gbu 32 inner
+f_35a_japan	f_35a_gbu_38	us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9
+f_35a_japan	f_35a_gbu_64	4x us gbu 64
+f_35a_japan	f_35a_gbu_39	4x us gbu 39; 2x us gbu 39 inner
+f_35a_japan	f_35a_gbu_53	4x us gbu 53; 2x us gbu 53 inner
+f_35a_japan	f_35a_gbu_54	us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9
+f_35a_japan	f_35a_agm_88g	2x us agm 88g; 2x us agm 88g inner
+f_35a_japan	f_35a_agm_154	4x us agm 154a; 2x us agm 154a inner
+f_35a_japan	f_35a_agm_154_1	4x us agm 154a1; 2x us agm 154a1 inner
+f_35a_japan	f_35a_agm_154_c1	4x us agm 154c1; 2x us agm 154c1 inner
+f_35a_netherlands	f_35a_default	aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default
+f_35a_netherlands	f_35a_aim_120c	aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7
+f_35a_netherlands	f_35a_aim_120d	aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7
+f_35a_netherlands	f_35a_aim_120c_beast_mode	aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9
+f_35a_netherlands	f_35a_aim_120d_beast_mode	aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9
+f_35a_netherlands	f_35a_aim_9x	aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default
+f_35a_netherlands	f_35a_gbu_12	4x us gbu 12; 2x us gbu 12 inner
+f_35a_netherlands	f_35a_gbu_48	4x us gbu 48; 2x us gbu 48 inner
+f_35a_netherlands	f_35a_gbu_49	4x us gbu 49; 2x us gbu 49 inner
+f_35a_netherlands	f_35a_gbu_31	4x us gbu 31; 2x us gbu 31 inner
+f_35a_netherlands	f_35a_gbu_32	4x us gbu 32; 2x us gbu 32 inner
+f_35a_netherlands	f_35a_gbu_38	us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9
+f_35a_netherlands	f_35a_gbu_64	4x us gbu 64
+f_35a_netherlands	f_35a_gbu_39	4x us gbu 39; 2x us gbu 39 inner
+f_35a_netherlands	f_35a_gbu_53	4x us gbu 53; 2x us gbu 53 inner
+f_35a_netherlands	f_35a_gbu_54	us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9
+f_35a_netherlands	f_35a_agm_88g	2x us agm 88g; 2x us agm 88g inner
+f_35a_netherlands	f_35a_agm_154	4x us agm 154a; 2x us agm 154a inner
+f_35a_netherlands	f_35a_agm_154_1	4x us agm 154a1; 2x us agm 154a1 inner
+f_35a_netherlands	f_35a_agm_154_c1	4x us agm 154c1; 2x us agm 154c1 inner
+f_35a_raaf	f_35a_default	aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default
+f_35a_raaf	f_35a_aim_120c	aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7
+f_35a_raaf	f_35a_aim_120d	aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7
+f_35a_raaf	f_35a_aim_120c_beast_mode	aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9
+f_35a_raaf	f_35a_aim_120d_beast_mode	aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9
+f_35a_raaf	f_35a_aim_9x	aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default
+f_35a_raaf	f_35a_gbu_12	4x us gbu 12; 2x us gbu 12 inner
+f_35a_raaf	f_35a_gbu_48	4x us gbu 48; 2x us gbu 48 inner
+f_35a_raaf	f_35a_gbu_49	4x us gbu 49; 2x us gbu 49 inner
+f_35a_raaf	f_35a_gbu_31	4x us gbu 31; 2x us gbu 31 inner
+f_35a_raaf	f_35a_gbu_32	4x us gbu 32; 2x us gbu 32 inner
+f_35a_raaf	f_35a_gbu_38	us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9
+f_35a_raaf	f_35a_gbu_64	4x us gbu 64
+f_35a_raaf	f_35a_gbu_39	4x us gbu 39; 2x us gbu 39 inner
+f_35a_raaf	f_35a_gbu_53	4x us gbu 53; 2x us gbu 53 inner
+f_35a_raaf	f_35a_gbu_54	us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9
+f_35a_raaf	f_35a_agm_88g	2x us agm 88g; 2x us agm 88g inner
+f_35a_raaf	f_35a_agm_154	4x us agm 154a; 2x us agm 154a inner
+f_35a_raaf	f_35a_agm_154_1	4x us agm 154a1; 2x us agm 154a1 inner
+f_35a_raaf	f_35a_agm_154_c1	4x us agm 154c1; 2x us agm 154c1 inner
+f_35i_adir	f_35a_default	aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default
+f_35i_adir	f_35a_aim_120c	aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7
+f_35i_adir	f_35a_aim_120d	aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7
+f_35i_adir	f_35a_aim_120c_beast_mode	aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9
+f_35i_adir	f_35a_aim_120d_beast_mode	aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9
+f_35i_adir	f_35a_aim_9x	aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default
+f_35i_adir	f_35a_gbu_12	4x us gbu 12; 2x us gbu 12 inner
+f_35i_adir	f_35a_gbu_48	4x us gbu 48; 2x us gbu 48 inner
+f_35i_adir	f_35a_gbu_49	4x us gbu 49; 2x us gbu 49 inner
+f_35i_adir	f_35a_gbu_31	4x us gbu 31; 2x us gbu 31 inner
+f_35i_adir	f_35a_gbu_32	4x us gbu 32; 2x us gbu 32 inner
+f_35i_adir	f_35a_gbu_38	us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9
+f_35i_adir	f_35a_gbu_64	4x us gbu 64
+f_35i_adir	f_35a_gbu_39	4x us gbu 39; 2x us gbu 39 inner
+f_35i_adir	f_35a_gbu_53	4x us gbu 53; 2x us gbu 53 inner
+f_35i_adir	f_35a_gbu_54	us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9
+f_35i_adir	f_35i_spice_1000	4x is spice 1000; 2x is spice 1000 inner
+f_35i_adir	f_35a_agm_88g	2x us agm 88g; 2x us agm 88g inner
+f_35i_adir	f_35a_agm_154	4x us agm 154a; 2x us agm 154a inner
+f_35i_adir	f_35a_agm_154_1	4x us agm 154a1; 2x us agm 154a1 inner
+f_35i_adir	f_35a_agm_154_c1	4x us agm 154c1; 2x us agm 154c1 inner
 f_47n_25_re_china	f_47n_25_re_china_default	no suspended armament
 f_47n_25_re_china	f_47n_25_re_china_hvar_rockets	10x hvar
 f_47n_25_re_china	f_47n_25_re_china_500lbs_bombs	500lbs
@@ -3101,6 +3337,27 @@ f_4e_event	f_4e_event_snakeye_bomb	3x mer mk82 x6 snakeye; 2x ter mk82 snakeye; 
 f_4e_event	f_4e_event_snakeye_bomb_smoke	2x mer mk82 x6 snakeye; 2x ter lau 10a; mer lau 10a smoke; 2x aim 9j; 4x aim 7e2
 f_4e_event	f_4e_event_napalm	2x mer blu 27 x1; 2x ter lau 10a; mer blu 27 x2; 2x aim 9j; 4x aim 7e2
 f_4e_event	f_4e_event_napalm_smoke	2x mer blu 27 x1; 2x ter lau 10a; mer lau 10a smoke; 2x aim 9j; 4x aim 7e2
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_default	aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; ptb slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_suu_23a	suu 23a gunpod wing slot1; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; ptb slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; suu 23a gunpod wing slot11
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_default_aim_9l_i	aim 9l i default slot3; aim 120a slot4 default; aim 120a slot8 default; aim 9l i default slot9
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_aim_9l_i	aim 9l i slot3; aim 9l i slot9
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_aim_120a	aim 120a slot4 default; aim 120a slot5; aim 120a slot7; aim 120a slot8 default
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_bomb_mk81	mer mk81 x6 slot1; ter mk81 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer mk81 x6 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter mk81 slot10; mer mk81 x6 slot11
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_bomb_mk82	mer mk82 x6 slot1; ter mk82 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer mk82 x6 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter mk82 slot10; mer mk82 x6 slot11
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_bomb_mk82_snakeye	mer mk82 x6 snakeye slot1; ter mk82 snakeye slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer mk82 x6 snakeye slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter mk82 snakeye slot10; mer mk82 x6 snakeye slot11
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_bomb_250_samp_type_25	ter 250 samp type 25 slot1; ter 250 samp type 25 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; ter 250 samp type 25 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter 250 samp type 25 slot10; ter 250 samp type 25 slot11
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_bomb_250_samp_type_25_200	ter 250 samp type 25 200 slot1; ter 250 samp type 25 200 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; ter 250 samp type 25 200 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter 250 samp type 25 200 slot10; ter 250 samp type 25 200 slot11
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_bomb_m117	mer m117 x3 left wing slot1; ter m117 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer m117 x5 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter m117 slot10; mer m117 x3 right wing slot11
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_blu_27	2x mer blu 27 x1; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer blu 27 x2; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_blu_1	mer blu 1 x2 left; 2x ter blu 1 x2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer blu 1 x3; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; mer blu 1 x2 right
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_bomb_mk83	mer mk83 x2 slot1; ter mk83 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer mk83 x3 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter mk83 slot10; mer mk83 x2 slot11
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_bl755	mer bl755 x2 slot1; ter bl755 x2 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer bl755 x3 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter bl755 x2 slot10; mer bl755 x2 slot11
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_bomb_mk84	us mk84 slot1; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; us mk84 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; us mk84 slot11
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_bomb_m118	aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; us m118 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_rockets_lau18	mer lau 3a slot1; ter lau 3a slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer lau 3a slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter lau 3a slot10; mer lau 3a slot11
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_rockets_zuni	mer lau 10a slot1; ter lau 10a slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer lau 10a slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter lau 10a slot10; mer lau 10a slot11
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_agm_65d	agm 65d slot2; agm 65d slot10
+f_4f_kws_lv_wtd61	f_4f_kws_lv_wtd61_agm_65g	agm 65g slot2; agm 65g slot10
 f_6c_pakistan	f_6c_pakistan_default	ptb l; ptb fuse; ptb r
 f_6c_pakistan	f_6c_pakistan_aim9	2x aim9
 f_6c_pakistan	f_6c_pakistan_oro57	4x oro57
@@ -3360,6 +3617,7 @@ f-4c	f_4c_blu_1	mer blu 1 x2 left; 2x ter blu 1 x2; mer blu 1 x3; mer blu 1 x2 r
 f-4c	f_4c_bomb_mk83	2x mer mk83 x2; 2x ter mk83; mer mk83 x3
 f-4c	f_4c_bomb_mk84	3x us mk84
 f-4c	f_4c_bomb_m118	us m118
+f-4c	f_4c_bl755	bl755 slot2; bl755 slot6; bl755 slot10
 f-4c	f_4c_rockets_agm12	4x agm 12b; suu 23a gunpod
 f-4c	f_4c_rockets_agm12c	2x agm 12c; suu 23a gunpod
 f-4c	f_4c_rockets_lau18	3x mer lau 3a; 2x ter lau 3a
@@ -3402,6 +3660,7 @@ f-4e	f_4e_gbu_15	2x us 2000lb gbu 15v1
 f-4e	f_4e_cbu_58b	cbu 58b slot1; cbu 58b slot2; cbu 58b slot6; cbu 58b slot10; cbu 58b slot11
 f-4e	f_4e_cbu_87b	cbu 87b slot1; cbu 87b slot2; cbu 87b slot6; cbu 87b slot10; cbu 87b slot11
 f-4e	f_4e_bomb_mk84_air	3x us mk84 air
+f-4e	f_4e_bl755	bl755 slot2; bl755 slot6; bl755 slot10
 f-4e	f_4e_agm_45b_9	agm 45b 9 slot1; agm 45b 9 slot2; agm 45b 9 slot10; agm 45b 9 slot11
 f-4e	f_4e_agm_45b_10	agm 45b 10 slot1; agm 45b 10 slot2; agm 45b 10 slot10; agm 45b 10 slot11
 f-4e_iaf	f_4e_iaf_default	ptb
@@ -3804,6 +4063,7 @@ f-5e_switzerland	f_5e_switzerland_bomb_m117	5x m117
 f-5e_switzerland	f_5e_switzerland_bomb_mk83	3x mk83
 f-5e_switzerland	f_5e_switzerland_bomb_mk84	mk84
 f-5e_switzerland	f_5e_switzerland_bomb_mk82_snakeye	5x mk82 snakeye
+f-5e_switzerland	f_5e_switzerland_bl755	5x bl755
 f-5e_switzerland	f_5e_switzerland_bomb_blu_1	5x blu27
 f-5t_thailand	f_5t_default	2x aim 9l default; ptb slot3; ptb slot4; ptb slot5
 f-5t_thailand	f_5t_thailand_pyhton_3	2x pyhton 3
@@ -4173,6 +4433,7 @@ fa_18a	fa_18a_mk83	us mk83 x2 slot2; us mk83 x2 slot3; us mk83 x1 slot5; us mk83
 fa_18a	fa_18a_mk84	4x us mk84
 fa_18a	fa_18a_an_aas_38	2x aim 9l default; 2x us mk84; an aas 38; ptb fuse; aim 7m default slot6
 fa_18a	fa_18a_mk82_snakeye	us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot5; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8
+fa_18a	fa_18a_mk20_rockeye	us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot5; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8
 fa_18a	fa_18a_mk83_air	us mk83 air x2 slot2; us mk83 air x2 slot3; us mk83 air x1 slot5; us mk83 air x2 slot7; us mk83 air x2 slot8
 fa_18a	fa_18a_mk77_mod4	us 500lb mk77 mod4 x2 slot2; us 500lb mk77 mod4 x2 slot3; us 500lb mk77 mod4 slot5; us 500lb mk77 mod4 x2 slot7; us 500lb mk77 mod4 x2 slot8
 fa_18a	fa_18a_lau_10	4x lau 10 x2
@@ -4190,6 +4451,7 @@ fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_mk82	us mk82 x2 slot2; us mk82 x2 slot3; us 
 fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_mk83	us mk83 x2 slot2; us mk83 x2 slot3; us mk83 x1 slot5; us mk83 x2 slot7; us mk83 x2 slot8
 fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_mk84	4x us mk84
 fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_mk82_snakeye	us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot5; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8
+fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_mk20_rockeye	us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot5; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8
 fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_mk83_air	us mk83 air x2 slot2; us mk83 air x2 slot3; us mk83 air x1 slot5; us mk83 air x2 slot7; us mk83 air x2 slot8
 fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_mk77_mod4	us 500lb mk77 mod4 x2 slot2; us 500lb mk77 mod4 x2 slot3; us 500lb mk77 mod4 slot5; us 500lb mk77 mod4 x2 slot7; us 500lb mk77 mod4 x2 slot8
 fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_lau_10	4x lau 10 x2
@@ -4205,6 +4467,8 @@ fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_gbu_31	us gbu 31 slot2; us gbu 31 slot3; us 
 fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_gbu_62_laser	us gbu 62 x2 slot2; us gbu 62 x2 slot3; litening pod; us gbu 62 x2 slot7; us gbu 62 x2 slot8
 fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_gbu_64	us gbu 64 slot2; us gbu 64 slot3; us gbu 64 slot7; us gbu 64 slot8
 fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_agm_154a1	agm 154a1 x2 slot2; agm 154a1 x2 slot3; agm 154a1 x2 slot7; agm 154a1 x2 slot8
+fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_agm_154c1	agm 154c1 x2 slot2; agm 154c1 x2 slot3; agm 154c1 x2 slot7; agm 154c1 x2 slot8
+fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_agm_154a	agm 154a x2 slot2; agm 154a x2 slot3; agm 154a x2 slot7; agm 154a x2 slot8
 fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_agm_65e	4x agm 65e; litening pod
 fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_agm_65f	4x agm 65f; litening pod
 fa_18a_hug_2_raaf	fa_18a_hug_2_raaf_apkws_m151	us apkws m151 x2 slot2; us apkws m151 x2 slot3; litening pod; us apkws m151 x2 slot7; us apkws m151 x2 slot8
@@ -4219,6 +4483,7 @@ fa_18a_raaf	fa_18a_mk82	us mk82 x2 slot2; us mk82 x2 slot3; us mk82 x2 slot5; us
 fa_18a_raaf	fa_18a_mk83	us mk83 x2 slot2; us mk83 x2 slot3; us mk83 x1 slot5; us mk83 x2 slot7; us mk83 x2 slot8
 fa_18a_raaf	fa_18a_mk84	4x us mk84
 fa_18a_raaf	fa_18a_mk82_snakeye	us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot5; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8
+fa_18a_raaf	fa_18a_mk20_rockeye	us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot5; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8
 fa_18a_raaf	fa_18a_mk83_air	us mk83 air x2 slot2; us mk83 air x2 slot3; us mk83 air x1 slot5; us mk83 air x2 slot7; us mk83 air x2 slot8
 fa_18a_raaf	fa_18a_mk77_mod4	us 500lb mk77 mod4 x2 slot2; us 500lb mk77 mod4 x2 slot3; us 500lb mk77 mod4 slot5; us 500lb mk77 mod4 x2 slot7; us 500lb mk77 mod4 x2 slot8
 fa_18a_raaf	fa_18a_lau_10	4x lau 10 x2
@@ -4234,6 +4499,7 @@ fa_18c_early	fa_18c_early_mk82	2x aim 9l default; us mk82 x2 slot2; us mk82 x2 s
 fa_18c_early	fa_18c_early_mk83	2x aim 9l default; us mk83 x2 slot2; us mk83 x2 slot3; aim 7p default slot4; us mk83 x1 slot5; aim 7p default slot6; us mk83 x2 slot7; us mk83 x2 slot8
 fa_18c_early	fa_18c_early_mk84	2x aim 9l default; 4x us mk84; aim 7p default slot4; ptb fuse; aim 7p default slot6
 fa_18c_early	fa_18c_early_mk82_snakeye	2x aim 9l default; us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; aim 7p default slot4; us mk82 x2 snakeye slot5; aim 7p default slot6; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8
+fa_18c_early	fa_18c_early_mk20_rockeye	2x aim 9l default; us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; aim 7p default slot4; us mk20 rockeye x2 slot5; aim 7p default slot6; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8
 fa_18c_early	fa_18c_early_mk83_air	2x aim 9l default; us mk83 air x2 slot2; us mk83 air x2 slot3; aim 7p default slot4; us mk83 air x1 slot5; aim 7p default slot6; us mk83 air x2 slot7; us mk83 air x2 slot8
 fa_18c_early	fa_18c_early_mk77_mod4	2x aim 9l default; us 500lb mk77 mod4 x2 slot2; us 500lb mk77 mod4 x2 slot3; aim 7p default slot4; us 500lb mk77 mod4 slot5; aim 7p default slot6; us 500lb mk77 mod4 x2 slot7; us 500lb mk77 mod4 x2 slot8
 fa_18c_early	fa_18c_early_lau_10	2x aim 9l default; 4x lau 10 x2; aim 7p default slot4; ptb fuse; aim 7p default slot6
@@ -4272,6 +4538,7 @@ fa_18c_late	fa_18c_late_mk82	us mk82 x2 slot2; us mk82 x2 slot3; us mk82 x2 slot
 fa_18c_late	fa_18c_late_mk83	us mk83 x2 slot2; us mk83 x2 slot3; us mk83 x1 slot5; us mk83 x2 slot7; us mk83 x2 slot8
 fa_18c_late	fa_18c_late_mk84	4x us mk84
 fa_18c_late	fa_18c_late_mk82_snakeye	us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot5; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8
+fa_18c_late	fa_18c_late_mk20_rockeye	us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot5; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8
 fa_18c_late	fa_18c_late_mk83_air	us mk83 air x2 slot2; us mk83 air x2 slot3; us mk83 air x1 slot5; us mk83 air x2 slot7; us mk83 air x2 slot8
 fa_18c_late	fa_18c_late_mk77_mod4	us 500lb mk77 mod4 x2 slot2; us 500lb mk77 mod4 x2 slot3; us 500lb mk77 mod4 slot5; us 500lb mk77 mod4 x2 slot7; us 500lb mk77 mod4 x2 slot8
 fa_18c_late	fa_18c_late_lau_10	4x lau 10 x2
@@ -4287,6 +4554,8 @@ fa_18c_late	fa_18c_late_gbu_31	us gbu 31 slot2; us gbu 31 slot3; us gbu 31 slot7
 fa_18c_late	fa_18c_late_gbu_62_laser	us gbu 62 x2 slot2; us gbu 62 x2 slot3; litening pod; us gbu 62 x2 slot7; us gbu 62 x2 slot8
 fa_18c_late	fa_18c_late_gbu_64	us gbu 64 slot2; us gbu 64 slot3; us gbu 64 slot7; us gbu 64 slot8
 fa_18c_late	fa_18c_late_agm_154a1	agm 154a1 x2 slot2; agm 154a1 x2 slot3; agm 154a1 x2 slot7; agm 154a1 x2 slot8
+fa_18c_late	fa_18c_late_agm_154c1	agm 154c1 x2 slot2; agm 154c1 x2 slot3; agm 154c1 x2 slot7; agm 154c1 x2 slot8
+fa_18c_late	fa_18c_late_agm_154a	agm 154a x2 slot2; agm 154a x2 slot3; agm 154a x2 slot7; agm 154a x2 slot8
 fa_18c_late	fa_18c_late_agm_65e	4x agm 65e; litening pod
 fa_18c_late	fa_18c_late_agm_65f	4x agm 65f
 fa_18c_late	fa_18c_late_agm_62er	2x walleye
@@ -4305,6 +4574,7 @@ fa_18c_late_switzerland	fa_18c_late_switzerland_mk82	us mk82 x2 slot2; us mk82 x
 fa_18c_late_switzerland	fa_18c_late_switzerland_mk83	us mk83 x2 slot2; us mk83 x2 slot3; us mk83 x1 slot5; us mk83 x2 slot7; us mk83 x2 slot8
 fa_18c_late_switzerland	fa_18c_late_switzerland_mk84	4x us mk84
 fa_18c_late_switzerland	fa_18c_late_switzerland_mk82_snakeye	us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot5; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8
+fa_18c_late_switzerland	fa_18c_late_switzerland_mk20_rockeye	us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot5; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8
 fa_18c_late_switzerland	fa_18c_late_switzerland_mk83_air	us mk83 air x2 slot2; us mk83 air x2 slot3; us mk83 air x1 slot5; us mk83 air x2 slot7; us mk83 air x2 slot8
 fa_18c_late_switzerland	fa_18c_late_switzerland_mk77_mod4	us 500lb mk77 mod4 x2 slot2; us 500lb mk77 mod4 x2 slot3; us 500lb mk77 mod4 slot5; us 500lb mk77 mod4 x2 slot7; us 500lb mk77 mod4 x2 slot8
 fa_18c_late_switzerland	fa_18c_late_switzerland_lau_10	4x lau 10 x2
@@ -4337,6 +4607,8 @@ fa_18c_mlu_2_finland	fa_18c_mlu_2_finland_gbu_31	us gbu 31 slot2; us gbu 31 slot
 fa_18c_mlu_2_finland	fa_18c_mlu_2_finland_gbu_62	us gbu 62 slot2; us gbu 62 slot3; litening pod; us gbu 62 slot7; us gbu 62 slot8
 fa_18c_mlu_2_finland	fa_18c_mlu_2_finland_gbu_64	us gbu 64 slot2; us gbu 64 slot3; us gbu 64 slot7; us gbu 64 slot8
 fa_18c_mlu_2_finland	fa_18c_mlu_2_finland_agm_154a1	agm 154a1 x2 slot2; agm 154a1 x2 slot3; agm 154a1 x2 slot7; agm 154a1 x2 slot8
+fa_18c_mlu_2_finland	fa_18c_mlu_2_finland_agm_154c1	agm 154c1 x2 slot2; agm 154c1 x2 slot3; agm 154c1 x2 slot7; agm 154c1 x2 slot8
+fa_18c_mlu_2_finland	fa_18c_mlu_2_finland_agm_154a	agm 154a x2 slot2; agm 154a x2 slot3; agm 154a x2 slot7; agm 154a x2 slot8
 fa_18c_mlu_2_finland	fa_18c_mlu_2_finland_agm_88	4x agm 88
 fa_18c_mlu_2_finland	fa_18c_mlu_2_finland_agm_84	4x agm 84
 fa_18c_switzerland	fa_18c_switzerland_default	2x aim 9l; aim 7p slot2; ptb wing left; aim 7p default slot4; ptb fuse; aim 7p default slot6; ptb wing right; aim 7p slot8
@@ -4346,6 +4618,7 @@ fa_18c_switzerland	fa_18c_switzerland_mk82	2x aim 9l; us mk82 x2 slot2; us mk82 
 fa_18c_switzerland	fa_18c_switzerland_mk83	2x aim 9l; us mk83 x2 slot2; us mk83 x2 slot3; aim 7p default slot4; us mk83 x1 slot5; aim 7p default slot6; us mk83 x2 slot7; us mk83 x2 slot8
 fa_18c_switzerland	fa_18c_switzerland_mk84	2x aim 9l; 4x us mk84; aim 7p default slot4; ptb fuse; aim 7p default slot6
 fa_18c_switzerland	fa_18c_switzerland_mk82_snakeye	2x aim 9l; us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; aim 7p default slot4; us mk82 x2 snakeye slot5; aim 7p default slot6; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8
+fa_18c_switzerland	fa_18c_switzerland_mk20_rockeye	2x aim 9l; us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; aim 7p default slot4; us mk20 rockeye x2 slot5; aim 7p default slot6; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8
 fa_18c_switzerland	fa_18c_switzerland_mk83_air	2x aim 9l; us mk83 air x2 slot2; us mk83 air x2 slot3; aim 7p default slot4; us mk83 air x1 slot5; aim 7p default slot6; us mk83 air x2 slot7; us mk83 air x2 slot8
 fa_18c_switzerland	fa_18c_switzerland_mk77_mod4	2x aim 9l; us 500lb mk77 mod4 x2 slot2; us 500lb mk77 mod4 x2 slot3; aim 7p default slot4; us 500lb mk77 mod4 slot5; aim 7p default slot6; us 500lb mk77 mod4 x2 slot7; us 500lb mk77 mod4 x2 slot8
 fa_18c_switzerland	fa_18c_switzerland_lau_10	2x aim 9l; 4x lau 10 x2; aim 7p default slot4; ptb fuse; aim 7p default slot6
@@ -4372,6 +4645,7 @@ fa_18d_late	fa_18d_late_mk82	2x aim 9m default; us mk82 x2 slot2; us mk82 x2 slo
 fa_18d_late	fa_18d_late_mk83	2x aim 9m default; us mk83 x2 slot2; us mk83 x2 slot3; aim 120 default slot4; us mk83 x1 slot5; aim 120 default slot6; us mk83 x2 slot7; us mk83 x2 slot8
 fa_18d_late	fa_18d_late_mk84	2x aim 9m default; 4x us mk84; aim 120 default slot4; aim 120 default slot6
 fa_18d_late	fa_18d_late_mk82_snakeye	2x aim 9m default; us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; aim 120 default slot4; us mk82 x2 snakeye slot5; aim 120 default slot6; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8
+fa_18d_late	fa_18d_late_mk20_rockeye	2x aim 9m default; us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; aim 120 default slot4; us mk20 rockeye x2 slot5; aim 120 default slot6; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8
 fa_18d_late	fa_18d_late_mk83_air	2x aim 9m default; us mk83 air x2 slot2; us mk83 air x2 slot3; aim 120 default slot4; us mk83 air x1 slot5; aim 120 default slot6; us mk83 air x2 slot7; us mk83 air x2 slot8
 fa_18d_late	fa_18d_late_mk77_mod4	2x aim 9m default; us 500lb mk77 mod4 x2 slot2; us 500lb mk77 mod4 x2 slot3; aim 120 default slot4; us 500lb mk77 mod4 slot5; aim 120 default slot6; us 500lb mk77 mod4 x2 slot7; us 500lb mk77 mod4 x2 slot8
 fa_18d_late	fa_18d_late_lau_10	2x aim 9m default; 4x lau 10 x2; aim 120 default slot4; aim 120 default slot6
@@ -4387,6 +4661,8 @@ fa_18d_late	fa_18d_late_gbu_31	us gbu 31 slot2; us gbu 31 slot3; us gbu 31 slot7
 fa_18d_late	fa_18d_late_gbu_62_laser	us gbu 62 x2 slot2; us gbu 62 x2 slot3; litening pod; us gbu 62 x2 slot7; us gbu 62 x2 slot8
 fa_18d_late	fa_18d_late_gbu_64	us gbu 64 slot2; us gbu 64 slot3; us gbu 64 slot7; us gbu 64 slot8
 fa_18d_late	fa_18d_late_agm_154a1	agm 154a1 x2 slot2; agm 154a1 x2 slot3; agm 154a1 x2 slot7; agm 154a1 x2 slot8
+fa_18d_late	fa_18d_late_agm_154c1	agm 154c1 x2 slot2; agm 154c1 x2 slot3; agm 154c1 x2 slot7; agm 154c1 x2 slot8
+fa_18d_late	fa_18d_late_agm_154a	agm 154a x2 slot2; agm 154a x2 slot3; agm 154a x2 slot7; agm 154a x2 slot8
 fa_18d_late	fa_18d_late_agm_65e	4x agm 65e; litening pod
 fa_18d_late	fa_18d_late_agm_65f	4x agm 65f
 fa_18d_late	fa_18d_late_agm_62er	2x walleye
@@ -4412,6 +4688,8 @@ fa_18d_late	fa_18d_late_gbu_31_aam	2x aim 9m default; us gbu 31 slot2; us gbu 31
 fa_18d_late	fa_18d_late_gbu_62_laser_aam	2x aim 9m default; us gbu 62 x2 slot2; us gbu 62 x2 slot3; aim 120 default slot4; litening pod; aim 120 default slot6; us gbu 62 x2 slot7; us gbu 62 x2 slot8
 fa_18d_late	fa_18d_late_gbu_64_aam	2x aim 9m default; us gbu 64 slot2; us gbu 64 slot3; aim 120 default slot4; aim 120 default slot6; us gbu 64 slot7; us gbu 64 slot8
 fa_18d_late	fa_18d_late_agm_154a1_aam	2x aim 9m default; agm 154a1 x2 slot2; agm 154a1 x2 slot3; aim 120 default slot4; aim 120 default slot6; agm 154a1 x2 slot7; agm 154a1 x2 slot8
+fa_18d_late	fa_18d_late_agm_154c1_aam	2x aim 9m default; agm 154c1 x2 slot2; agm 154c1 x2 slot3; aim 120 default slot4; aim 120 default slot6; agm 154c1 x2 slot7; agm 154c1 x2 slot8
+fa_18d_late	fa_18d_late_agm_154a_aam	2x aim 9m default; agm 154a x2 slot2; agm 154a x2 slot3; aim 120 default slot4; aim 120 default slot6; agm 154a x2 slot7; agm 154a x2 slot8
 fa_18d_late_malaysia	fa_18d_late_malaysia_default	2x aim 9m default; ptb wing left; aim 120c default slot4; ptb fuse; aim 120c default slot6; ptb wing right
 fa_18d_late_malaysia	fa_18d_late_malaysia_aim_9l	2x aim 9l; 2x aim 9l x2
 fa_18d_late_malaysia	fa_18d_late_malaysia_aim_9m	2x aim 9m default; 2x aim 9m x2
@@ -4422,6 +4700,7 @@ fa_18d_late_malaysia	fa_18d_late_malaysia_mk82	us mk82 x2 slot2; us mk82 x2 slot
 fa_18d_late_malaysia	fa_18d_late_malaysia_mk83	us mk83 x2 slot2; us mk83 x2 slot3; us mk83 x1 slot5; us mk83 x2 slot7; us mk83 x2 slot8
 fa_18d_late_malaysia	fa_18d_late_malaysia_mk84	4x us mk84
 fa_18d_late_malaysia	fa_18d_late_malaysia_mk82_snakeye	us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot5; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8
+fa_18d_late_malaysia	fa_18d_late_malaysia_mk20_rockeye	us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot5; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8
 fa_18d_late_malaysia	fa_18d_late_malaysia_mk83_air	us mk83 air x2 slot2; us mk83 air x2 slot3; us mk83 air x1 slot5; us mk83 air x2 slot7; us mk83 air x2 slot8
 fa_18d_late_malaysia	fa_18d_late_malaysia_mk77_mod4	us 500lb mk77 mod4 x2 slot2; us 500lb mk77 mod4 x2 slot3; us 500lb mk77 mod4 slot5; us 500lb mk77 mod4 x2 slot7; us 500lb mk77 mod4 x2 slot8
 fa_18d_late_malaysia	fa_18d_late_malaysia_lau_10	4x lau 10 x2
@@ -4443,12 +4722,14 @@ fa_18d_late_malaysia	fa_18d_late_malaysia_agm_88	4x agm 88
 fa_18d_late_malaysia	fa_18d_late_malaysia_agm_84	4x agm 84
 fa_18e_block_2	fa_18e_block_2_default	aim 9m default slot1; ptb slot3; ptb slot4; aim 120d default slot5; ptb slot6; aim 120d default slot7; ptb slot8; ptb slot9; aim 9m default slot11
 fa_18e_block_2	fa_18e_block_2_aim_9m	aim 9m default slot1; aim 9m slot2; aim 9m x2 slot3; aim 9m x2 slot4; aim 9m x2 slot8; aim 9m x2 slot9; aim 9m slot10; aim 9m default slot11
+fa_18e_block_2	fa_18e_block_2_aim_9x_2	aim 9x slot1; aim 9x slot2; aim 9x x2 slot3; aim 9x x2 slot4; aim 9x x2 slot8; aim 9x x2 slot9; aim 9x slot10; aim 9x slot11
 fa_18e_block_2	fa_18e_block_2_aim_120c	aim 120c slot2; aim 120c x2 slot3; aim 120c x2 slot4; aim 120c default slot5; aim 120c default slot7; aim 120c x2 slot8; aim 120c x2 slot9; aim 120c slot10
 fa_18e_block_2	fa_18e_block_2_aim_120d	aim 120d slot2; aim 120d x2 slot3; aim 120d x2 slot4; aim 120d default slot5; aim 120d default slot7; aim 120d x2 slot8; aim 120d x2 slot9; aim 120d slot10
 fa_18e_block_2	fa_18e_block_2_mk82	us mk82 slot2; us mk82 x2 slot3; us mk82 x2 slot4; us mk82 x1 slot6; us mk82 x2 slot8; us mk82 x2 slot9; us mk82 slot10
 fa_18e_block_2	fa_18e_block_2_mk83	us mk83 slot2; us mk83 x2 slot3; us mk83 x2 slot4; us mk83 x1 slot6; us mk83 x2 slot8; us mk83 x2 slot9; us mk83 slot10
 fa_18e_block_2	fa_18e_block_2_mk84	us mk84 slot3; us mk84 slot4; us mk84 slot8; us mk84 slot9
 fa_18e_block_2	fa_18e_block_2_mk82_snakeye	us mk82 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot4; us mk82 snakeye x1 slot6; us mk82 x2 snakeye slot8; us mk82 x2 snakeye slot9; us mk82 snakeye slot10
+fa_18e_block_2	fa_18e_block_2_mk20_rockeye	us mk20 rockeye slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot4; us mk20 rockeye x1 slot6; us mk20 rockeye x2 slot8; us mk20 rockeye x2 slot9; us mk20 rockeye slot10
 fa_18e_block_2	fa_18e_block_2_mk83_air	us mk83 air slot2; us mk83 air x2 slot3; us mk83 air x2 slot4; us mk83 air x1 slot6; us mk83 air x2 slot8; us mk83 air x2 slot9; us mk83 air slot10
 fa_18e_block_2	fa_18e_block_2_mk77_mod4	us 500lb mk77 mod4 slot2; us 500lb mk77 mod4 x2 slot3; us 500lb mk77 mod4 x2 slot4; us 500lb mk77 mod4 slot6; us 500lb mk77 mod4 x2 slot8; us 500lb mk77 mod4 x2 slot9; us 500lb mk77 mod4 slot10
 fa_18e_block_2	fa_18e_block_2_lau_10	lau 10 slot2; lau 10 x2 slot3; lau 10 x2 slot4; lau 10 x2 slot8; lau 10 x2 slot9; lau 10 slot10
@@ -4466,6 +4747,8 @@ fa_18e_block_2	fa_18e_block_2_gbu_62_laser	us gbu 62 slot2; us gbu 62 x2 slot3; 
 fa_18e_block_2	fa_18e_block_2_gbu_64	us gbu 64 slot3; us gbu 64 slot4; us gbu 64 slot8; us gbu 64 slot9
 fa_18e_block_2	fa_18e_block_2_gbu_53	us gbu 53 x2 slot3; us gbu 53 x2 slot4; us gbu 53 x2 slot8; us gbu 53 x2 slot9
 fa_18e_block_2	fa_18e_block_2_agm_154a1	agm 154a1 slot2; agm 154a1 x2 slot3; agm 154a1 x2 slot4; agm 154a1 x2 slot8; agm 154a1 x2 slot9; agm 154a1 slot10
+fa_18e_block_2	fa_18e_block_2_agm_154c1	agm 154c1 slot2; agm 154c1 x2 slot3; agm 154c1 x2 slot4; agm 154c1 x2 slot8; agm 154c1 x2 slot9; agm 154c1 slot10
+fa_18e_block_2	fa_18e_block_2_agm_154a	agm 154a slot2; agm 154a x2 slot3; agm 154a x2 slot4; agm 154a x2 slot8; agm 154a x2 slot9; agm 154a slot10
 fa_18e_block_2	fa_18e_block_2_agm_65e	agm 65e slot2; agm 65e slot3; agm 65e slot4; an asq 228 pod; agm 65e slot8; agm 65e slot9; agm 65e slot10
 fa_18e_block_2	fa_18e_block_2_agm_65f	agm 65f slot2; agm 65f slot3; agm 65f slot4; agm 65f slot8; agm 65f slot9; agm 65f slot10
 fa_18e_block_2	fa_18e_block_2_agm_84h	agm 84h slot3; agm 84h slot4; agm 84h slot8; agm 84h slot9
@@ -4476,12 +4759,14 @@ fa_18e_block_2	fa_18e_block_2_aargm_er	6x agm 88g
 fa_18e_block_2	fa_18e_block_2_agm_84	4x agm 84
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_default	aim 9m default slot1; ptb slot3; ptb slot4; aim 120c default slot5; ptb slot6; aim 120c default slot7; ptb slot8; ptb slot9; aim 9m default slot11
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_aim_9m	aim 9m default slot1; aim 9m slot2; aim 9m x2 slot3; aim 9m x2 slot4; aim 9m x2 slot8; aim 9m x2 slot9; aim 9m slot10; aim 9m default slot11
+fa_18f_block_2_raaf	fa_18f_block_2_raaf_aim_9x_2	aim 9x slot1; aim 9x slot2; aim 9x x2 slot3; aim 9x x2 slot4; aim 9x x2 slot8; aim 9x x2 slot9; aim 9x slot10; aim 9x slot11
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_aim_120c	aim 120c slot2; aim 120c x2 slot3; aim 120c x2 slot4; aim 120c default slot5; aim 120c default slot7; aim 120c x2 slot8; aim 120c x2 slot9; aim 120c slot10
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_aim_120d	aim 120d slot2; aim 120d x2 slot3; aim 120d x2 slot4; aim 120d default slot5; aim 120d default slot7; aim 120d x2 slot8; aim 120d x2 slot9; aim 120d slot10
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_mk82	us mk82 slot2; us mk82 x2 slot3; us mk82 x2 slot4; us mk82 x1 slot6; us mk82 x2 slot8; us mk82 x2 slot9; us mk82 slot10
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_mk83	us mk83 slot2; us mk83 x2 slot3; us mk83 x2 slot4; us mk83 x1 slot6; us mk83 x2 slot8; us mk83 x2 slot9; us mk83 slot10
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_mk84	us mk84 slot3; us mk84 slot4; us mk84 slot8; us mk84 slot9
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_mk82_snakeye	us mk82 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot4; us mk82 snakeye x1 slot6; us mk82 x2 snakeye slot8; us mk82 x2 snakeye slot9; us mk82 snakeye slot10
+fa_18f_block_2_raaf	fa_18f_block_2_raaf_mk20_rockeye	us mk20 rockeye slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot4; us mk20 rockeye x1 slot6; us mk20 rockeye x2 slot8; us mk20 rockeye x2 slot9; us mk20 rockeye slot10
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_mk83_air	us mk83 air slot2; us mk83 air x2 slot3; us mk83 air x2 slot4; us mk83 air x1 slot6; us mk83 air x2 slot8; us mk83 air x2 slot9; us mk83 air slot10
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_mk77_mod4	us 500lb mk77 mod4 slot2; us 500lb mk77 mod4 x2 slot3; us 500lb mk77 mod4 x2 slot4; us 500lb mk77 mod4 slot6; us 500lb mk77 mod4 x2 slot8; us 500lb mk77 mod4 x2 slot9; us 500lb mk77 mod4 slot10
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_lau_10	lau 10 slot2; lau 10 x2 slot3; lau 10 x2 slot4; lau 10 x2 slot8; lau 10 x2 slot9; lau 10 slot10
@@ -4499,6 +4784,8 @@ fa_18f_block_2_raaf	fa_18f_block_2_raaf_gbu_62_laser	us gbu 62 slot2; us gbu 62 
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_gbu_64	us gbu 64 slot3; us gbu 64 slot4; us gbu 64 slot8; us gbu 64 slot9
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_gbu_53	us gbu 53 x2 slot3; us gbu 53 x2 slot4; us gbu 53 x2 slot8; us gbu 53 x2 slot9
 fa_18f_block_2_raaf	fa_18f_block_2_agm_154a1	agm 154a1 slot2; agm 154a1 x2 slot3; agm 154a1 x2 slot4; agm 154a1 x2 slot8; agm 154a1 x2 slot9; agm 154a1 slot10
+fa_18f_block_2_raaf	fa_18f_block_2_agm_154c1	agm 154c1 slot2; agm 154c1 x2 slot3; agm 154c1 x2 slot4; agm 154c1 x2 slot8; agm 154c1 x2 slot9; agm 154c1 slot10
+fa_18f_block_2_raaf	fa_18f_block_2_agm_154a	agm 154a slot2; agm 154a x2 slot3; agm 154a x2 slot4; agm 154a x2 slot8; agm 154a x2 slot9; agm 154a slot10
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_agm_65e	agm 65e slot2; agm 65e slot3; agm 65e slot4; an asq 228 pod; agm 65e slot8; agm 65e slot9; agm 65e slot10
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_agm_65f	agm 65f slot2; agm 65f slot3; agm 65f slot4; agm 65f slot8; agm 65f slot9; agm 65f slot10
 fa_18f_block_2_raaf	fa_18f_block_2_raaf_agm_84h	agm 84h slot3; agm 84h slot4; agm 84h slot8; agm 84h slot9
@@ -4547,6 +4834,7 @@ fiat_g91_r1	fiat_g91_r1_2xaa20	aa20 left; mgun right; aa20 right
 fiat_g91_r1	fiat_g91_r1_2x500lb_bombs	2x 500lbs; mgun left; mgun right
 fiat_g91_r1	fiat_g91_2x_aerea_559g1	2x 559g1; mgun left; mgun right
 fiat_g91_r3	fiat_g91_r3_default	cannon left; cannon right
+fiat_g91_r3	fiat_g91_r3_bl755	4x bl755
 fiat_g91_r3	fiat_g91_r3_sneb_rockets	2x matra 116; matra 116 slot2; cannon left; cannon right; matra 116 slot5
 fiat_g91_r3	fiat_g91_r3_4xlau_51	2x lau 51; lau 51 slot2; cannon left; cannon right; lau 51 slot5
 fiat_g91_r3	fiat_g91_r3_4xlau_32	4x lau 32; cannon left; cannon right
@@ -5054,6 +5342,7 @@ he-111h-16_winter	he-111h-16_winter_flamm_250	no suspended armament
 he-111h-16_winter	He_111H16_2x1000kg	no suspended armament
 he-111h-16_winter	he-111_sc2500	no suspended armament
 he-111h-16_winter	He_111H16_2x1000kg_250kg	no suspended armament
+he-111h-16_winter	he-111h-16_winter_250kg_depth	no suspended armament
 he-111h-2	he-111h-2_32_50kg	no suspended armament
 he-111h-2	he-111h-2_8xSC250	no suspended armament
 he-111h-2	he-111h-2_8x_flamm_250	no suspended armament
@@ -5171,6 +5460,7 @@ hunter_f1	hunter_f1_default	no suspended armament
 hunter_f50_sweden	hunter_f50_sweden_default	ptb left; ptb right
 hunter_f50_sweden	hunter_f50_sweden_rb24_rockets	2x aim 9b
 hunter_f58_switzerland	hunter_f58_default	ptb left; ptb right
+hunter_f58_switzerland	hunter_f58_switzerland_bl755	2x bl755
 hunter_f58_switzerland	hunter_f58_flz_lwf_63_80	2x sws flz lwf 63 80
 hunter_f58_switzerland	hunter_f58_200_kg_sprengbombe	200 kg sprengbombe x2 slot2; 200 kg sprengbombe x2 slot11
 hunter_f58_switzerland	hunter_f58_400kg_febb_napalmbombe	2x 400kg febb napalmbombe
@@ -5179,6 +5469,7 @@ hunter_f58_switzerland	hunter_f58_450_kg_sprengbombe_68_70	2x 450 kg sprengbombe
 hunter_f58_switzerland	hunter_f58_8_cm_flz_rakete	8 cm flz rakete x2 slot1; 4x 8 cm flz rakete x2; 2x 8 cm flz rakete x4; 8 cm flz rakete x2 slot12
 hunter_f58_switzerland	hunter_f58_flz_lwf_lb_82	2x flz lwf lb 82
 hunter_f58a_1971_switzerland	hunter_f58a_1971_default	ptb left; ptb right
+hunter_f58a_1971_switzerland	hunter_f58a_1971_switzerland_bl755	2x bl755
 hunter_f58a_1971_switzerland	hunter_f58a_1971_flz_lwf_63	2x sws flz lwf 63
 hunter_f58a_1971_switzerland	hunter_f58a_1971_flz_lwf_63_75	2x sws flz lwf 63 75
 hunter_f58a_1971_switzerland	hunter_f58a_1971_200_kg_sprengbombe	200 kg sprengbombe x2 slot2; 200 kg sprengbombe x2 slot11
@@ -5543,6 +5834,7 @@ j_10a_killstreak	j_10a_killstreak_kb1_30kt_nt	2x pl8; 2x pl12 default; kb1 30kt;
 j_10c	j_10c_default	ptb slot3; ptb slot6; ptb slot9
 j_10c	j_10c_pl8_pl12_default	2x pl8 default; pl12a x2 default slot6
 j_10c	j_10c_pl8	2x pl8 default; 4x pl8
+j_10c	j_10c_pl10	6x pl10
 j_10c	j_10c_pl12	pl12 x2 slot2; pl12 slot3; pl12 x2 default slot6; pl12 slot9; pl12 x2 slot10
 j_10c	j_10c_pl12a	pl12a x2 slot2; pl12a slot3; pl12a x2 default slot6; pl12a slot9; pl12a x2 slot10
 j_10c	j_10c_hf7	4x hf7
@@ -5558,8 +5850,11 @@ j_10c	j_10c_1000_guided_bomb	2x ls1000; yings 3a
 j_10c	j_10c_250_glide_bomb	4x ls6 250; yings 3a
 j_10c	j_10c_250_glide_ir_bomb	ls6 250 ir x2 slot2; ls6 250 ir slot3; ls6 250 ir slot4; ls6 250 ir slot5; ls6 250 ir slot7; ls6 250 ir slot8; ls6 250 ir slot9; ls6 250 ir x2 slot10
 j_10c	j_10c_500_glide_bomb	4x ls6 500; yings 3a
+j_10c	j_10c_ch_gb6a_cluster	4x ch gb6a cluster
+j_10c	j_10c_ch_gb6a_penetration	4x ch gb6a penetration
 j_10c	j_10c_ld10	ld10 x2 slot2; ld10 slot3; ld10 x2 slot6; ld10 slot9; ld10 x2 slot10
 j_10c	j_10c_cm_102	cm 102 slot2; cm 102 slot3; cm 102 slot9; cm 102 slot10
+j_10c	j_10c_kh29t	kh 29t slot2; kh 29t slot10
 j_10c	j_10c_yj91a	yj91a slot2; yj91a slot10
 j_10c	j_10c_kd_88_ir	kd 88 ir slot2; ch kd88 datalink pod; kd 88 ir slot10
 j_10c	j_10c_kd_88_tv	kd 88 tv slot2; ch kd88 datalink pod; kd 88 tv slot10
@@ -5626,8 +5921,30 @@ j_11b	j_11b_tg500	gb500 slot2; gb500 slot3; gb500 slot5; gb500 slot6; k adc03a; 
 j_11b	j_11b_ls_6_250	ls6 250 slot2; ls6 250 slot3; k adc03a; ls6 250 slot8; ls6 250 slot9
 j_11b	j_11b_ls_6_250_ir	ls6 250 ir slot2; ls6 250 ir slot3; ls6 250 ir slot8; ls6 250 ir slot9
 j_11b	j_11b_ls_6_500	ls6 500 slot2; ls6 500 slot3; k adc03a; ls6 500 slot8; ls6 500 slot9
-j_15t	j_15t_default	pl8b default slot1; pl12a default slot4; pl12a default slot9; pl8b default slot12
+j_15	j_15_default	pl8b default slot1; pl8b slot2; pl12 slot3; pl12 slot5; pl12 slot6; pl12 slot7; pl12 slot8; pl12 slot10; pl8b slot11; pl8b default slot12
+j_15	j_15_pl8b	pl8b default slot1; pl8b slot2; pl8b slot3; pl8b slot10; pl8b slot11; pl8b default slot12
+j_15	j_15_pl12	pl12 slot3; pl12 slot5; pl12 slot6; pl12 slot7; pl12 slot8; pl12 slot10
+j_15	j_15_90_1	pl8b default slot1; pl8b slot2; type 90 1 slot3; pl12 slot5; pl12 slot6; pl12 slot7; pl12 slot8; type 90 1 slot10; pl8b slot11; pl8b default slot12
+j_15	j_15_kd_88_tv	kd 88 tv slot4; ch kd88 datalink pod; kd 88 tv slot9
+j_15	j_15_kd_88_tv_aam	pl8b default slot1; pl8b slot2; pl12 slot3; kd 88 tv slot4; ch kd88 datalink pod; pl12 slot6; pl12 slot7; pl12 slot8; kd 88 tv slot9; pl12 slot10; pl8b slot11; pl8b default slot12
+j_15	j_15_kd_88_ir	kd 88 ir slot4; ch kd88 datalink pod; kd 88 ir slot9
+j_15	j_15_kd_88_ir_aam	pl8b default slot1; pl8b slot2; pl12 slot3; kd 88 ir slot4; ch kd88 datalink pod; pl12 slot6; pl12 slot7; pl12 slot8; kd 88 ir slot9; pl12 slot10; pl8b slot11; pl8b default slot12
+j_15	j_15_yj_83k	yj 83k slot3; yj 83k slot4; yj 83k slot9; yj 83k slot10
+j_15	j_15_yj_83k_aam	pl8b default slot1; pl8b slot2; yj 83k slot3; yj 83k slot4; pl12 slot5; pl12 slot6; pl12 slot7; pl12 slot8; yj 83k slot9; yj 83k slot10; pl8b slot11; pl8b default slot12
+j_15	j_15_yj91as	yj91as slot3; yj91as slot4; yj91as slot5; yj91as slot8; yj91as slot9; yj91as slot10
+j_15	j_15_yj91as_aam	pl8b default slot1; pl8b slot2; yj91as slot3; yj91as slot4; yj91as slot5; pl12 slot6; pl12 slot7; yj91as slot8; yj91as slot9; yj91as slot10; pl8b slot11; pl8b default slot12
+j_15	j_15_yj91a	yj91a slot3; yj91a slot4; yj91a slot5; yj91a slot8; yj91a slot9; yj91a slot10
+j_15	j_15_yj91a_aam	pl8b default slot1; pl8b slot2; yj91a slot3; yj91a slot4; yj91a slot5; pl12 slot6; pl12 slot7; yj91a slot8; yj91a slot9; yj91a slot10; pl8b slot11; pl8b default slot12
+j_15	j_15_ld10	ld10 slot3; ld10 slot5; ld10 slot6; ld10 slot7; ld10 slot8; ld10 slot10
+j_15	j_15_ld10_aam	pl8b default slot1; pl8b slot2; ld10 slot3; ld10 slot5; ld10 slot6; ld10 slot7; ld10 slot8; ld10 slot10; pl8b slot11; pl8b default slot12
+j_15	j_15_250_3	pl8b default slot1; 250 3 slot2; 250 3 slot3; 250 3 slot4; 250 3 slot5; 250 3 slot6; 250 3 slot7; 250 3 slot8; 250 3 slot9; 250 3 slot10; 250 3 slot11; pl8b default slot12
+j_15	j_15_500_3	pl8b default slot1; pl8b slot2; 500 3 slot3; 500 3 slot4; 500 3 slot5; 500 3 slot6; 500 3 slot7; 500 3 slot8; 500 3 slot9; 500 3 slot10; pl8b slot11; pl8b default slot12
+j_15	j_15_250_4	pl8b default slot1; 250 4 slot2; 250 4 slot3; 250 4 slot4; 250 4 slot5; 250 4 slot6; 250 4 slot7; 250 4 slot8; 250 4 slot9; 250 4 slot10; 250 4 slot11; pl8b default slot12
+j_15	j_15_250_3_cluster	pl8b default slot1; pl8b slot2; 250 3 cluster slot3; 250 3 cluster slot4; 250 3 cluster slot5; 250 3 cluster slot6; 250 3 cluster slot7; 250 3 cluster slot8; 250 3 cluster slot9; 250 3 cluster slot10; pl8b slot11; pl8b default slot12
+j_15	j_15_500_4	pl8b default slot1; pl8b slot2; 500 4 slot3; 500 4 slot4; 500 4 slot5; 500 4 slot6; 500 4 slot7; 500 4 slot8; 500 4 slot9; 500 4 slot10; pl8b slot11; pl8b default slot12
+j_15t	j_15t_default	pl10 default slot1; pl12a default slot4; pl12a default slot9; pl10 default slot12
 j_15t	j_15t_pl8b	pl8b default slot1; pl8b slot2; pl8b slot3; pl8b slot10; pl8b slot11; pl8b default slot12
+j_15t	j_15t_pl10	pl10 default slot1; pl10 slot2; pl10 slot3; pl10 slot10; pl10 slot11; pl10 default slot12
 j_15t	j_15t_pl12	pl12 x2 slot3; pl12 slot4; pl12 slot5; pl12 slot6; pl12 slot7; pl12 slot8; pl12 slot9; pl12 x2 slot10
 j_15t	j_15t_pl12a	pl12a x2 slot3; pl12a default slot4; pl12a slot5; pl12a slot6; pl12a slot7; pl12a slot8; pl12a default slot9; pl12a x2 slot10
 j_15t	j_15t_90_1	type 90 1 slot3; type 90 1 slot10
@@ -5645,13 +5962,16 @@ j_15t	j_15t_250_4	250 4 slot2; 250 4 x3 slot3; 250 4 slot5; 250 4 slot6; 250 4 s
 j_15t	j_15t_250_3_cluster	250 3 cluster slot3; 250 3 cluster slot5; 250 3 cluster slot6; 250 3 cluster slot7; 250 3 cluster slot8; 250 3 cluster slot10
 j_15t	j_15t_500_4	500 4 slot3; 500 4 slot5; 500 4 slot6; 500 4 slot7; 500 4 slot8; 500 4 slot10
 j_15t	j_15t_gb1000	ls1000 slot4; k adc03a; ls1000 slot9
-j_15t	j_15t_ls6_250	ls6 250 slot2; ls6 250 slot3; ls6 250 slot5; ls6 250 slot6; ls6 250 slot7; k adc03a; ls6 250 slot10; ls6 250 slot11
+j_15t	j_15t_ls6_250	ls6 250 slot2; ls6 250 slot3; ls6 250 slot5; ls6 250 slot6; ls6 250 slot7; ls6 250 slot8; ls6 250 slot10; ls6 250 slot11
 j_15t	j_15t_ls6_250_ir	ls6 250 ir slot2; ls6 250 ir slot3; ls6 250 ir slot5; ls6 250 ir slot6; ls6 250 ir slot7; ls6 250 ir slot8; ls6 250 ir slot10; ls6 250 ir slot11
 j_15t	j_15t_ls6_500	ls6 500 slot3; ls6 500 slot5; ls6 500 slot6; ls6 500 slot7; ls6 500 slot8; ls6 500 slot10
 j_15t	j_15t_ls6_500_ir	ls6 500 ir slot3; ls6 500 ir slot5; ls6 500 ir slot6; ls6 500 ir slot7; ls6 500 ir slot8; ls6 500 ir slot10
+j_15t	j_15t_ch_gb6a_cluster	ch gb6a cluster slot3; ch gb6a cluster slot4; ch gb6a cluster slot9; ch gb6a cluster slot10
+j_15t	j_15t_ch_gb6a_penetration	ch gb6a penetration slot3; ch gb6a penetration slot4; ch gb6a penetration slot9; ch gb6a penetration slot10
 j_15t	j_15t_gb3	gb3 slot2; gb3 x3 slot3; gb3 slot6; gb3 slot7; gb3 x3 slot10; gb3 slot11
-j_16	j_16_default	pl8b default slot1; pl12a default slot4; pl12a default slot9; pl8b default slot12
+j_16	j_16_default	pl10 default slot1; pl12a default slot4; pl12a default slot9; pl10 default slot12
 j_16	j_16_pl8b	pl8b default slot1; pl8b slot2; pl8b slot3; pl8b slot10; pl8b slot11; pl8b default slot12
+j_16	j_16_pl10	pl10 default slot1; pl10 slot2; pl10 slot3; pl10 slot10; pl10 slot11; pl10 default slot12
 j_16	j_16_pl12	pl12 slot2; pl12 slot3; pl12 slot4; pl12 slot5; pl12 slot6; pl12 slot7; pl12 slot8; pl12 slot9; pl12 slot10; pl12 slot11
 j_16	j_16_pl12a	pl12a slot2; pl12a slot3; pl12a default slot4; pl12a slot5; pl12a slot6; pl12a slot7; pl12a slot8; pl12a default slot9; pl12a slot10; pl12a slot11
 j_16	j_16_90_1	type 90 1 slot3; type 90 1 slot10
@@ -5676,8 +5996,11 @@ j_16	j_16_ls6_250	ls6 250 slot2; ls6 250 x2 slot3; ls6 250 slot4; ls6 250 x2 slo
 j_16	j_16_ls6_250_ir	ls6 250 ir slot2; ls6 250 ir x2 slot3; ls6 250 ir slot4; ls6 250 ir x2 slot5; ls6 250 ir slot6; ls6 250 ir slot7; ls6 250 ir x2 slot8; ls6 250 ir slot9; ls6 250 ir x2 slot10; ls6 250 ir slot11
 j_16	j_16_ls6_500	ls6 500 slot3; ls6 500 slot4; ls6 500 slot5; ls6 500 slot6; ls6 500 slot7; ls6 500 slot8; ls6 500 slot9; ls6 500 slot10
 j_16	j_16_ls6_500_ir	ls6 500 ir slot3; ls6 500 ir slot4; ls6 500 ir slot5; ls6 500 ir slot6; ls6 500 ir slot7; ls6 500 ir slot8; ls6 500 ir slot9; ls6 500 ir slot10
+j_16	j_16_ch_gb6a_cluster	ch gb6a cluster slot3; ch gb6a cluster slot4; ch gb6a cluster slot9; ch gb6a cluster slot10
+j_16	j_16_ch_gb6a_penetration	ch gb6a penetration slot3; ch gb6a penetration slot4; ch gb6a penetration slot9; ch gb6a penetration slot10
 j_16	j_16_gb3	gb3 slot2; gb3 x2 slot3; gb3 slot4; gb3 x2 slot5; gb3 slot6; gb3 slot7; gb3 x2 slot8; gb3 slot9; gb3 x2 slot10; gb3 slot11
 j_22m1a	j_22m1a_default	ptb
+j_22m1a	j_22m1a_bl755	4x bl755
 j_22m1a	j_22m1a_plab_350m_73	plab 350m 73 slot1; plab 350m 73 slot2; plab 350m 73 slot3; plab 350m 73 slot4; plab 350m 73 slot5
 j_22m1a	j_22m1a_fab_100_m80	fab 100 m80 slot1; fab 100 m80 slot2; fab 100 m80 slot3; fab 100 m80 slot4; fab 100 m80 slot5
 j_22m1a	j_22m1a_sn_3_fab_100_m80	fab 100 m80 x3 slot1; fab 100 m80 x3 slot2; fab 100 m80 x3 slot4; fab 100 m80 x3 slot5
@@ -5688,10 +6011,27 @@ j_22m1a	j_22m1a_s_24	s 24 slot1; s 24 slot2; s 24 slot4; s 24 slot5
 j_22m1a	j_22m1a_m16d	m 16d slot1; m 16d slot2; m 16d slot4; m 16d slot5
 j_22m1a	j_22m1a_agm_65b	agm 65b slot1; agm 65b slot2; agm 65b slot4; agm 65b slot5
 j_22m1a	j_22m1a_grom_b	grom b slot1; grom b slot2; grom b slot4; grom b slot5
-j_22m1a	j_22m1a_kosava_3_tm	kosava 3 tm slot1; kosava 3 tm slot2; kosava 3 tm slot4; kosava 3 tm slot5
+j_22m1a	j_22m1a_kosava_3_tm	kosava 3 tm slot1; kosava 3 tm slot2; asvl 500 datalink pod; kosava 3 tm slot4; kosava 3 tm slot5
 j_22m1a	j_22m1a_vrvz_240	vrvz 240 slot1; vrvz 240 slot2; vrvz 240 slot4; vrvz 240 slot5
 j_22m1a	j_22m1a_grom	grom slot1; grom slot2; grom slot4; grom slot5
 j_22m1a	j_22m1a_e_24_a1	e 24 a1 slot1; e 24 a1 slot2; e 24 a1 slot4; e 24 a1 slot5
+j_35	j_35_default	pl10 default slot1; pl12a default slot4; pl12a default slot7; pl10 default slot10
+j_35	j_35_pl12a	pl12a default slot4; pl12a slot5; pl12a slot6; pl12a default slot7
+j_35	j_35_pl12a_beast_mode	pl12a slot1; pl12a slot2; pl12a slot3; pl12a default slot4; pl12a slot5; pl12a slot6; pl12a default slot7; pl12a slot8; pl12a slot9; pl12a slot10
+j_35	j_35_pl10	pl10 default slot1; pl10 slot2; pl10 slot3; pl10 slot8; pl10 slot9; pl10 default slot10
+j_35	j_35_gb3	gb3 slot2; gb3 slot3; gb3 slot8; gb3 slot9
+j_35	j_35_ls1000	ls1000 slot2; ls1000 slot3; ls1000 slot8; ls1000 slot9
+j_35	j_35_ls6_500_ir	ls6 500 ir slot2; ls6 500 ir slot3; ls6 500 ir slot8; ls6 500 ir slot9
+j_35	j_35_ls6_500	ls6 500 slot2; ls6 500 slot3; ls6 500 slot8; ls6 500 slot9
+j_35	j_35_ch_gb6a_cluster	ch gb6a cluster slot2; ch gb6a cluster slot3; ch gb6a cluster slot8; ch gb6a cluster slot9
+j_35	j_35_ch_gb6a_penetration	ch gb6a penetration slot2; ch gb6a penetration slot3; ch gb6a penetration slot8; ch gb6a penetration slot9
+j_35	j_35_ls6_250_ir	ls6 250 ir slot2; ls6 250 ir slot3; ls6 250 ir slot8; ls6 250 ir slot9
+j_35	j_35_ls6_250	ls6 250 slot2; ls6 250 slot3; ls6 250 slot8; ls6 250 slot9
+j_35	j_35_kd_88_ir	kd 88 ir slot2; kd 88 ir slot3; kd 88 ir slot8; kd 88 ir slot9
+j_35	j_35_ld10	ld10 slot1; ld10 slot2; ld10 slot3; ld10 slot4; ld10 slot5; ld10 slot6; ld10 slot7; ld10 slot8; ld10 slot9; ld10 slot10
+j_35	j_35_cm102	cm 102 slot2; cm 102 slot3; cm 102 slot8; cm 102 slot9
+j_35	j_35_yj91a	yj91a slot2; yj91a slot3; yj91a slot8; yj91a slot9
+j_35	j_35_yj91as	yj91as slot2; yj91as slot3; yj91as slot8; yj91as slot9
 j_7_mk2	j_7_mk2_default	ptb
 j_7_mk2	j_7_mk2_ofab500_bombs	2x fab500
 j_7_mk2	j_7_mk2_pl2_x2	2x pl2
@@ -6030,6 +6370,8 @@ jh_7a2	jh_7a2_ls_6_250_ir	ls6 250 ir slot4; ls6 250 ir slot5; ls6 250 ir slot8; 
 jh_7a2	jh_7a2_ls_6_500	ls6 500 slot4; ls6 500 slot5; k adc03a; ls6 500 slot8; ls6 500 slot9
 jh_7a2	jh_7a2_sl_500j	ls500 slot4; ls500 slot5; k adc03a; ls500 slot8; ls500 slot9
 jh_7a2	jh_7a2_sl_1000j	ls1000 slot4; ls1000 slot5; k adc03a; ls1000 slot8; ls1000 slot9
+jh_7a2	jh_7a2_ch_gb6a_cluster	ch gb6a cluster slot4; ch gb6a cluster slot5; ch gb6a cluster slot8; ch gb6a cluster slot9
+jh_7a2	jh_7a2_ch_gb6a_penetration	ch gb6a penetration slot4; ch gb6a penetration slot5; ch gb6a penetration slot8; ch gb6a penetration slot9
 jh_7a2	jh_7a2_yj91_l_111	yj91 l 111 slot4; yj91 l 111 slot5; yj91 l 111 slot8; yj91 l 111 slot9
 jh_7a2	jh_7a2_yj91_l_112	yj91 l 112 slot4; yj91 l 112 slot5; yj91 l 112 slot8; yj91 l 112 slot9
 jh_7a2	jh_7a2_yj91_l_113	yj91 l 113 slot4; yj91 l 113 slot5; yj91 l 113 slot8; yj91 l 113 slot9
@@ -7143,6 +7485,8 @@ mig_23m	mig_23m_rocket_kh23	2x x23m; delta ng
 mig_23m	mig_23m_bomb_ofab100_120	2x ofab100 120; ofab100 120 slot2; ofab100 120 slot4
 mig_23m	mig_23m_bomb_fab250m_62	4x fab 250m 62
 mig_23m	mig_23m_bomb_fab500m_62	4x fab 500m 62t
+mig_23m	mig_23m_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm
+mig_23m	mig_23m_bomb_rbk_500_ptab	4x rbk 500 ptab
 mig_23m	mig_23m_bomb_ofab250sh	4x ofab 250sh
 mig_23m	mig_23m_bomb_fab500sh	4x fab 500sh
 mig_23m	mig_23m_fire_bomb_zb_500	4x zb 500
@@ -7161,6 +7505,8 @@ mig_23mf_germany	mig_23mf_rocket_kh23	2x x23m; delta ng
 mig_23mf_germany	mig_23mf_bomb_ofab100_120	2x ofab100 120; ofab100 120 slot2; ofab100 120 slot4
 mig_23mf_germany	mig_23mf_bomb_fab250m_62	4x fab 250m 62
 mig_23mf_germany	mig_23mf_bomb_fab500m_62	4x fab 500m 62t
+mig_23mf_germany	mig_23mf_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm
+mig_23mf_germany	mig_23mf_bomb_rbk_500_ptab	4x rbk 500 ptab
 mig_23mf_germany	mig_23mf_bomb_ofab250sh	4x ofab 250sh
 mig_23mf_germany	mig_23mf_bomb_fab500sh	4x fab 500sh
 mig_23mf_germany	mig_23mf_fire_bomb_zb_500	4x zb 500
@@ -7179,6 +7525,8 @@ mig_23mf_hungary	mig_23mf_rocket_kh23	2x x23m; delta ng
 mig_23mf_hungary	mig_23mf_bomb_ofab100_120	2x ofab100 120; ofab100 120 slot2; ofab100 120 slot4
 mig_23mf_hungary	mig_23mf_bomb_fab250m_62	4x fab 250m 62
 mig_23mf_hungary	mig_23mf_bomb_fab500m_62	4x fab 500m 62t
+mig_23mf_hungary	mig_23mf_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm
+mig_23mf_hungary	mig_23mf_bomb_rbk_500_ptab	4x rbk 500 ptab
 mig_23mf_hungary	mig_23mf_bomb_ofab250sh	4x ofab 250sh
 mig_23mf_hungary	mig_23mf_bomb_fab500sh	4x fab 500sh
 mig_23mf_hungary	mig_23mf_fire_bomb_zb_500	4x zb 500
@@ -7196,6 +7544,8 @@ mig_23ml	mig_23ml_bomb_fab250m_62	4x fab 250m 62; ltc
 mig_23ml	mig_23ml_bomb_ofab250sh	4x ofab 250sh; ltc
 mig_23ml	mig_23ml_bomb_fab250m_62_r60m	2x fab 250m 62; r 60m x2 l; ltc; r 60m x2 r
 mig_23ml	mig_23ml_bomb_fab500m_62	4x fab 500m 62t; ltc
+mig_23ml	mig_23ml_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm; ltc
+mig_23ml	mig_23ml_bomb_rbk_500_ptab	4x rbk 500 ptab; ltc
 mig_23ml	mig_23ml_bomb_fab500sh	4x fab 500sh; ltc
 mig_23ml	mig_23ml_fire_bomb_zb_500	2x r 60m; 2x zb 500; ltc
 mig_23ml	mig_23ml_bomb_fab500m_62_r60m	2x fab 500m 62t; r 60m x2 l; ltc; r 60m x2 r
@@ -7222,6 +7572,8 @@ mig_23mla	mig_23mla_rocket_r24t_r24r	r 24t; r 24r
 mig_23mla	mig_23mla_bomb_ofab100_120	2x ofab100 120; ofab100 120 slot2; ofab100 120 slot4
 mig_23mla	mig_23mla_bomb_fab250m_62	4x fab 250m 62
 mig_23mla	mig_23mla_bomb_fab500m_62	4x fab 500m 62t
+mig_23mla	mig_23mla_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm
+mig_23mla	mig_23mla_bomb_rbk_500_ptab	4x rbk 500 ptab
 mig_23mla	mig_23mla_bomb_ofab250sh	4x ofab 250sh
 mig_23mla	mig_23mla_bomb_fab500sh	4x fab 500sh
 mig_23mla	mig_23mla_fire_bomb_zb_500	4x zb 500
@@ -7240,6 +7592,7 @@ mig_23mld	mig_23mld_rocket_r23r	2x r 23r
 mig_23mld	mig_23mld_rocket_r23t	2x r 23t
 mig_23mld	mig_23mld_rocket_r24r	2x r 24r
 mig_23mld	mig_23mld_rocket_r24t	2x r 24t
+mig_23mld	mig_23mld_rocket_r73	4x r 73
 mig_23mld	mig_23mld_rocket_ub16	4x ub 16 57 s5k
 mig_23mld	mig_23mld_rocket_ub32	2x ub 32a 24 s5k
 mig_23mld	mig_23mld_rocket_b8m	2x b8m1 s 8ko
@@ -7249,6 +7602,8 @@ mig_23mld	mig_23mld_bomb_ofab100_120	2x ofab100 120; ofab100 120 slot2; ofab100 
 mig_23mld	mig_23mld_bomb_fab250m_62	4x fab 250m 62
 mig_23mld	mig_23mld_bomb_ofab250sh	4x ofab 250sh
 mig_23mld	mig_23mld_bomb_fab500m_62	4x fab 500m 62t
+mig_23mld	mig_23mld_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm
+mig_23mld	mig_23mld_bomb_rbk_500_ptab	4x rbk 500 ptab
 mig_23mld	mig_23mld_bomb_fab500sh	4x fab 500sh
 mig_23mld	mig_23mld_fire_bomb_zb_500	4x zb 500
 mig_23mld	mig_23mld_upk_23_250	2x upk23 gunpod
@@ -7269,6 +7624,7 @@ mig_27k	mig_27k_bomb_rbk_500_ptab	7x rbk 500 ptab
 mig_27k	mig_27k_fire_bomb_zb_500	4x zb 500
 mig_27k	mig_27k_kab500kr	4x kab 500kr
 mig_27k	mig_27k_kab500l	4x kab 500l
+mig_27k	mig_27k_kab500l_k	4x kab 500l k
 mig_27k	mig_27k_rocket_ub32	4x ub 32a 24 s5k
 mig_27k	mig_27k_rocket_b8m	4x b8m1 s 8ko
 mig_27k	mig_27k_rocket_s24	4x s24
@@ -7357,6 +7713,7 @@ mig_29_9_12_sniper	mig_29_9_12_sniper_r27t1	2x r27t1
 mig_29_9_12_sniper	mig_29_9_12_sniper_r60mk	2x default r60mk; 4x r60mk
 mig_29_9_12_sniper	mig_29_9_12_sniper_r27er1_r60mk	2x default r60mk; 2x r60mk; 2x r27er1
 mig_29_9_12_sniper	mig_29_9_12_sniper_r27t1_r60mk	2x default r60mk; 2x r60mk; 2x r27t1
+mig_29_9_12_sniper	mig_29_9_12_sniper_r73	6x r73
 mig_29_9_12_sniper	mig_29_9_12_sniper_s24_r60mk	2x default r60mk; 4x s24
 mig_29_9_12_sniper	mig_29_9_12_sniper_b8m1_r60mk	2x default r60mk; 4x b8m1 s 8ko
 mig_29_9_12_sniper	mig_29_9_12_sniper_fab_250m_62_x2_r60mk	2x default r60mk; 4x fab 250m 62 x2
@@ -7437,6 +7794,38 @@ mig_29_9_13	mig_29_9_13_fab_500sh	2x fab 500sh; 2x fab 500sh x2
 mig_29_9_13	mig_29_9_13_rbk_500_ao_2_5rtm	2x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2
 mig_29_9_13	mig_29_9_13_rbk_500_ptab	2x rbk 500 ptab; 2x rbk 500 ptab x2
 mig_29_9_13	mig_29_9_13_zb500	4x zb 500
+mig_29k_india	mig_29k_india_default	2x r73 default; 2x r77 default; 4x r77; ptb slot5
+mig_29k_india	mig_29k_india_drop_tank	ptb slot3; ptb slot4; ptb slot5; ptb slot6; ptb slot7
+mig_29k_india	mig_29k_india_r73	2x r73 default; 6x r73
+mig_29k_india	mig_29k_india_r77	2x r77 default; 4x r77
+mig_29k_india	mig_29k_india_b8m1	2x r73 default; 2x r77 default; 4x b8m1 s 8ko
+mig_29k_india	mig_29k_india_c13	2x r73 default; 2x r77 default; 4x s 13
+mig_29k_india	mig_29k_india_s_24_b	2x r73 default; 2x r77 default; 4x s 24 b
+mig_29k_india	mig_29k_india_s_25_o	2x r73 default; 2x r77 default; s 25 o slot3; s 25 o slot4; s 25 o slot6; s 25 o slot7
+mig_29k_india	mig_29k_india_4x_s_25l	s25l slot3; s25l slot4; s25l slot6; s25l slot7
+mig_29k_india	mig_29k_india_4x_s_25l_aam	2x r73 default; 2x r77 default; s25l slot3; s25l slot4; s25l slot6; s25l slot7
+mig_29k_india	mig_29k_india_4x_kh_25ml	4x kh 25ml
+mig_29k_india	mig_29k_india_4x_kh_25ml_aam	2x r73 default; 2x r77 default; 4x kh 25ml
+mig_29k_india	mig_29k_india_4x_kh_29l	4x kh 29l
+mig_29k_india	mig_29k_india_4x_kh_29l_aam	2x r73 default; 2x r77 default; 4x kh 29l
+mig_29k_india	mig_29k_india_kh_29t	kh 29td slot3; kh 29td slot4; kh 29td slot6; kh 29td slot7
+mig_29k_india	mig_29k_india_kh_29t_aam	2x r73 default; 2x r77 default; kh 29td slot3; kh 29td slot4; kh 29td slot6; kh 29td slot7
+mig_29k_india	mig_29k_india_kh_31p_l_111	2x r73 default; 2x r77 default; kh 31p 111 slot3; kh 31p 111 slot4; kh 31p 111 slot6; kh 31p 111 slot7
+mig_29k_india	mig_29k_india_kh_31p_l_112	2x r73 default; 2x r77 default; kh 31p 112 slot3; kh 31p 112 slot4; kh 31p 112 slot6; kh 31p 112 slot7
+mig_29k_india	mig_29k_india_kh_31p_l_113	2x r73 default; 2x r77 default; kh 31p 113 slot3; kh 31p 113 slot4; kh 31p 113 slot6; kh 31p 113 slot7
+mig_29k_india	mig_29k_india_kh_31a	2x r73 default; 2x r77 default; kh 31a slot3; kh 31a slot4; kh 31a slot6; kh 31a slot7
+mig_29k_india	mig_29k_india_fab_100_120	2x r73 default; 2x r77 default; 4x fab 100 x4
+mig_29k_india	mig_29k_india_fab_250m_62	2x r73 default; 2x r77 default; 4x fab 250m 62 x2
+mig_29k_india	mig_29k_india_fab_500m_62	2x r73 default; 2x r77 default; 2x fab 500m 62t; 2x fab 500 m62 x2
+mig_29k_india	mig_29k_india_ofab_250sh	2x r73 default; 2x r77 default; 4x ofab 250sh x2
+mig_29k_india	mig_29k_india_fab_500sh	2x r73 default; 2x r77 default; 2x fab 500sh; 2x fab 500sh x2
+mig_29k_india	mig_29k_india_gbu_16	3x us gbu 16; litening pod
+mig_29k_india	mig_29k_india_gbu_16_aam	2x r73 default; 2x r77 default; 3x us gbu 16; litening pod
+mig_29k_india	mig_29k_india_kab500kr_e	4x kab 500kr
+mig_29k_india	mig_29k_india_kab500kr_e_aam	2x r73 default; 2x r77 default; 4x kab 500kr
+mig_29k_india	mig_29k_india_rbk_500_ao_2_5rtm	2x r73 default; 2x r77 default; 2x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2
+mig_29k_india	mig_29k_india_rbk_500_ptab	2x r73 default; 2x r77 default; 2x rbk 500 ptab; 2x rbk 500 ptab x2
+mig_29k_india	mig_29k_india_zb500	2x r73 default; 2x r77 default; 4x zb 500
 mig_29kr_9_41r	mig_29kr_9_41r_default	2x r73 default; 2x r77 default; ptb slot3; ptb slot4; ptb slot5; ptb slot6; ptb slot7
 mig_29kr_9_41r	mig_29kr_9_41r_drop_tank	ptb slot3; ptb slot4; ptb slot5; ptb slot6; ptb slot7
 mig_29kr_9_41r	mig_29kr_9_41r_r73	2x r73 default; 6x r73
@@ -7486,6 +7875,52 @@ mig_29m_9_15	mig_29m_9_15_kab500kr_e	4x kab 500kr
 mig_29m_9_15	mig_29m_9_15_rbk_500_ao_2_5rtm	2x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2
 mig_29m_9_15	mig_29m_9_15_rbk_500_ptab	2x rbk 500 ptab; 2x rbk 500 ptab x2
 mig_29m_9_15	mig_29m_9_15_4x_zb500	4x zb 500
+mig_29m2_egypt	mig_29m2_egypt_default	2x r73 default; 2x r77 default; 4x r77; ptb slot6
+mig_29m2_egypt	mig_29m2_egypt_ptb	ptb slot3; ptb slot4; ptb slot6; ptb slot8; ptb slot9
+mig_29m2_egypt	mig_29m2_egypt_8x_r73	2x r73 default; 6x r73
+mig_29m2_egypt	mig_29m2_egypt_4x_r27t	4x r27t
+mig_29m2_egypt	mig_29m2_egypt_4x_r27r	4x r27r
+mig_29m2_egypt	mig_29m2_egypt_2x_r27et	2x r27et
+mig_29m2_egypt	mig_29m2_egypt_2x_r27er	2x r27er
+mig_29m2_egypt	mig_29m2_egypt_6x_r77	2x r77 default; 4x r77
+mig_29m2_egypt	mig_29m2_egypt_4x_b8m1	2x r73 default; 2x r77 default; 4x b8m1 s 8ko
+mig_29m2_egypt	mig_29m2_egypt_4x_c13	2x r73 default; 2x r77 default; 4x s 13
+mig_29m2_egypt	mig_29m2_egypt_4x_s_24_b	2x r73 default; 2x r77 default; 4x s 24 b
+mig_29m2_egypt	mig_29m2_egypt_4x_s_25_o	2x r73 default; 2x r77 default; s 25 o slot3; s 25 o slot4; s 25 o slot8; s 25 o slot9
+mig_29m2_egypt	mig_29m2_egypt_16x_fab_100_120	2x r73 default; 2x r77 default; 4x fab 100 x4
+mig_29m2_egypt	mig_29m2_egypt_8x_fab_250m_62	2x r73 default; 2x r77 default; 4x fab 250m 62 x2
+mig_29m2_egypt	mig_29m2_egypt_8x_fab_500m_62	2x r73 default; 2x r77 default; 2x fab 500m 62t; 2x fab 500 m62 x2
+mig_29m2_egypt	mig_29m2_egypt_8x_ofab_250sh	2x r73 default; 2x r77 default; 4x ofab 250sh x2
+mig_29m2_egypt	mig_29m2_egypt_8x_fab_500sh	2x r73 default; 2x r77 default; 2x fab 500sh; 2x fab 500sh x2
+mig_29m2_egypt	mig_29m2_egypt_4x_s_25l	s25l slot3; s25l slot4; s25l slot8; s25l slot9
+mig_29m2_egypt	mig_29m2_egypt_4x_s_25l_aam	2x r73 default; 2x r77 default; s25l slot3; s25l slot4; s25l slot8; s25l slot9
+mig_29m2_egypt	mig_29m2_egypt_4x_kh_25ml	4x kh 25ml
+mig_29m2_egypt	mig_29m2_egypt_4x_kh_25ml_aam	2x r73 default; 2x r77 default; 4x kh 25ml
+mig_29m2_egypt	mig_29m2_egypt_4x_kh_29l	4x kh 29l
+mig_29m2_egypt	mig_29m2_egypt_4x_kh_29l_aam	2x r73 default; 2x r77 default; 4x kh 29l
+mig_29m2_egypt	mig_29m2_egypt_4x_kh_29td	4x kh 29t
+mig_29m2_egypt	mig_29m2_egypt_4x_kh_29td_aam	2x r73 default; 2x r77 default; 4x kh 29t
+mig_29m2_egypt	mig_29m2_egypt_kh_31p_l_111	4x kh 31p 111
+mig_29m2_egypt	mig_29m2_egypt_kh_31p_l_111_aam	2x r73 default; 2x r77 default; 4x kh 31p 111
+mig_29m2_egypt	mig_29m2_egypt_kh_31p_l_112	4x kh 31p 112
+mig_29m2_egypt	mig_29m2_egypt_kh_31p_l_112_aam	2x r73 default; 2x r77 default; 4x kh 31p 112
+mig_29m2_egypt	mig_29m2_egypt_kh_31p_l_113	4x kh 31p 113
+mig_29m2_egypt	mig_29m2_egypt_kh_31p_l_113_aam	2x r73 default; 2x r77 default; 4x kh 31p 113
+mig_29m2_egypt	mig_29m2_egypt_kh_31a	4x kh 31a
+mig_29m2_egypt	mig_29m2_egypt_kh_31a_aam	2x r73 default; 2x r77 default; 4x kh 31a
+mig_29m2_egypt	mig_29m2_egypt_kh_35u	4x kh 35
+mig_29m2_egypt	mig_29m2_egypt_kh_35u_aam	2x r73 default; 2x r77 default; 4x kh 35
+mig_29m2_egypt	mig_29m2_egypt_kab500kr_e	4x kab 500kr
+mig_29m2_egypt	mig_29m2_egypt_kab500kr_e_aam	2x r73 default; 2x r77 default; 4x kab 500kr
+mig_29m2_egypt	mig_29m2_egypt_kab500l	4x kab 500l; t220
+mig_29m2_egypt	mig_29m2_egypt_kab500l_aam	2x r73 default; 2x r77 default; 4x kab 500l; t220
+mig_29m2_egypt	mig_29m2_egypt_kab500l_k	4x kab 500l k; t220
+mig_29m2_egypt	mig_29m2_egypt_kab500l_k_aam	2x r73 default; 2x r77 default; 4x kab 500l k; t220
+mig_29m2_egypt	mig_29m2_egypt_kab500s	4x kab 500s
+mig_29m2_egypt	mig_29m2_egypt_kab500s_aam	2x r73 default; 2x r77 default; 4x kab 500s
+mig_29m2_egypt	mig_29m2_egypt_rbk_500_ao_2_5rtm	2x r73 default; 2x r77 default; 2x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2
+mig_29m2_egypt	mig_29m2_egypt_rbk_500_ptab	2x r73 default; 2x r77 default; 2x rbk 500 ptab; 2x rbk 500 ptab x2
+mig_29m2_egypt	mig_29m2_egypt_4x_zb500	2x r73 default; 2x r77 default; 4x zb 500
 mig_29n	mig_29n_default	ptb
 mig_29n	mig_29n_r73_default	2x r73 default; r77 default slot2; r77 default slot6
 mig_29n	mig_29n_r73e	2x r73 default; 4x r73
@@ -7549,6 +7984,7 @@ mig_3_series_34	mig_3_series_34_default	no suspended armament
 mig_35	mig_35_default	2x r73 default; 2x r77 default; ptb slot6
 mig_35	mig_35_ptb	ptb slot3; ptb slot4; ptb slot6; ptb slot8; ptb slot9
 mig_35	mig_35_8x_r73	2x r73 default; 6x r73
+mig_35	mig_35_8x_r74m	8x r74m
 mig_35	mig_35_4x_r27t	4x r27t
 mig_35	mig_35_4x_r27r	4x r27r
 mig_35	mig_35_2x_r27et	2x r27et
@@ -7576,10 +8012,15 @@ mig_35	mig_35_kh_35u	4x kh 35
 mig_35	mig_35_kh_59mk	2x kh 59mk
 mig_35	mig_35_kab500kr_e	4x kab 500kr
 mig_35	mig_35_kab500l	4x kab 500l; t220
+mig_35	mig_35_kab500l_k	4x kab 500l k; t220
 mig_35	mig_35_kab500s	4x kab 500s
 mig_35	mig_35_kab1500kr	2x kab 1500kr
 mig_35	mig_35_kab1500lg	2x kab 1500lg; t220
 mig_35	mig_35_grom2	4x grom2
+mig_35	mig_35_kh_69	4x kh 69
+mig_35	mig_35_kh_69_cluster	4x kh 69 cluster
+mig_35	mig_35_kh_59mk2	4x kh 59mk2
+mig_35	mig_35_kh_59mk2_cluster	4x kh 59mk2 cluster
 mig_35	mig_35_rbk_500_ao_2_5rtm	2x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2
 mig_35	mig_35_rbk_500_ptab	2x rbk 500 ptab; 2x rbk 500 ptab x2
 mig_35	mig_35_4x_zb500	4x zb 500
@@ -7854,6 +8295,26 @@ mirage_2000_5f	mirage_2000_5f_as_30l	2x as 30l; damocles
 mirage_2000_5f	mirage_2000_5f_cc_630_gunpod	cc 630 gunpod
 mirage_2000_5f	mirage_2000_5f_as_37	2x as 37
 mirage_2000_5f_missile_test	mirage_2000_5f_4x_mica_em_2x_r_550_magic_2_default	2x r550 magic 2 default; 2x mica em default; 2x mica em
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_default	4x mica em; 2x r550 magic 2; 2x mica em default; ptb
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_r_550_magic_2	2x r550 magic 2 default; 2x r550 magic 2
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_matra_super_530d	2x matra super 530d
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_6x_mica_em	4x mica em; 2x mica em default
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_mk82	8x us 500lb mk 82 ldgp; us 500lb mk 82 ldgp x2
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_mk82_snakeye	8x us 500lb mk 82 ldgp snakeye; us 500lb mk 82 ldgp x2 snakeye
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_gbu_12	3x us gbu 12; us gbu 12 x2; sniper atp
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_gbu_16	us gbu 16; sniper atp
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_gbu_24	us gbu 24; sniper atp
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_pgm_500_laser	3x pgm 500 laser; sniper atp
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_pgm_2000_laser	pgm 2000 laser; sniper atp
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_pgm_500	4x pgm 500
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_pgm_2000	pgm 2000
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_gbu_12_aam	2x r550 magic 2 default; 3x us gbu 12; 2x mica em default; us gbu 12 x2; sniper atp
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_gbu_16_aam	2x r550 magic 2 default; 2x r550 magic 2; 2x mica em default; mica em; us gbu 16; sniper atp
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_gbu_24_aam	2x r550 magic 2 default; 2x r550 magic 2; 2x mica em default; mica em; us gbu 24; sniper atp
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_pgm_500_laser_aam	2x r550 magic 2 default; 3x pgm 500 laser; 2x mica em default; sniper atp
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_pgm_2000_laser_aam	2x r550 magic 2 default; 2x r550 magic 2; 2x mica em default; mica em; pgm 2000 laser; sniper atp
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_pgm_500_aam	2x r550 magic 2 default; 4x pgm 500; 2x mica em default
+mirage_2000_9ead_uae	mirage_2000_9ead_uae_pgm_2000_aam	2x r550 magic 2 default; 2x r550 magic 2; 2x mica em default; 2x mica em; pgm 2000
 mirage_2000c_s4	mirage_2000c_s4_default	ptb
 mirage_2000c_s4	mirage_2000c_s4_r_550_magic	2x r550 magic 1; 2x matra super 530f
 mirage_2000c_s4	mirage_2000c_s4_r_550_magic_2	2x r550 magic 2
@@ -7975,6 +8436,7 @@ mirage_4000	mirage_4000_bgl1000	atlis2; fr bgl1000 x2
 mirage_4000	mirage_4000_ltc	2x ltc
 mirage_4000	mirage_4000_as37	4x as 37
 mirage_5ba	mirage_5ba_default	ptb 1; ptb 2
+mirage_5ba	mirage_5ba_bl755	bl755
 mirage_5ba	mirage_5ba_2xaim9b	2x aim 9b
 mirage_5ba	mirage_5ba_2xaim9j	2x aim 9j
 mirage_5ba	mirage_5ba_10x250kg	rpk10 fr 250 samp type 25 x4 left wing; pm3 fr 250; rpk10 fr 250 samp type 25 x4 right wing
@@ -8004,6 +8466,7 @@ mirage_f1c	mirage_f1c_5x_400_samp_type_21	wing left rocket r550 magic 2; wing le
 mirage_f1c	mirage_f1c_5x_250_samp_type_25_200	wing left rocket r550 magic 2; wing left 1 bomb 250 samp 200; wing right 1 bomb 250 samp 200; wing left middle bomb 250 samp 200; wing right middle bomb 250 samp 200; fuse bomb 250 samp 200; wing right rocket r550 magic 2
 mirage_f1c	mirage_f1c_5x_400_samp_type_21_200	wing left rocket r550 magic 2; wing left 1 bomb 400 samp 200; wing right 1 bomb 400 samp 200; wing left middle bomb 400 samp 200; wing right middle bomb 400 samp 200; fuse bomb 400 samp 200; wing right rocket r550 magic 2
 mirage_f1c	mirage_f1c_3x_1000kg_mk84	wing left rocket r550 magic 2; wing left middle bomb 1000kg samp mk84; wing right middle bomb 1000kg samp mk84; fuse bomb 1000kg samp mk84; wing right rocket r550 magic 2
+mirage_f1c	mirage_f1c_blg66	wing left rocket r550 magic 1; blg66 slot3; blg66 slot4; blg66 slot5; wing right rocket r550 magic 1
 mirage_f1c	mirage_f1c_fr_r_550_magic	wing left rocket r550 magic 1; wing right rocket r550 magic 1
 mirage_f1c	mirage_f1c_fr_r_550_magic2	wing left rocket r550 magic 2; wing right rocket r550 magic 2
 mirage_f1c	mirage_f1c_3x_matra_530	wing left middle rocket r530 matra ir; wing right middle rocket r530 matra ir; fuse rocket r530 matra radar
@@ -8035,6 +8498,7 @@ mirage_f1c_200	mirage_f1c_5x_400_samp_type_21	wing left rocket r550 magic 2; win
 mirage_f1c_200	mirage_f1c_5x_250_samp_type_25_200	wing left rocket r550 magic 2; wing left 1 bomb 250 samp 200; wing right 1 bomb 250 samp 200; wing left middle bomb 250 samp 200; wing right middle bomb 250 samp 200; fuse bomb 250 samp 200; wing right rocket r550 magic 2
 mirage_f1c_200	mirage_f1c_5x_400_samp_type_21_200	wing left rocket r550 magic 2; wing left 1 bomb 400 samp 200; wing right 1 bomb 400 samp 200; wing left middle bomb 400 samp 200; wing right middle bomb 400 samp 200; fuse bomb 400 samp 200; wing right rocket r550 magic 2
 mirage_f1c_200	mirage_f1c_3x_1000kg_mk84	wing left rocket r550 magic 2; wing left middle bomb 1000kg samp mk84; wing right middle bomb 1000kg samp mk84; fuse bomb 1000kg samp mk84; wing right rocket r550 magic 2
+mirage_f1c_200	mirage_f1c_blg66	wing left rocket r550 magic 1; blg66 slot3; blg66 slot4; blg66 slot5; wing right rocket r550 magic 1
 mirage_f1c_200	mirage_f1c_fr_r_550_magic	wing left rocket r550 magic 1; wing right rocket r550 magic 1
 mirage_f1c_200	mirage_f1c_fr_r_550_magic2	wing left rocket r550 magic 2; wing right rocket r550 magic 2
 mirage_f1c_200	mirage_f1c_3x_matra_530	wing left middle rocket r530 matra ir; wing right middle rocket r530 matra ir; fuse rocket r530 matra radar
@@ -8076,6 +8540,7 @@ mirage_f1ct	mirage_f1ct_fr_250_samp_type_25_200	5x bomb 250 200
 mirage_f1ct	mirage_f1ct_5x_400_samp_type_21_200	wing left 1 bomb 400 samp 200; wing left middle bomb 400 samp 200; clb 4 type 21 400kg x4 200; wing right middle bomb 400 samp 200; wing right 1 bomb 400 samp 200
 mirage_f1ct	mirage_f1ct_fr_1000lb_mk83	wing left 1 bomb 500kg samp mk83; wing left middle bomb 500kg samp mk83; clb 4 mk83 x2; wing right middle bomb 500kg samp mk83; wing right 1 bomb 500kg samp mk83
 mirage_f1ct	mirage_f1ct_3x_1000kg_mk84	wing left middle bomb 1000kg samp mk84; fuse bomb 1000kg samp mk84; wing right middle bomb 1000kg samp mk84
+mirage_f1ct	mirage_f1ct_blg66	blg66 x2 slot3; blg66 x2 slot4; blg66 x2 slot5
 mirage_f1ct	mirage_f1c_fr_r_550_magic2	wing left rocket r550 magic 2; wing right rocket r550 magic 2
 mirage_f1ct	mirage_f1ct_fr_r_530_matra_ir	wing left middle rocket r530 matra ir; wing right middle rocket r530 matra ir
 mirage_f1ct	mirage_f1ct_fr_r_530_matra_radar	wing left middle rocket r530 matra radar; wing right middle rocket r530 matra radar
@@ -8180,6 +8645,7 @@ nf_5a_netherlands	nf_5a_netherlands_n117_aim9n	2x aim 9n; 5x m117
 nf_5a_netherlands	nf_5a_netherlands_mk83_aim9n	2x aim 9n; 3x mk83
 nf_5a_netherlands	nf_5a_netherlands_mk84_aim9n	2x aim 9n; mk84
 nf_5a_netherlands	nf_5a_netherlands_mk_82sn_aim9n	2x aim 9n; 5x mk82 snakeye
+nf_5a_netherlands	nf_5a_netherlands_bl755	2x aim 9n; 5x bl755
 nf_5a_netherlands	nf_5a_netherlands_blu_1_aim9n	2x aim 9n; 5x blu1
 nf_5a_netherlands	nf_5a_netherlands_lau_3a_lau_10_aim9n	2x aim 9n; 2x lau 10a; 2x aero 7a; mk83
 nf_5a_netherlands	nf_5a_netherlands_lau_3a_mk83_aim9n	2x aim 9n; 2x lau 10a; 3x mk83
@@ -8238,12 +8704,15 @@ nt_mig_23mld	nt_mig_23mld_rocket_kh23	2x x23m; r 60m x2 l; delta ng
 nt_mig_23mld	nt_mig_23mld_bomb_ofab100_120	2x ofab100 120; ofab100 120 slot2; ofab100 120 slot4
 nt_mig_23mld	nt_mig_23mld_bomb_fab250m_62	4x fab 250m 62; ptb
 nt_mig_23mld	nt_mig_23mld_bomb_fab500m_62	2x fab 500m 62t; r 60m x2 l; ptb; r 60m x2 r
+nt_mig_23mld	nt_mig_23mld_bomb_rbk_500_ao_2_5rtm	2x rbk 500 ao 2 5rtm; r 60m x2 l; ptb; r 60m x2 r
+nt_mig_23mld	nt_mig_23mld_bomb_rbk_500_ptab	2x rbk 500 ptab; r 60m x2 l; ptb; r 60m x2 r
 nt_su_24m	nt_su_24m_default	wing middle left rocket r 60 x2; ptb left; ptb fuse; ptb right; wing middle right rocket r 60 x2
 nt_su_24m	nt_su_24m_bomb_ofab250	wing left out fab 250 x2; wing2 left in containers ofab250; fuse left containers fab 250; fuse containers fab 250; fuse right containers fab 250; wing2 right in containers ofab250; wing right out fab 250 x2
 nt_su_24m	nt_su_24m_bomb_fab500m_62	wing middle left rocket r 60 x2; wing2 left out fab 500 x2; fuse left single fab 500; fuse single fab 500; fuse beck single fab 500; fuse right single fab 500; wing2 right out fab 500 x2; wing middle right rocket r 60 x2
 nt_su_24m	nt_su_24m_bomb_fab1500	wing middle left rocket r 60 x2; wing2 left in single fab 1500; fuse single fab 1500; wing2 right in single fab 1500; wing middle right rocket r 60 x2
 nt_su_24m	nt_su_24m_bomb_kab500kr	wing left kab 500kr; left wing kab 500kr; fuse left kab 500kr; fuse right kab 500kr; right wing kab 500kr; wing right kab 500kr
 nt_su_24m	nt_su_24m_bomb_kab500l	wing middle left rocket r 60 x2; left wing kab 500l; fuse left kab 500l; fuse kab 500l; fuse right kab 500l; right wing kab 500l; wing middle right rocket r 60 x2
+nt_su_24m	nt_su_24m_bomb_kab500l_k	wing middle left rocket r 60 x2; left wing kab 500l k; fuse left kab 500l k; fuse kab 500l k; fuse right kab 500l k; right wing kab 500l k; wing middle right rocket r 60 x2
 nt_su_24m	nt_su_24m_rocket_b8m	wing left in single s8ko; wing2 left in s8ko x2; wing2 right in s8ko x2; wing right in single s8ko
 nt_su_24m	nt_su_24m_rocket_s25o	wing left in single s 25o; wing2 left in single s 25o x2; wing2 right in single s 25o x2; wing right in single s 25o
 nt_su_24m	nt_su_24m_rocket_s13	wing left in single s13; wing2 left in s13 x2; wing2 right in s13 x2; wing right in single s13
@@ -8299,6 +8768,7 @@ p_108b_serie2	p_108b_2xtorpedo	no suspended armament
 p_108b_serie2	p_108b_3xtorpedo	no suspended armament
 p_108b_serie2	p_108b_7x250kg_gp	no suspended armament
 p_108b_serie2	p_108b_7x500kg_gp	no suspended armament
+p_35a	p_35a_default	no suspended armament
 p1y1_mod11	P1Y1_default	no suspended armament
 p1y1_mod11	P1Y1_torpedo	no suspended armament
 p1y1_mod11	P1Y1_2x500kg_bomb	no suspended armament
@@ -8659,6 +9129,7 @@ pby-5a	pby_5_4x1000lbs	2x us 1000lb; us 1000lb left; us 1000lb right
 pby-5a	pby_5_4x_mine_mk13_mod0	2x us mine mk13; us mine mk13 left; us mine mk13 right
 pby-5a	pby_5_2xmk13	2x us mk13 torpedo no case
 pby-5a	pby_5_2xmk13_case	2x us mk13 torpedo
+pby-5a	pby_5_4x_350lb_depth_charge	2x 350lb dp; 350lb dp left; 350lb dp right
 pby-5a_late_france	pby_5a_late_france_16x100lbs	2x us 100lb; us 100lb left; us 100lb x6 left; us 100lb x6 right; us 100lb right
 pby-5a_late_france	pby_5a_late_france_4x500lbs	2x us 500lb; us 500lb left; us 500lb right
 pby-5a_late_france	pby_5a_late_france_4x1000lbs	2x us 1000lb; us 1000lb left; us 1000lb right
@@ -8671,12 +9142,14 @@ pby-5a_raf	pby_5_4x1000lbs	2x us 1000lb; us 1000lb left; us 1000lb right
 pby-5a_raf	pby_5_4x_mine_mk13_mod0	2x us mine mk13; us mine mk13 left; us mine mk13 right
 pby-5a_raf	pby_5_2xmk13	2x us mk13 torpedo no case
 pby-5a_raf	pby_5_2xmk13_case	2x us mk13 torpedo
+pby-5a_raf	pby_5_4x_350lb_depth_charge	2x 350lb dp; 350lb dp left; 350lb dp right
 pby-5a_ussr	pby_5_16x100lbs	2x us 100lb; us 100lb left; us 100lb x6 left; us 100lb x6 right; us 100lb right
 pby-5a_ussr	pby_5_4x500lbs	2x us 500lb; us 500lb left; us 500lb right
 pby-5a_ussr	pby_5_4x1000lbs	2x us 1000lb; us 1000lb left; us 1000lb right
 pby-5a_ussr	pby_5_4x_mine_mk13_mod0	2x us mine mk13; us mine mk13 left; us mine mk13 right
 pby-5a_ussr	pby_5_2xmk13	2x us mk13 torpedo no case
 pby-5a_ussr	pby_5_2xmk13_case	2x us mk13 torpedo
+pby-5a_ussr	pby_5_4x_350lb_depth_charge	2x 350lb dp; 350lb dp left; 350lb dp right
 pe-2-1	pe_2_1_default	no suspended armament
 pe-2-1	pe_2_1_6xfab100	fab 100x slot1; fab 100 slot2; fab 100 slot3; fab 100 slot5; fab 100 slot6; fab 100x slot7
 pe-2-1	pe_2_1_10xfab100	fab 100x slot1; fab 100 slot2; fab 100 slot3; fab 100 x4; fab 100 slot5; fab 100 slot6; fab 100x slot7
@@ -8831,6 +9304,7 @@ quing_6	quing_6_fab250_incendiary	8x fab250 incendiary
 quing_6	quing_6_fab500	8x fab500
 quing_6	quing_6_fab1500	2x fab1500
 quing_6	quing_6_torpedo	2x 45 36m
+r_38_belgium	r_38_belgium_default	no suspended armament
 r2y2_kai	r2y2_default	no suspended armament
 r2y2_kai	mod80mark1_bomb	no suspended armament
 r2y2_kai	type99mod80_bomb	no suspended armament
@@ -8840,9 +9314,10 @@ r2y2_v1	type99mod80_bomb	no suspended armament
 r2y2_v2	r2y2_default	no suspended armament
 r2y2_v2	mod80mark1_bomb	no suspended armament
 r2y2_v2	type99mod80_bomb	no suspended armament
-rafale_c_f3	rafale_c_f3_default	r550 magic 2 slot1 default; mica em slot2 default; ptb 1; ptb 2; ptb 3; mica em slot11 default; r550 magic 2 slot12 default
+rafale_c_f3	rafale_c_f3_default	mica ir slot1; mica em slot2 default; ptb 1; ptb 2; ptb 3; mica em slot11 default; mica ir slot12
 rafale_c_f3	rafale_c_f3_mica_em	mica em slot1; mica em slot2 default; mica em slot3; mica em slot5; mica em slot8; mica em slot10; mica em slot11 default; mica em slot12
 rafale_c_f3	rafale_c_f3_r550	r550 magic 2 slot1 default; r550 magic 2 slot12 default
+rafale_c_f3	rafale_c_f3_mica_ir	mica ir slot1; mica ir slot2; mica ir slot3; mica ir slot5; mica ir slot8; mica ir slot10; mica ir slot11; mica ir slot12
 rafale_c_f3	rafale_c_f3_samp_mk82	250kg type 25c x3 slot3; 250kg type 25c x3 slot10
 rafale_c_f3	rafale_c_f3_gbu_12	us gbu 12 x3 slot3; damocles; us gbu 12 x3 slot10
 rafale_c_f3	rafale_c_f3_gbu_22	us gbu 22 x3 slot3; damocles; us gbu 22 x3 slot10
@@ -8853,9 +9328,10 @@ rafale_c_f3	rafale_c_f3_aasm_250_sbu_38	aasm 250 sbu 38 x3 slot3; damocles; aasm
 rafale_c_f3	rafale_c_f3_aasm_250_sbu_64	aasm 250 sbu 64 x3 slot3; damocles; aasm 250 sbu 64 x3 slot10
 rafale_c_f3	rafale_c_f3_aasm_250_sbu_54	aasm 250 sbu 54 x3 slot3; damocles; aasm 250 sbu 54 x3 slot10
 rafale_c_f3	rafale_c_f3_am39	am39 slot7
-rafale_eg_greece	rafale_c_f3_default	r550 magic 2 slot1 default; mica em slot2 default; ptb 1; ptb 2; ptb 3; mica em slot11 default; r550 magic 2 slot12 default
+rafale_eg_greece	rafale_c_f3_default	mica ir slot1; mica em slot2 default; ptb 1; ptb 2; ptb 3; mica em slot11 default; mica ir slot12
 rafale_eg_greece	rafale_c_f3_mica_em	mica em slot1; mica em slot2 default; mica em slot3; mica em slot5; mica em slot8; mica em slot10; mica em slot11 default; mica em slot12
 rafale_eg_greece	rafale_c_f3_r550	r550 magic 2 slot1 default; r550 magic 2 slot12 default
+rafale_eg_greece	rafale_c_f3_mica_ir	mica ir slot1; mica ir slot2; mica ir slot3; mica ir slot5; mica ir slot8; mica ir slot10; mica ir slot11; mica ir slot12
 rafale_eg_greece	rafale_c_f3_samp_mk82	250kg type 25c x3 slot3; 250kg type 25c x3 slot10
 rafale_eg_greece	rafale_c_f3_gbu_12	us gbu 12 x3 slot3; damocles; us gbu 12 x3 slot10
 rafale_eg_greece	rafale_c_f3_gbu_22	us gbu 22 x3 slot3; damocles; us gbu 22 x3 slot10
@@ -8866,9 +9342,10 @@ rafale_eg_greece	rafale_c_f3_aasm_250_sbu_38	aasm 250 sbu 38 x3 slot3; damocles;
 rafale_eg_greece	rafale_c_f3_aasm_250_sbu_64	aasm 250 sbu 64 x3 slot3; damocles; aasm 250 sbu 64 x3 slot10
 rafale_eg_greece	rafale_c_f3_aasm_250_sbu_54	aasm 250 sbu 54 x3 slot3; damocles; aasm 250 sbu 54 x3 slot10
 rafale_eg_greece	rafale_c_f3_am39	am39 slot7
-rafale_m_f3r	rafale_c_f3_default	r550 magic 2 slot1 default; mica em slot2 default; ptb 1; ptb 2; ptb 3; mica em slot11 default; r550 magic 2 slot12 default
+rafale_m_f3r	rafale_c_f3_default	mica ir slot1; mica em slot2 default; ptb 1; ptb 2; ptb 3; mica em slot11 default; mica ir slot12
 rafale_m_f3r	rafale_c_f3_mica_em	mica em slot1; mica em slot2 default; mica em slot3; mica em slot5; mica em slot8; mica em slot10; mica em slot11 default; mica em slot12
 rafale_m_f3r	rafale_c_f3_r550	r550 magic 2 slot1 default; r550 magic 2 slot12 default
+rafale_m_f3r	rafale_c_f3_mica_ir	mica ir slot1; mica ir slot2; mica ir slot3; mica ir slot5; mica ir slot8; mica ir slot10; mica ir slot11; mica ir slot12
 rafale_m_f3r	rafale_c_f3_samp_mk82	250kg type 25c x3 slot3; 250kg type 25c x3 slot10
 rafale_m_f3r	rafale_c_f3_gbu_12	us gbu 12 x3 slot3; damocles; us gbu 12 x3 slot10
 rafale_m_f3r	rafale_c_f3_gbu_22	us gbu 22 x3 slot3; damocles; us gbu 22 x3 slot10
@@ -9331,9 +9808,11 @@ saab_jas39d	saab_jas39d_gbu_39	us gbu 39 slot2; us gbu 39 slot3; us gbu 39 slot6
 saab_jas39d	saab_jas39d_gbu_62	4x us gbu 62; us gbu 62 slot4
 saab_jas39d	saab_jas39d_gbu_64	2x us gbu 64; us gbu 64 slot4
 saab_jas39e	saab_jas39e_default	ptb 1; ptb 2; ptb 3
-saab_jas39e	saab_jas39e_rockets_rb_74m_default	2x rb74m default; aim120c default slot4; aim120c default slot6
+saab_jas39e	saab_jas39e_rockets_rb_98_default	2x rb98 default; aim120c default slot4; aim120c default slot6
 saab_jas39e	saab_jas39e_rockets_rb_74m	2x rb74m default; 4x rb74m
 saab_jas39e	saab_jas39e_rockets_rb_74m_bol	2x rb74m default; 4x rb74m bol
+saab_jas39e	saab_jas39e_rockets_rb_98	2x rb98 default; 4x rb98
+saab_jas39e	saab_jas39e_rockets_rb_98_bol	2x rb98 default; 4x rb98 bol
 saab_jas39e	saab_jas39e_rockets_rb_99	4x rb99; rb99 slot4; rb99 slot5; rb99 slot6
 saab_jas39e	saab_jas39e_rockets_rb_99_bol	4x rb99 bol
 saab_jas39e	saab_jas39e_rockets_aim_120c	4x aim120c; aim120c default slot4; aim120c slot5; aim120c default slot6
@@ -9750,6 +10229,7 @@ so_8000_narval	so_8000_narval_rockets	no suspended armament
 so_8000_narval	so_8000_narval_rockets_150	no suspended armament
 soc_1	soc_1_default	no suspended armament
 spad_13	spad_13_default	no suspended armament
+spad_13_event	spad_13_default	no suspended armament
 spitfire_f22	default	no suspended armament
 spitfire_f22	6_rockets	6x rp3
 spitfire_f22	spitfire_f22_triplex	2x triplex
@@ -9961,7 +10441,7 @@ su_17m2	su_17m2_rocket_kh29l	fuse left rocket kh29 l; projector
 su_17m2	su_17m2_bomb_ofab100_120	wing left containers ofab 100 120; wing left middle ofab 100 120 x1; fuse containers left ofab 100 120 x4; fuse containers right ofab 100 120 x4; wing right middle ofab 100 120 x1; wing right containers ofab 100 120
 su_17m2	su_17m2_bomb_ofab250	wing left fab 250; wing left middle fab 250 x1; fuse containers left fab 250 x3; fuse containers right fab 250 x3; wing right middle fab 250 x1; wing right fab 250
 su_17m2	su_17m2_bomb_fab500m_62	wing left fab 500; wing left middle fab 500 x1; fuse left fab 500 x2; fuse right fab 500 x2; wing right middle fab 500 x1; wing right fab 500
-su_17m2	su_17m2_bomb_ofab250sh	2x wing left fab 250sh; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1
+su_17m2	su_17m2_bomb_ofab250sh	wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh
 su_17m2	su_17m2_bomb_fab500sh	2x wing left fab 500sh; fuse left fab 500sh x2; fuse right fab 500sh x2; 2x wing right middle fab 500sh x1
 su_17m2	su_17m2_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2
 su_17m2	su_17m2_bomb_rbk_500_ptab	4x rbk 500 ptab; 2x rbk 500 ptab x2
@@ -9980,7 +10460,7 @@ su_17m4	su_17m4_rocket_s25o	wing left rocket s25o; wing right rocket s25o
 su_17m4	su_17m4_bomb_ofab100_120	wing left containers ofab 100 120; wing left middle ofab 100 120 x1; fuse containers left ofab 100 120 x4; fuse containers right ofab 100 120 x4; wing right middle ofab 100 120 x1; wing right containers ofab 100 120
 su_17m4	su_17m4_bomb_ofab250	wing left fab 250; wing left middle fab 250 x1; fuse containers left fab 250 x3; fuse containers right fab 250 x3; wing right middle fab 250 x1; wing right fab 250
 su_17m4	su_17m4_bomb_fab500m_62	wing left fab 500; wing left middle fab 500 x1; fuse left fab 500 x2; fuse right fab 500 x2; wing right middle fab 500 x1; wing right fab 500
-su_17m4	su_17m4_bomb_ofab250sh	2x wing left fab 250sh; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1
+su_17m4	su_17m4_bomb_ofab250sh	wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh
 su_17m4	su_17m4_bomb_fab500sh	2x wing left fab 500sh; fuse left fab 500sh x2; fuse right fab 500sh x2; 2x wing right middle fab 500sh x1
 su_17m4	su_17m4_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2
 su_17m4	su_17m4_bomb_rbk_500_ptab	4x rbk 500 ptab; 2x rbk 500 ptab x2
@@ -10019,7 +10499,7 @@ su_22m3	su_22m3_kh_27ps	kh 27ps slot4; l 086 viuga 17 slot5; kh 27ps slot6
 su_22m3	su_22m3_bomb_ofab100_120	wing left containers ofab 100 120; wing left middle ofab 100 120 x1; fuse containers left ofab 100 120 x4; fuse containers right ofab 100 120 x4; wing right middle ofab 100 120 x1; wing right containers ofab 100 120
 su_22m3	su_22m3_bomb_ofab250	wing left fab 250; wing left middle fab 250 x1; fuse containers left fab 250 x3; fuse containers right fab 250 x3; wing right middle fab 250 x1; wing right fab 250
 su_22m3	su_22m3_bomb_fab500m_62	wing left fab 500; wing left middle fab 500 x1; fuse left fab 500 x2; fuse right fab 500 x2; wing right middle fab 500 x1; wing right fab 500
-su_22m3	su_22m3_bomb_ofab250sh	2x wing left fab 250sh; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1
+su_22m3	su_22m3_bomb_ofab250sh	wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh
 su_22m3	su_22m3_bomb_fab500sh	2x wing left fab 500sh; fuse left fab 500sh x2; fuse right fab 500sh x2; 2x wing right middle fab 500sh x1
 su_22m3	su_22m3_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2
 su_22m3	su_22m3_bomb_rbk_500_ptab	4x rbk 500 ptab; 2x rbk 500 ptab x2
@@ -10042,7 +10522,7 @@ su_22m3_hungary	su_22m3_kh_27ps	kh 27ps slot4; l 086 viuga 17 slot5; kh 27ps slo
 su_22m3_hungary	su_22m3_bomb_ofab100_120	wing left containers ofab 100 120; wing left middle ofab 100 120 x1; fuse containers left ofab 100 120 x4; fuse containers right ofab 100 120 x4; wing right middle ofab 100 120 x1; wing right containers ofab 100 120
 su_22m3_hungary	su_22m3_bomb_ofab250	wing left fab 250; wing left middle fab 250 x1; fuse containers left fab 250 x3; fuse containers right fab 250 x3; wing right middle fab 250 x1; wing right fab 250
 su_22m3_hungary	su_22m3_bomb_fab500m_62	wing left fab 500; wing left middle fab 500 x1; fuse left fab 500 x2; fuse right fab 500 x2; wing right middle fab 500 x1; wing right fab 500
-su_22m3_hungary	su_22m3_bomb_ofab250sh	2x wing left fab 250sh; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1
+su_22m3_hungary	su_22m3_bomb_ofab250sh	wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh
 su_22m3_hungary	su_22m3_bomb_fab500sh	2x wing left fab 500sh; fuse left fab 500sh x2; fuse right fab 500sh x2; 2x wing right middle fab 500sh x1
 su_22m3_hungary	su_22m3_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2
 su_22m3_hungary	su_22m3_bomb_rbk_500_ptab	4x rbk 500 ptab; 2x rbk 500 ptab x2
@@ -10060,7 +10540,7 @@ su_22m4	su_22m4_rocket_s25o	wing left rocket s25o; wing right rocket s25o
 su_22m4	su_22m4_bomb_ofab100_120	wing left containers ofab 100 120; wing left middle ofab 100 120 x1; fuse containers left ofab 100 120 x4; fuse containers right ofab 100 120 x4; wing right middle ofab 100 120 x1; wing right containers ofab 100 120
 su_22m4	su_22m4_bomb_ofab250	wing left fab 250; wing left middle fab 250 x1; fuse containers left fab 250 x3; fuse containers right fab 250 x3; wing right middle fab 250 x1; wing right fab 250
 su_22m4	su_22m4_bomb_fab500m_62	wing left fab 500; wing left middle fab 500 x1; fuse left fab 500 x2; fuse right fab 500 x2; wing right middle fab 500 x1; wing right fab 500
-su_22m4	su_22m4_bomb_ofab250sh	2x wing left fab 250sh; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1
+su_22m4	su_22m4_bomb_ofab250sh	wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh
 su_22m4	su_22m4_bomb_fab500sh	2x wing left fab 500sh; fuse left fab 500sh x2; fuse right fab 500sh x2; 2x wing right middle fab 500sh x1
 su_22m4	su_22m4_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2
 su_22m4	su_22m4_bomb_rbk_500_ptab	4x rbk 500 ptab; 2x rbk 500 ptab x2
@@ -10085,7 +10565,7 @@ su_22m4_de_wtd61	su_22m4_de_wtd61_rocket_s25o_r60mk	wing left rocket s25o; wing 
 su_22m4_de_wtd61	su_22m4_de_wtd61_bomb_ofab100_120	wing left containers ofab 100 120; wing left single r 60mk; wing left middle ofab 100 120 x1; fuse containers left ofab 100 120 x4; fuse containers right ofab 100 120 x4; wing right middle ofab 100 120 x1; wing right single r 60mk; wing right containers ofab 100 120
 su_22m4_de_wtd61	su_22m4_de_wtd61_bomb_ofab250	wing left fab 250; wing left single r 60mk; wing left middle fab 250 x1; fuse containers left fab 250 x3; fuse containers right fab 250 x3; wing right middle fab 250 x1; wing right single r 60mk; wing right fab 250
 su_22m4_de_wtd61	su_22m4_de_wtd61_bomb_fab500m_62	wing left fab 500; wing left single r 60mk; wing left middle fab 500 x1; fuse left fab 500 x2; fuse right fab 500 x2; wing right middle fab 500 x1; wing right single r 60mk; wing right fab 500
-su_22m4_de_wtd61	su_22m4_de_wtd61_bomb_ofab250sh	2x wing left fab 250sh; wing left single r 60mk; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1; wing right single r 60mk
+su_22m4_de_wtd61	su_22m4_de_wtd61_bomb_ofab250sh	wing left fab 250sh; wing left single r 60mk; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right single r 60mk; wing right fab 250sh
 su_22m4_de_wtd61	su_22m4_de_wtd61_bomb_fab500sh	2x wing left fab 500sh; wing left single r 60mk; fuse left fab 500sh x2; fuse right fab 500sh x2; 2x wing right middle fab 500sh x1; wing right single r 60mk
 su_22m4_de_wtd61	su_22m4_de_wtd61_bomb_rbk_500_ao_2_5rtm_r60mk	4x rbk 500 ao 2 5rtm; wing left single r 60mk; 2x rbk 500 ao 2 5rtm x2; wing right single r 60mk
 su_22m4_de_wtd61	su_22m4_de_wtd61_bomb_rbk_500_ptab_r60mk	4x rbk 500 ptab; wing left single r 60mk; 2x rbk 500 ptab x2; wing right single r 60mk
@@ -10107,16 +10587,45 @@ su_22m4_de_wtd61	su_22m4_de_wtd61_kh_58u_b_r60mk	wing left single r 60mk; wing m
 su_22m4_de_wtd61	su_22m4_de_wtd61_kh_58u_c	kh 58u c slot4; l 086 viuga 17 slot5; kh 58u c slot6
 su_22m4_de_wtd61	su_22m4_de_wtd61_kh_58u_c_r60mk	wing left single r 60mk; wing middle left rocket r 60mk x2; kh 58u c slot4; l 086 viuga 17 slot5; kh 58u c slot6; wing middle right rocket r 60mk x2; wing right single r 60mk
 su_22m4_de_wtd61	su_22m4_de_wtd61_sppu_22	4x sppu 22; wing left single r 60mk; wing right single r 60mk
+su_22m4_iriaf	su_22m4_iriaf_default	ptb left1; ptb left; ptb right; ptb right1
+su_22m4_iriaf	su_22m4_iriaf_rocket_r60mk_default	wing left single r 60mk; wing right single r 60mk
+su_22m4_iriaf	su_22m4_iriaf_rocket_r60mk	wing left single r 60mk; wing middle left rocket r 60mk x2; wing middle right rocket r 60mk x2; wing right single r 60mk
+su_22m4_iriaf	su_22m4_iriaf_targeting_pod_oghab_11	oghab 11
+su_22m4_iriaf	su_22m4_iriaf_rocket_ub32	6x container ub 32
+su_22m4_iriaf	su_22m4_iriaf_rocket_s24	wing left rocket s24; wing middle left rocket s 24; fuse left rocket s 24; fuse right rocket s 24; wing middle right rocket s 24; wing right rocket s24
+su_22m4_iriaf	su_22m4_iriaf_rocket_b8m	4x container s8ko
+su_22m4_iriaf	su_22m4_iriaf_rocket_b13l	4x container s13of
+su_22m4_iriaf	su_22m4_iriaf_rocket_s25o	wing left rocket s25o; wing right rocket s25o
+su_22m4_iriaf	su_22m4_iriaf_bomb_ofab100_120	wing left containers ofab 100 120; wing left middle ofab 100 120 x1; fuse containers left ofab 100 120 x4; fuse containers right ofab 100 120 x4; wing right middle ofab 100 120 x1; wing right containers ofab 100 120
+su_22m4_iriaf	su_22m4_iriaf_bomb_ofab250	wing left fab 250; wing left middle fab 250 x1; fuse containers left fab 250 x3; fuse containers right fab 250 x3; wing right middle fab 250 x1; wing right fab 250
+su_22m4_iriaf	su_22m4_iriaf_bomb_fab500m_62	wing left fab 500; wing left middle fab 500 x1; fuse left fab 500 x2; fuse right fab 500 x2; wing right middle fab 500 x1; wing right fab 500
+su_22m4_iriaf	su_22m4_iriaf_bomb_ofab250sh	wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh
+su_22m4_iriaf	su_22m4_iriaf_bomb_fab500sh	2x wing left fab 500sh; fuse left fab 500sh x2; fuse right fab 500sh x2; 2x wing right middle fab 500sh x1
+su_22m4_iriaf	su_22m4_iriaf_ir_yasin	wing left ir yasin; wing left middle ir yasin; wing right middle ir yasin; wing right ir yasin
+su_22m4_iriaf	su_22m4_iriaf_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2
+su_22m4_iriaf	su_22m4_iriaf_bomb_rbk_500_ptab	4x rbk 500 ptab; 2x rbk 500 ptab x2
+su_22m4_iriaf	su_22m4_iriaf_bl755	4x bl755; 2x bl755 x2
+su_22m4_iriaf	su_22m4_iriaf_zb500	4x zb500
+su_22m4_iriaf	su_22m4_iriaf_rocket_s25l	wing left rocket s25l; oghab 11; wing right rocket s25l
+su_22m4_iriaf	su_22m4_iriaf_rocket_kh25	wing left rocket kh25 ml; oghab 11; fuse left rocket kh25 ml; fuse right rocket kh25 ml; wing right rocket kh25 ml
+su_22m4_iriaf	su_22m4_iriaf_ir_bina	wing left ir bina; oghab 11; fuse left ir bina; fuse right ir bina; wing right ir bina
+su_22m4_iriaf	su_22m4_iriaf_rocket_kh29l	oghab 11; fuse left rocket kh29 l; fuse right rocket kh29 l
+su_22m4_iriaf	su_22m4_iriaf_rocket_kh29t	fuse left rocket kh29 t; fuse right rocket kh29 t
+su_22m4_iriaf	su_22m4_iriaf_kh_27ps	kh 27ps slot4; l 086 viuga 17 slot5; kh 27ps slot6
+su_22m4_iriaf	su_22m4_iriaf_kh_58u_a	kh 58u a slot4; l 086 viuga 17 slot5; kh 58u a slot6
+su_22m4_iriaf	su_22m4_iriaf_kh_58u_b	kh 58u b slot4; l 086 viuga 17 slot5; kh 58u b slot6
+su_22m4_iriaf	su_22m4_iriaf_kh_58u_c	kh 58u c slot4; l 086 viuga 17 slot5; kh 58u c slot6
+su_22m4_iriaf	su_22m4_iriaf_sppu_22	4x sppu 22
 su_22um3k	su_22um3k_default	ptb left1; ptb left; ptb right; ptb right1
 su_22um3k	su_22um3k_rocket_r60_default	wing left single r 60; wing right single r 60
 su_22um3k	su_22um3k_rocket_r60m	wing left single r 60m; wing middle left rocket r 60m x2; wing middle right rocket r 60m x2; wing right single r 60m
 su_22um3k	su_22um3k_bomb_ofab100_120	wing left containers ofab 100 120; wing right containers ofab 100 120; wing left middle ofab 100 120 x1; wing right middle ofab 100 120 x1; fuse containers left ofab 100 120 x4; fuse containers right ofab 100 120 x4
 su_22um3k	su_22um3k_bomb_ofab250	wing left fab 250; wing right fab 250; wing left middle fab 250 x1; wing right middle fab 250 x1; fuse containers left fab 250 x3; fuse containers right fab 250 x3
-su_22um3k	su_22um3k_bomb_fab500m_62	wing left fab 500; fuse left fab 500 x2; fuse right fab 500 x2; wing right fab 500
-su_22um3k	su_22um3k_bomb_ofab250sh	2x wing left fab 250sh; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1
-su_22um3k	su_22um3k_bomb_fab500sh	wing left fab 500sh; fuse left fab 500sh x2; fuse right fab 500sh x2; wing right middle fab 500sh x1
-su_22um3k	su_22um3k_bomb_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm
-su_22um3k	su_22um3k_bomb_rbk_500_ptab	4x rbk 500 ptab
+su_22um3k	su_22um3k_bomb_fab500m_62	wing left fab 500; wing left middle fab 500 x1; fuse left fab 500 x2; fuse right fab 500 x2; wing right middle fab 500 x1; wing right fab 500
+su_22um3k	su_22um3k_bomb_ofab250sh	wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh
+su_22um3k	su_22um3k_bomb_fab500sh	wing left fab 500sh; wing left middle fab 500sh x1; fuse left fab 500sh x2; fuse right fab 500sh x2; wing right middle fab 500sh x1; wing right fab 500sh
+su_22um3k	su_22um3k_bomb_rbk_500_ao_2_5rtm	6x rbk 500 ao 2 5rtm
+su_22um3k	su_22um3k_bomb_rbk_500_ptab	6x rbk 500 ptab
 su_22um3k	su_22um3k_rocket_s3k	4x container s3k
 su_22um3k	su_22um3k_rocket_ub32	4x container ub 32
 su_22um3k	su_22um3k_rocket_s24	wing left rocket s24; wing right rocket s24; wing middle left rocket s 24; wing middle right rocket s 24; fuse left rocket s 24; fuse right rocket s 24
@@ -10142,8 +10651,10 @@ su_24m	su_24m_rbk_500_ao_2_5rtm	rbk 500 ao 2 5rtm slot1; rbk 500 ao 2 5rtm x2 sl
 su_24m	su_24m_rbk_500_ptab	rbk 500 ptab slot1; rbk 500 ptab x2 slot2; rbk 500 ptab slot3; rbk 500 ptab slot4; rbk 500 ptab slot6; rbk 500 ptab x2 slot7; rbk 500 ptab slot8
 su_24m	su_24m_bomb_kab500kr	wing left kab 500kr; left wing kab 500kr; fuse left kab 500kr; fuse right kab 500kr; right wing kab 500kr; wing right kab 500kr
 su_24m	su_24m_bomb_kab500l	wing left kab 500l; left wing kab 500l; fuse left kab 500l; fuse kab 500l; fuse right kab 500l; right wing kab 500l; wing right kab 500l
+su_24m	su_24m_bomb_kab500l_k	wing left kab 500l k; left wing kab 500l k; fuse left kab 500l k; fuse kab 500l k; fuse right kab 500l k; right wing kab 500l k; wing right kab 500l k
 su_24m	su_24m_bomb_kab500s	wing left kab 500s; left wing kab 500s; fuse left kab 500s; fuse kab 500s; fuse right kab 500s; right wing kab 500s; wing right kab 500s
 su_24m	su_24m_bomb_umpk500	wing left umpk 500; left wing umpk 500; right wing umpk 500; wing right umpk 500
+su_24m	su_24m_bomb_umpk_rbk_500_shoab	wing left umpk rbk 500 shoab; left wing umpk rbk 500 shoab; right wing umpk rbk 500 shoab; wing right umpk rbk 500 shoab
 su_24m	su_24m_bomb_kab500s_x3	left wing kab 500s; fuse kab 500s; right wing kab 500s
 su_24m	su_24m_bomb_kab1500kr	left wing kab 1500kr; fuse kab 1500kr; right wing kab 1500kr
 su_24m	su_24m_bomb_kab1500kr_single	fuse kab 1500kr
@@ -10439,6 +10950,8 @@ su_30mkk	su_30mkk_kab_1500kr_r73	r73 slot1 default; r73 slot2; kab 1500kr slot4;
 su_30mkk	su_30mkk_zb_500	r73 slot1 default; r73 slot2; zb 500 slot3 x2; zb 500 slot5; zb 500 slot6; zb 500 slot7; zb 500 slot8; zb 500 slot10 x2; r73 slot11; r73 slot12 default
 su_30mkm	su_30mkm_default	r73 slot1 default; r77 slot2 default; r77 slot11 default; r73 slot12 default
 su_30mkm	su_30mkm_r73	r73 slot1 default; r73 slot2; r73 slot3; r73 slot10; r73 slot11; r73 slot12 default
+su_30mkm	su_30mkm_rvv_md	rvv md slot1; rvv md slot2; rvv md slot3; rvv md slot10; rvv md slot11; rvv md slot12
+su_30mkm	su_30mkm_rvv_md2	rvv md2 slot1; rvv md2 slot2; rvv md2 slot3; rvv md2 slot10; rvv md2 slot11; rvv md2 slot12
 su_30mkm	su_30mkm_r27et	r27et slot3; r27et slot10
 su_30mkm	su_30mkm_r27er	r27er slot2; r27er slot3; r27er slot4; r27er slot5; r27er slot6; r27er slot7; r27er slot8; r27er slot9; r27er slot10; r27er slot11
 su_30mkm	su_30mkm_r77	r77 slot2 default; r77 slot3; r77 slot4; r77 slot5; r77 fuse x2 slot6; r77 fuse x2 slot7; r77 slot8; r77 slot9; r77 slot10; r77 slot11 default
@@ -10451,6 +10964,10 @@ su_30mkm	su_30mkm_kh_59m	kh 59m slot4; apk 9; kh 59m slot9
 su_30mkm	su_30mkm_kh_38l	kh 38 slot3; kh 38 slot4; kh 38 slot5; damocles; kh 38 slot9; kh 38 slot10
 su_30mkm	su_30mkm_kh_38mt	kh 38mt slot3; kh 38mt slot4; kh 38mt slot5; kh 38mt slot8; kh 38mt slot9; kh 38mt slot10
 su_30mkm	su_30mkm_grom_2	grom2 slot3; grom2 slot4; grom2 slot5; grom2 slot7; grom2 slot8; grom2 slot9; grom2 slot10
+su_30mkm	su_30mkm_kh_69	kh 69 slot3; kh 69 slot4; kh 69 slot5; kh 69 slot8; kh 69 slot9; kh 69 slot10
+su_30mkm	su_30mkm_kh_69_cluster	kh 69 cluster slot3; kh 69 cluster slot4; kh 69 cluster slot5; kh 69 cluster slot8; kh 69 cluster slot9; kh 69 cluster slot10
+su_30mkm	su_30mkm_kh_59mk2	kh 59mk2 slot3; kh 59mk2 slot4; kh 59mk2 slot5; kh 59mk2 slot8; kh 59mk2 slot9; kh 59mk2 slot10
+su_30mkm	su_30mkm_kh_59mk2_cluster	kh 59mk2 cluster slot3; kh 59mk2 cluster slot4; kh 59mk2 cluster slot5; kh 59mk2 cluster slot8; kh 59mk2 cluster slot9; kh 59mk2 cluster slot10
 su_30mkm	su_30mkm_kh_31pd	kh 31pd slot3; kh 31pd slot4; kh 31pd slot5; kh 31pd slot8; kh 31pd slot9; kh 31pd slot10
 su_30mkm	su_30mkm_kh_58	kh 58 slot3; kh 58 slot4; kh 58 slot5; kh 58 slot8; kh 58 slot9; kh 58 slot10
 su_30mkm	su_30mkm_kh_59mke	kh 59mke slot3; kh 59mke slot4; kh 59mke slot9; kh 59mke slot10
@@ -10466,6 +10983,7 @@ su_30mkm	su_30mkm_fab_1500	fab 1500 slot4; fab 1500 slot7; fab 1500 slot9
 su_30mkm	su_30mkm_kab_250lg	kab 250lg slot3 x2; kab 250lg slot5; kab 250lg slot6; kab 250lg slot7; damocles; kab 250lg slot10 x2
 su_30mkm	su_30mkm_kab_500kr	kab 500kr slot3; kab 500kr slot4; kab 500kr slot5; kab 500kr slot8; kab 500kr slot9; kab 500kr slot10
 su_30mkm	su_30mkm_kab_500lg	kab 500lg slot3; kab 500lg slot4; kab 500lg slot5; damocles; kab 500lg slot9; kab 500lg slot10
+su_30mkm	su_30mkm_kab_500l_k	kab 500l k slot3; kab 500l k slot4; kab 500l k slot5; damocles; kab 500l k slot9; kab 500l k slot10
 su_30mkm	su_30mkm_gbu_12	gbu 12 slot3; gbu 12 slot4; damocles; gbu 12 slot9; gbu 12 slot10
 su_30mkm	su_30mkm_upab_500	upab 500b slot3 x2; upab 500b slot5; upab 500b slot6; upab 500b slot7; upab 500b slot8; upab 500b slot10 x2
 su_30mkm	su_30mkm_kab_1500kr	kab 1500kr slot4; kab 1500kr slot7; kab 1500kr slot9
@@ -10476,6 +10994,8 @@ su_30mkm	su_30mkm_rbk_500_ptab	rbk 500 ptab slot3 x2; rbk 500 ptab slot5; rbk 50
 su_30mkm	su_30mkm_zb_500	zb 500 slot3 x2; zb 500 slot5; zb 500 slot6; zb 500 slot7; zb 500 slot8; zb 500 slot10 x2
 su_30sm	su_30sm_default	r73 slot1 default; r77 slot4 default; r77 slot9 default; r73 slot12 default
 su_30sm	su_30sm_r73	r73 slot1 default; r73 slot2; r73 slot3; r73 slot10; r73 slot11; r73 slot12 default
+su_30sm	su_30sm_r74m	r74m slot1; r74m slot2; r74m slot3; r74m slot10; r74m slot11; r74m slot12
+su_30sm	su_30sm_r74m2	r74m2 slot1; r74m2 slot2; r74m2 slot3; r74m2 slot10; r74m2 slot11; r74m2 slot12
 su_30sm	su_30sm_r27et	r27et slot3; r27et slot10
 su_30sm	su_30sm_r27er	r27er slot2; r27er slot3; r27er slot4; r27er slot5; r27er slot6; r27er slot7; r27er slot8; r27er slot9; r27er slot10; r27er slot11
 su_30sm	su_30sm_r77	r77 slot2; r77 slot3; r77 slot4 default; r77 slot5; r77 fuse x2 slot6; r77 fuse x2 slot7; r77 slot8; r77 slot9 default; r77 slot10; r77 slot11
@@ -10488,6 +11008,10 @@ su_30sm	su_30sm_kh_59m	kh 59m slot4; apk 9; kh 59m slot9
 su_30sm	su_30sm_kh_38l	kh 38 slot3; kh 38 slot4; kh 38 slot5; t220; kh 38 slot9; kh 38 slot10
 su_30sm	su_30sm_kh_38mt	kh 38mt slot3; kh 38mt slot4; kh 38mt slot5; kh 38mt slot8; kh 38mt slot9; kh 38mt slot10
 su_30sm	su_30sm_grom_2	grom2 slot3; grom2 slot4; grom2 slot5; grom2 slot7; grom2 slot8; grom2 slot9; grom2 slot10
+su_30sm	su_30sm_kh_69	kh 69 slot3; kh 69 slot4; kh 69 slot5; kh 69 slot8; kh 69 slot9; kh 69 slot10
+su_30sm	su_30sm_kh_69_cluster	kh 69 cluster slot3; kh 69 cluster slot4; kh 69 cluster slot5; kh 69 cluster slot8; kh 69 cluster slot9; kh 69 cluster slot10
+su_30sm	su_30sm_kh_59mk2	kh 59mk2 slot3; kh 59mk2 slot4; kh 59mk2 slot5; kh 59mk2 slot8; kh 59mk2 slot9; kh 59mk2 slot10
+su_30sm	su_30sm_kh_59mk2_cluster	kh 59mk2 cluster slot3; kh 59mk2 cluster slot4; kh 59mk2 cluster slot5; kh 59mk2 cluster slot8; kh 59mk2 cluster slot9; kh 59mk2 cluster slot10
 su_30sm	su_30sm_kh_31pd	kh 31pd slot3; kh 31pd slot4; kh 31pd slot5; kh 31pd slot8; kh 31pd slot9; kh 31pd slot10
 su_30sm	su_30sm_kh_58	kh 58 slot3; kh 58 slot4; kh 58 slot5; kh 58 slot8; kh 58 slot9; kh 58 slot10
 su_30sm	su_30sm_kh_59mk	kh 59mk slot3; kh 59mk slot4; kh 59mk slot9; kh 59mk slot10
@@ -10503,6 +11027,7 @@ su_30sm	su_30sm_fab_1500	fab 1500 slot4; fab 1500 slot7; fab 1500 slot9
 su_30sm	su_30sm_kab_250lg	kab 250lg slot3 x2; kab 250lg slot5; kab 250lg slot6; kab 250lg slot7; t220; kab 250lg slot10 x2
 su_30sm	su_30sm_kab_500kr	kab 500kr slot3; kab 500kr slot4; kab 500kr slot5; kab 500kr slot8; kab 500kr slot9; kab 500kr slot10
 su_30sm	su_30sm_kab_500lg	kab 500lg slot3; kab 500lg slot4; kab 500lg slot5; t220; kab 500lg slot9; kab 500lg slot10
+su_30sm	su_30sm_kab_500l_k	kab 500l k slot3; kab 500l k slot4; kab 500l k slot5; t220; kab 500l k slot9; kab 500l k slot10
 su_30sm	su_30sm_upab_500	upab 500b slot3 x2; upab 500b slot5; upab 500b slot6; upab 500b slot7; upab 500b slot8; upab 500b slot10 x2
 su_30sm	su_30sm_kab_1500kr	kab 1500kr slot4; kab 1500kr slot7; kab 1500kr slot9
 su_30sm	su_30sm_kab_1500lg	kab 1500lg slot4; kab 1500lg slot7; t220; kab 1500lg slot9
@@ -10510,8 +11035,9 @@ su_30sm	su_30sm_upab_1500	upab 1500 slot4; upab 1500 slot7; upab 1500 slot9
 su_30sm	su_30sm_rbk_500_ao_2_5rtm	rbk 500 ao 2 5rtm slot3 x2; rbk 500 ao 2 5rtm slot5; rbk 500 ao 2 5rtm slot6; rbk 500 ao 2 5rtm slot7; rbk 500 ao 2 5rtm slot8; rbk 500 ao 2 5rtm slot10 x2
 su_30sm	su_30sm_rbk_500_ptab	rbk 500 ptab slot3 x2; rbk 500 ptab slot5; rbk 500 ptab slot6; rbk 500 ptab slot7; rbk 500 ptab slot8; rbk 500 ptab slot10 x2
 su_30sm	su_30sm_zb_500	zb 500 slot3 x2; zb 500 slot5; zb 500 slot6; zb 500 slot7; zb 500 slot8; zb 500 slot10 x2
-su_30sm2	su_30sm2_default	r73 slot1 default; r77 slot4 default; r77 slot9 default; r73 slot12 default
+su_30sm2	su_30sm2_default	r74m2 slot1; r77 slot4 default; r77 slot9 default; r74m2 slot12
 su_30sm2	su_30sm2_r73	r73 slot1 default; r73 slot2; r73 slot3; r73 slot10; r73 slot11; r73 slot12 default
+su_30sm2	su_30sm2_r74m2	r74m2 slot1; r74m2 slot2; r74m2 slot3; r74m2 slot10; r74m2 slot11; r74m2 slot12
 su_30sm2	su_30sm2_r27et	r27et slot3; r27et slot10
 su_30sm2	su_30sm2_r27er	r27er slot2; r27er slot3; r27er slot4; r27er slot5; r27er slot6; r27er slot7; r27er slot8; r27er slot9; r27er slot10; r27er slot11
 su_30sm2	su_30sm2_r77	r77 slot2; r77 slot3; r77 slot4 default; r77 slot5; r77 fuse x2 slot6; r77 fuse x2 slot7; r77 slot8; r77 slot9 default; r77 slot10; r77 slot11
@@ -10524,6 +11050,10 @@ su_30sm2	su_30sm2_kh_59m	kh 59m slot4; apk 9; kh 59m slot9
 su_30sm2	su_30sm2_kh_38l	kh 38 slot3; kh 38 slot4; kh 38 slot5; t220; kh 38 slot9; kh 38 slot10
 su_30sm2	su_30sm2_kh_38mt	kh 38mt slot3; kh 38mt slot4; kh 38mt slot5; kh 38mt slot8; kh 38mt slot9; kh 38mt slot10
 su_30sm2	su_30sm2_grom_2	grom2 slot3; grom2 slot4; grom2 slot5; grom2 slot7; grom2 slot8; grom2 slot9; grom2 slot10
+su_30sm2	su_30sm2_kh_69	kh 69 slot3; kh 69 slot4; kh 69 slot5; kh 69 slot8; kh 69 slot9; kh 69 slot10
+su_30sm2	su_30sm2_kh_69_cluster	kh 69 cluster slot3; kh 69 cluster slot4; kh 69 cluster slot5; kh 69 cluster slot8; kh 69 cluster slot9; kh 69 cluster slot10
+su_30sm2	su_30sm2_kh_59mk2	kh 59mk2 slot3; kh 59mk2 slot4; kh 59mk2 slot5; kh 59mk2 slot8; kh 59mk2 slot9; kh 59mk2 slot10
+su_30sm2	su_30sm2_kh_59mk2_cluster	kh 59mk2 cluster slot3; kh 59mk2 cluster slot4; kh 59mk2 cluster slot5; kh 59mk2 cluster slot8; kh 59mk2 cluster slot9; kh 59mk2 cluster slot10
 su_30sm2	su_30sm2_kh_31pd	kh 31pd slot3; kh 31pd slot4; kh 31pd slot5; kh 31pd slot8; kh 31pd slot9; kh 31pd slot10
 su_30sm2	su_30sm2_kh_58	kh 58 slot3; kh 58 slot4; kh 58 slot5; kh 58 slot8; kh 58 slot9; kh 58 slot10
 su_30sm2	su_30sm2_kh_59mk	kh 59mk slot3; kh 59mk slot4; kh 59mk slot9; kh 59mk slot10
@@ -10539,6 +11069,7 @@ su_30sm2	su_30sm2_fab_1500	fab 1500 slot4; fab 1500 slot7; fab 1500 slot9
 su_30sm2	su_30sm2_kab_250lg	kab 250lg slot3 x2; kab 250lg slot5; kab 250lg slot6; kab 250lg slot7; t220; kab 250lg slot10 x2
 su_30sm2	su_30sm2_kab_500kr	kab 500kr slot3; kab 500kr slot4; kab 500kr slot5; kab 500kr slot8; kab 500kr slot9; kab 500kr slot10
 su_30sm2	su_30sm2_kab_500lg	kab 500lg slot3; kab 500lg slot4; kab 500lg slot5; t220; kab 500lg slot9; kab 500lg slot10
+su_30sm2	su_30sm2_kab_500l_k	kab 500l k slot3; kab 500l k slot4; kab 500l k slot5; t220; kab 500l k slot9; kab 500l k slot10
 su_30sm2	su_30sm2_upab_500	upab 500b slot3 x2; upab 500b slot5; upab 500b slot6; upab 500b slot7; upab 500b slot8; upab 500b slot10 x2
 su_30sm2	su_30sm2_kab_1500kr	kab 1500kr slot4; kab 1500kr slot7; kab 1500kr slot9
 su_30sm2	su_30sm2_kab_1500lg	kab 1500lg slot4; kab 1500lg slot7; t220; kab 1500lg slot9
@@ -10578,6 +11109,10 @@ su_34	su_34_rocket_kh29te	kh 29te slot3; kh 29te slot4; kh 29te slot5; kh 29te s
 su_34	su_34_rocket_kh29l	kh 29l slot3; kh 29l slot4; kh 29l slot5; kh 29l slot8; kh 29l slot9; kh 29l slot10
 su_34	su_34_kh_59m	kh 59m slot4; apk 9 slot6; kh 59m slot7; kh 59m slot9
 su_34	su_34_rocket_grom_2	grom2 slot3; grom2 slot4; grom2 slot5; grom2 slot7; grom2 slot8; grom2 slot9; grom2 slot10
+su_34	su_34_kh_69	kh 69 slot3; kh 69 slot4; kh 69 slot5; kh 69 slot8; kh 69 slot9; kh 69 slot10
+su_34	su_34_kh_69_cluster	kh 69 cluster slot3; kh 69 cluster slot4; kh 69 cluster slot5; kh 69 cluster slot8; kh 69 cluster slot9; kh 69 cluster slot10
+su_34	su_34_kh_59mk2	kh 59mk2 slot3; kh 59mk2 slot4; kh 59mk2 slot5; kh 59mk2 slot8; kh 59mk2 slot9; kh 59mk2 slot10
+su_34	su_34_kh_59mk2_cluster	kh 59mk2 cluster slot3; kh 59mk2 cluster slot4; kh 59mk2 cluster slot5; kh 59mk2 cluster slot8; kh 59mk2 cluster slot9; kh 59mk2 cluster slot10
 su_34	su_34_rocket_kh_38	kh 38 slot3; kh 38 slot4; kh 38 slot5; kh 38 slot8; kh 38 slot9; kh 38 slot10
 su_34	su_34_rocket_kh_38mt	kh 38mt slot3; kh 38mt slot4; kh 38mt slot5; kh 38mt slot8; kh 38mt slot9; kh 38mt slot10
 su_34	su_34_kh_31pd	kh 31pd slot3; kh 31pd slot4; kh 31pd slot5; kh 31pd slot8; kh 31pd slot9; kh 31pd slot10
@@ -10599,11 +11134,56 @@ su_34	su_34_bomb_zab_500	zb 500 slot3 x2; zb 500 slot4; zb 500 slot5; zb 500 slo
 su_34	su_34_bomb_kab_500kr	kab 500kr slot3; kab 500kr slot4; kab 500kr slot5; kab 500kr slot8; kab 500kr slot9; kab 500kr slot10
 su_34	su_34_bomb_kab_250lg	kab 250lg slot3; kab 250lg slot4; kab 250lg slot5; kab 250lg slot8; kab 250lg slot9; kab 250lg slot10
 su_34	su_34_bomb_kab_500lg	kab 500lg slot3; kab 500lg slot4; kab 500lg slot5; kab 500lg slot7; kab 500lg slot8; kab 500lg slot9; kab 500lg slot10
+su_34	su_34_bomb_kab_500l_k	kab 500l k slot3; kab 500l k slot4; kab 500l k slot5; kab 500l k slot7; kab 500l k slot8; kab 500l k slot9; kab 500l k slot10
 su_34	su_34_bomb_upab_500b	upab 500b slot3; upab 500b slot4; upab 500b slot5; upab 500b slot7; upab 500b slot8; upab 500b slot9; upab 500b slot10
 su_34	su_34_bomb_kab_1500kr	kab 1500kr slot4; kab 1500kr slot7; kab 1500kr slot9
 su_34	su_34_bomb_kab_1500lg	kab 1500lg slot4; kab 1500lg slot7; kab 1500lg slot9
 su_34	su_34_bomb_upab_1500b	upab 1500b slot4; upab 1500b slot7; upab 1500b slot9
 su_34	su_34_bomb_umpk_3000	umpk 3000 slot7
+su_34	su_34_bomb_umpk_500m62	umpk 500m62 slot3; umpk 500m62 slot4; umpk 500m62 slot9; umpk 500m62 slot10
+su_34	su_34_bomb_umpk_rbk_500_shoab	umpk rbk 500 shoab slot3; umpk rbk 500 shoab slot4; umpk rbk 500 shoab slot9; umpk rbk 500 shoab slot10
+su_35s	su_35s_default	r74m2 slot1; r77 slot4 default; r77 slot9 default; r74m2 slot12
+su_35s	su_35s_r73	r73 slot1 default; r73 slot2; r73 slot3; r73 slot10; r73 slot11; r73 slot12 default
+su_35s	su_35s_r74m2	r74m2 slot1; r74m2 slot2; r74m2 slot3; r74m2 slot10; r74m2 slot11; r74m2 slot12
+su_35s	su_35s_r27et	r27et slot3; r27et slot4; r27et slot9; r27et slot10
+su_35s	su_35s_r27er	r27er slot2; r27er slot3; r27er slot4; r27er slot5; r27er slot6; r27er slot7; r27er slot8; r27er slot9; r27er slot10; r27er slot11
+su_35s	su_35s_r77	r77 slot2; r77 slot3; r77 slot4 default; r77 slot5; r77 fuse x2 slot6; r77 fuse x2 slot7; r77 slot8; r77 slot9 default; r77 slot10; r77 slot11
+su_35s	su_35s_b8m1	s 8ko slot3 x2; s 8ko slot4; s 8ko slot9; s 8ko slot10 x2
+su_35s	su_35s_c13	s13 slot3 x2; s13 slot4; s13 slot9; s13 slot10 x2
+su_35s	su_35s_s_25o	s 25o 1 slot3 x2; s 25o 1 slot4; s 25o 1 slot9; s 25o 2 slot10 x2
+su_35s	su_35s_kh_29l	kh 29l slot3; kh 29l slot4; kh 29l slot5; t220; kh 29l slot9; kh 29l slot10
+su_35s	su_35s_kh_29t	kh 29te slot3; kh 29te slot4; kh 29te slot5; kh 29te slot8; kh 29te slot9; kh 29te slot10
+su_35s	su_35s_kh_59m	kh 59m slot4; apk 9; kh 59m slot9
+su_35s	su_35s_kh_38l	kh 38 slot3; kh 38 slot4; kh 38 slot5; t220; kh 38 slot9; kh 38 slot10
+su_35s	su_35s_kh_38mt	kh 38mt slot3; kh 38mt slot4; kh 38mt slot5; kh 38mt slot8; kh 38mt slot9; kh 38mt slot10
+su_35s	su_35s_grom_2	grom2 slot3; grom2 slot4; grom2 slot5; grom2 slot7; grom2 slot8; grom2 slot9; grom2 slot10
+su_35s	su_35s_kh_69	kh 69 slot3; kh 69 slot4; kh 69 slot5; kh 69 slot8; kh 69 slot9; kh 69 slot10
+su_35s	su_35s_kh_69_cluster	kh 69 cluster slot3; kh 69 cluster slot4; kh 69 cluster slot5; kh 69 cluster slot8; kh 69 cluster slot9; kh 69 cluster slot10
+su_35s	su_35s_kh_59mk2	kh 59mk2 slot3; kh 59mk2 slot4; kh 59mk2 slot5; kh 59mk2 slot8; kh 59mk2 slot9; kh 59mk2 slot10
+su_35s	su_35s_kh_59mk2_cluster	kh 59mk2 cluster slot3; kh 59mk2 cluster slot4; kh 59mk2 cluster slot5; kh 59mk2 cluster slot8; kh 59mk2 cluster slot9; kh 59mk2 cluster slot10
+su_35s	su_35s_kh_31pd	kh 31pd slot3; kh 31pd slot4; kh 31pd slot5; kh 31pd slot8; kh 31pd slot9; kh 31pd slot10
+su_35s	su_35s_kh_58	kh 58 slot3; kh 58 slot4; kh 58 slot5; kh 58 slot8; kh 58 slot9; kh 58 slot10
+su_35s	su_35s_kh_59mk	kh 59mk slot3; kh 59mk slot4; kh 59mk slot7; kh 59mk slot9; kh 59mk slot10
+su_35s	su_35s_kh_31a	kh 31a slot3; kh 31a slot4; kh 31a slot5; kh 31a slot8; kh 31a slot9; kh 31a slot10
+su_35s	su_35s_kh_35	kh 35 slot3; kh 35 slot4; kh 35 slot5; kh 35 slot8; kh 35 slot9; kh 35 slot10
+su_35s	su_35s_ofab_100_120	ofab 100 x6 slot3; ofab 100 x6 slot4; ofab 100 x6 slot5; ofab 100 x6 slot6; ofab 100 x6 slot7; ofab 100 x6 slot8; ofab 100 x6 slot9; ofab 100 x5 slot10
+su_35s	su_35s_fab_250_270	ofab 250 270 x6 slot3; ofab 250 270 x4 slot4; ofab 250 270 x3 slot5; ofab 250 270 x3 slot6; ofab 250 270 x3 slot7; ofab 250 270 x3 slot8; ofab 250 270 x4 slot9; ofab 250 270 x6 slot10
+su_35s	su_35s_fab_250m_62	fab 250m 62 x6 slot3; fab 250m 62 x4 slot4; fab 250m 62 x3 slot5; fab 250m 62 x3 slot6; fab 250m 62 x3 slot7; fab 250m 62 x3 slot8; fab 250m 62 x4 slot9; fab 250m 62 x6 slot10
+su_35s	su_35s_fab_250sh	fab 250sh x6 slot3; fab 250sh x4 slot4; fab 250sh x3 slot5; fab 250sh x3 slot6; fab 250sh x3 slot7; fab 250sh x3 slot8; fab 250sh x4 slot9; fab 250sh x6 slot10
+su_35s	su_35s_fab_500m_62	fab 500m 62 slot3 x2; fab 500m 62 slot4; fab 500m 62 slot5; fab 500m 62 slot6; fab 500m 62 slot7; fab 500m 62 slot8; fab 500m 62 slot9; fab 500m 62 slot10 x2
+su_35s	su_35s_fab_500sh	fab 500sh slot3 x2; fab 500sh slot4; fab 500sh slot5; fab 500sh slot6; fab 500sh slot7; fab 500sh slot8; fab 500sh slot9; fab 500sh slot10 x2
+su_35s	su_35s_fab_1500	fab 1500 slot4; fab 1500 slot7; fab 1500 slot9
+su_35s	su_35s_kab_250lg	kab 250lg slot3; kab 250lg slot4; kab 250lg slot5; kab 250lg slot6; kab 250lg slot7; t220; kab 250lg slot9; kab 250lg slot10
+su_35s	su_35s_kab_500kr	kab 500kr slot3; kab 500kr slot4; kab 500kr slot5; kab 500kr slot6; kab 500kr slot7; kab 500kr slot8; kab 500kr slot9; kab 500kr slot10
+su_35s	su_35s_kab_500lg	kab 500lg slot3; kab 500lg slot4; kab 500lg slot5; kab 500lg slot6; kab 500lg slot7; t220; kab 500lg slot9; kab 500lg slot10
+su_35s	su_35s_kab_500l_k	kab 500l k slot3; kab 500l k slot4; kab 500l k slot5; kab 500l k slot6; kab 500l k slot7; t220; kab 500l k slot9; kab 500l k slot10
+su_35s	su_35s_upab_500	upab 500b slot3; upab 500b slot4; upab 500b slot5; upab 500b slot6; upab 500b slot7; upab 500b slot8; upab 500b slot9; upab 500b slot10
+su_35s	su_35s_kab_1500kr	kab 1500kr slot4; kab 1500kr slot7; kab 1500kr slot9
+su_35s	su_35s_kab_1500lg	kab 1500lg slot4; kab 1500lg slot7; t220; kab 1500lg slot9
+su_35s	su_35s_upab_1500	upab 1500 slot4; upab 1500 slot7; upab 1500 slot9
+su_35s	su_35s_rbk_500_ao_2_5rtm	rbk 500 ao 2 5rtm slot3 x2; rbk 500 ao 2 5rtm slot4; rbk 500 ao 2 5rtm slot5; rbk 500 ao 2 5rtm slot6; rbk 500 ao 2 5rtm slot7; rbk 500 ao 2 5rtm slot8; rbk 500 ao 2 5rtm slot9; rbk 500 ao 2 5rtm slot10 x2
+su_35s	su_35s_rbk_500_ptab	rbk 500 ptab slot3 x2; rbk 500 ptab slot4; rbk 500 ptab slot5; rbk 500 ptab slot6; rbk 500 ptab slot7; rbk 500 ptab slot8; rbk 500 ptab slot9; rbk 500 ptab slot10 x2
+su_35s	su_35s_zb_500	zb 500 slot3 x2; zb 500 slot4; zb 500 slot5; zb 500 slot6; zb 500 slot7; zb 500 slot8; zb 500 slot9; zb 500 slot10 x2
 su_6_single	su_6_single_default	no suspended armament
 su_6_single	su_6_single_ro82	ros82 slot1; ros82 slot5
 su_6_single	su_6_single_rbs82	rbs82 slot1; rbs82 slot5
@@ -10671,6 +11251,8 @@ su-7b	su_7b_4x_ub16	4x ub16
 su-7b	su_7b_s_24	4x s24
 su-7b	su_7b_fab250	4x fab250
 su-7b	su_7b_fab500	4x fab500
+su-7b	su_7b_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm
+su-7b	su_7b_rbk_500_ptab	4x rbk 500 ptab
 su-7b	su_7b_zb360	4x zb360
 su-7bkl	su_7bkl_default	ptb slot1; ptb slot3; ptb slot4; ptb slot6
 su-7bkl	su_7bkl_6x_s_3k	6x s3k
@@ -10679,6 +11261,8 @@ su-7bkl	su_7bkl_4x_ub32	4x ub32
 su-7bkl	su_7bkl_6x_s_24	6x s24
 su-7bkl	su_7bkl_6x_fab250	6x fab250
 su-7bkl	su_7bkl_fab500	4x fab500
+su-7bkl	su_7bkl_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm
+su-7bkl	su_7bkl_rbk_500_ptab	4x rbk 500 ptab
 su-7bkl	su_7bkl_zb500	4x zb360
 su-7bkl_china_killstreak	su_7bkl_killstreak_default	no suspended armament
 su-7bkl_china_killstreak	su_7bkl_rn24	no suspended armament
@@ -10694,6 +11278,8 @@ su-7bmk	su_7bmk_6x_ub16	6x ub16
 su-7bmk	su_7bmk_6x_s_24	6x s24
 su-7bmk	su_7bmk_6x_fab250	6x fab250
 su-7bmk	su_7bmk_fab500	4x fab500
+su-7bmk	su_7bmk_rbk_500_ao_2_5rtm	4x rbk 500 ao 2 5rtm
+su-7bmk	su_7bmk_rbk_500_ptab	4x rbk 500 ptab
 su-7bmk	su_7bmk_zb360	4x zb360
 su-8	su-8_default	no suspended armament
 su-8	su_8_ro82	ros82 slot1; ros82 slot5

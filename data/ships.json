@@ -304,6 +304,14 @@
     "type": "typeDestroyer"
   },
   {
+    "id": "fr_destroyer_jurien_de_la_graviere_class_duchaffault",
+    "display": "Jurien de la Gravière",
+    "defaultPreset": "torpedoes",
+    "nation": "France",
+    "rank": 2,
+    "type": "typeDestroyer"
+  },
+  {
     "id": "fr_destroyer_le_fantasque_class_le_malin",
     "display": "Le Malin",
     "defaultPreset": "fr_destroyer_le_fantasque_class_le_malin_torpedoes",
@@ -1265,10 +1273,34 @@
   },
   {
     "id": "germ_sub_type_7",
-    "display": "Type VII",
-    "defaultPreset": "germ_sub_type_7_g7e_torpedoes",
+    "display": "U-27",
+    "defaultPreset": "germ_sub_type_7_default",
     "nation": "Germany",
-    "rank": 2,
+    "rank": 3,
+    "type": "typeSubmarine"
+  },
+  {
+    "id": "germ_sub_type_7b",
+    "display": "U-45",
+    "defaultPreset": "germ_sub_type_7b_g7e_torpedoes_mines",
+    "nation": "Germany",
+    "rank": 4,
+    "type": "typeSubmarine"
+  },
+  {
+    "id": "germ_sub_type_7c_41",
+    "display": "U-292",
+    "defaultPreset": "germ_sub_type_7c_41_g7e_torpedoes_mines",
+    "nation": "Germany",
+    "rank": 4,
+    "type": "typeSubmarine"
+  },
+  {
+    "id": "germ_sub_type_9c_40",
+    "display": "U-167",
+    "defaultPreset": "germ_sub_type_9c_40_default",
+    "nation": "Germany",
+    "rank": 5,
     "type": "typeSubmarine"
   },
   {
@@ -1291,6 +1323,14 @@
     "id": "germ_type143_bussard",
     "display": "Bussard",
     "defaultPreset": "torpedoes",
+    "nation": "Germany",
+    "rank": 5,
+    "type": "typeGunBoat"
+  },
+  {
+    "id": "germ_type148_marder",
+    "display": "Marder",
+    "defaultPreset": "germ_type148_marder_default",
     "nation": "Germany",
     "rank": 5,
     "type": "typeGunBoat"
@@ -1474,7 +1514,7 @@
   {
     "id": "it_cruiser_cadorna_class_cadorna",
     "display": "RN Luigi Cadorna",
-    "defaultPreset": "it_cruiser_cadorna_class_cadorna_default",
+    "defaultPreset": "bomb_mortar",
     "nation": "Italy",
     "rank": 3,
     "type": "typeDestroyer"
@@ -2256,6 +2296,14 @@
     "type": "typeDestroyer"
   },
   {
+    "id": "jp_destroyer_akizuki1959",
+    "display": "JDS Akizuki",
+    "defaultPreset": "torpedoes",
+    "nation": "Japan",
+    "rank": 4,
+    "type": "typeDestroyer"
+  },
+  {
     "id": "jp_destroyer_ayanami",
     "display": "JDS Ayanami (DD-103)",
     "defaultPreset": "torpedoes",
@@ -2861,6 +2909,14 @@
     "defaultPreset": "torpedoes",
     "nation": "Great Britain",
     "rank": 5,
+    "type": "typeDestroyer"
+  },
+  {
+    "id": "uk_battleship_king_georg_v",
+    "display": "HMS King George V",
+    "defaultPreset": "default",
+    "nation": "Great Britain",
+    "rank": 6,
     "type": "typeDestroyer"
   },
   {
@@ -3928,6 +3984,14 @@
     "type": "typeDestroyer"
   },
   {
+    "id": "us_cruiser_juneau_class",
+    "display": "USS Juneau",
+    "defaultPreset": "us_cruiser_juneau_class_default",
+    "nation": "USA",
+    "rank": 4,
+    "type": "typeDestroyer"
+  },
+  {
     "id": "us_cruiser_new_orleans_class",
     "display": "USS New Orleans",
     "defaultPreset": "us_cruiser_new_orleans_default",
@@ -4384,6 +4448,14 @@
     "type": "typeGunBoat"
   },
   {
+    "id": "us_mark6",
+    "display": "Mark VI",
+    "defaultPreset": "us_mark6_default",
+    "nation": "USA",
+    "rank": 4,
+    "type": "typeGunBoat"
+  },
+  {
     "id": "us_nasty_ptf",
     "display": "PTF-7",
     "defaultPreset": "us_nasty_ptf_default",
@@ -4406,6 +4478,14 @@
     "nation": "USA",
     "rank": 2,
     "type": "typeSubmarineChaser"
+  },
+  {
+    "id": "us_pce_842_class",
+    "display": "PCE-842",
+    "defaultPreset": "depth_charges",
+    "nation": "USA",
+    "rank": 4,
+    "type": "typeDestroyer"
   },
   {
     "id": "us_pgm_59_class",
@@ -4470,6 +4550,46 @@
     "nation": "USA",
     "rank": 2,
     "type": "typeSubmarineChaser"
+  },
+  {
+    "id": "us_sub_cachalot",
+    "display": "USS Cachalot",
+    "defaultPreset": "mines_torpedoes",
+    "nation": "USA",
+    "rank": 3,
+    "type": "typeSubmarine"
+  },
+  {
+    "id": "us_sub_dolphin",
+    "display": "USS Dolphin",
+    "defaultPreset": "us_sub_dolphin_torpedoes_mines",
+    "nation": "USA",
+    "rank": 5,
+    "type": "typeSubmarine"
+  },
+  {
+    "id": "us_sub_plunger",
+    "display": "USS Plunger",
+    "defaultPreset": "mines",
+    "nation": "USA",
+    "rank": 4,
+    "type": "typeSubmarine"
+  },
+  {
+    "id": "us_sub_porpoise",
+    "display": "USS Porpoise",
+    "defaultPreset": "mines",
+    "nation": "USA",
+    "rank": 4,
+    "type": "typeSubmarine"
+  },
+  {
+    "id": "us_sub_tang",
+    "display": "Type Tang",
+    "defaultPreset": "us_sub_tang_torpedoes",
+    "nation": "Other",
+    "rank": 0,
+    "type": "typeSubmarine"
   },
   {
     "id": "us_tucumcari_pgh2",
@@ -5294,6 +5414,14 @@
     "nation": "USSR / Russia",
     "rank": 4,
     "type": "typeTorpedoGunBoat"
+  },
+  {
+    "id": "ussr_tk_1003",
+    "display": "TK-1003",
+    "defaultPreset": "torpedoes",
+    "nation": "USSR / Russia",
+    "rank": 2,
+    "type": "typeTorpedoBoat"
   },
   {
     "id": "ussr_ya_5m",

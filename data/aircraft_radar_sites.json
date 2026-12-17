@@ -3350,18 +3350,18 @@
   {
     "unitId": "ca_27_mk32_malaysia",
     "hasRadarPage": false,
-    "hasRadarDm": true,
+    "hasRadarDm": false,
     "radarCount": 1,
     "radarIndex": 0,
     "radarId": "us_an_apg_501",
-    "radarDmPart": "radar_dm",
+    "radarDmPart": "radar1_dm",
     "esmCount": 0,
     "sensors": [
       {
         "index": 0,
         "id": "us_an_apg_501",
         "blk": "gamedata/sensors/us_an_apg_501.blk",
-        "dmPart": "radar_dm",
+        "dmPart": "radar1_dm",
         "node": "",
         "external": false,
         "type": "radar",
@@ -3374,18 +3374,18 @@
   {
     "unitId": "ca_27_mk32_raaf",
     "hasRadarPage": false,
-    "hasRadarDm": true,
+    "hasRadarDm": false,
     "radarCount": 1,
     "radarIndex": 0,
     "radarId": "us_an_apg_501",
-    "radarDmPart": "radar_dm",
+    "radarDmPart": "radar1_dm",
     "esmCount": 0,
     "sensors": [
       {
         "index": 0,
         "id": "us_an_apg_501",
         "blk": "gamedata/sensors/us_an_apg_501.blk",
-        "dmPart": "radar_dm",
+        "dmPart": "radar1_dm",
         "node": "",
         "external": false,
         "type": "radar",
@@ -6348,6 +6348,54 @@
     ]
   },
   {
+    "unitId": "f_16bm_indonesia",
+    "hasRadarPage": true,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "us_an_apg_68_v_9",
+    "radarDmPart": "radar_dm",
+    "esmCount": 0,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "us_an_apg_68_v_9",
+        "blk": "gamedata/sensors/us_an_apg_68_v_9.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "us_an_alr_56m",
+        "blk": "gamedata/sensors/us_an_alr_56m.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
     "unitId": "f_16c_block_40_barak_2",
     "hasRadarPage": true,
     "hasRadarDm": true,
@@ -7092,6 +7140,582 @@
     ]
   },
   {
+    "unitId": "f_35a",
+    "hasRadarPage": false,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "us_an_apg_81",
+    "radarDmPart": "radar_dm",
+    "esmCount": 1,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "us_an_apg_81",
+        "blk": "gamedata/sensors/us_an_apg_81.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "us_an_apg_81_esm",
+        "blk": "gamedata/sensors/us_an_apg_81_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "us_an_asq_239",
+        "blk": "gamedata/sensors/us_an_asq_239.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 4,
+        "id": "ir_tracker_tgp",
+        "blk": "gamedata/sensors/ir_tracker_tgp.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "radar",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "f_35a_finland",
+    "hasRadarPage": false,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "us_an_apg_81",
+    "radarDmPart": "radar_dm",
+    "esmCount": 1,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "us_an_apg_81",
+        "blk": "gamedata/sensors/us_an_apg_81.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "us_an_apg_81_esm",
+        "blk": "gamedata/sensors/us_an_apg_81_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "us_an_asq_239",
+        "blk": "gamedata/sensors/us_an_asq_239.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 4,
+        "id": "ir_tracker_tgp",
+        "blk": "gamedata/sensors/ir_tracker_tgp.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "radar",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "f_35a_germany",
+    "hasRadarPage": false,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "us_an_apg_81",
+    "radarDmPart": "radar_dm",
+    "esmCount": 1,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "us_an_apg_81",
+        "blk": "gamedata/sensors/us_an_apg_81.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "us_an_apg_81_esm",
+        "blk": "gamedata/sensors/us_an_apg_81_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "us_an_asq_239",
+        "blk": "gamedata/sensors/us_an_asq_239.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 4,
+        "id": "ir_tracker_tgp",
+        "blk": "gamedata/sensors/ir_tracker_tgp.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "radar",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "f_35a_italy",
+    "hasRadarPage": false,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "us_an_apg_81",
+    "radarDmPart": "radar_dm",
+    "esmCount": 1,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "us_an_apg_81",
+        "blk": "gamedata/sensors/us_an_apg_81.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "us_an_apg_81_esm",
+        "blk": "gamedata/sensors/us_an_apg_81_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "us_an_asq_239",
+        "blk": "gamedata/sensors/us_an_asq_239.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 4,
+        "id": "ir_tracker_tgp",
+        "blk": "gamedata/sensors/ir_tracker_tgp.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "radar",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "f_35a_japan",
+    "hasRadarPage": false,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "us_an_apg_81",
+    "radarDmPart": "radar_dm",
+    "esmCount": 1,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "us_an_apg_81",
+        "blk": "gamedata/sensors/us_an_apg_81.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "us_an_apg_81_esm",
+        "blk": "gamedata/sensors/us_an_apg_81_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "us_an_asq_239",
+        "blk": "gamedata/sensors/us_an_asq_239.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 4,
+        "id": "ir_tracker_tgp",
+        "blk": "gamedata/sensors/ir_tracker_tgp.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "radar",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "f_35a_netherlands",
+    "hasRadarPage": false,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "us_an_apg_81",
+    "radarDmPart": "radar_dm",
+    "esmCount": 1,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "us_an_apg_81",
+        "blk": "gamedata/sensors/us_an_apg_81.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "us_an_apg_81_esm",
+        "blk": "gamedata/sensors/us_an_apg_81_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "us_an_asq_239",
+        "blk": "gamedata/sensors/us_an_asq_239.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 4,
+        "id": "ir_tracker_tgp",
+        "blk": "gamedata/sensors/ir_tracker_tgp.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "radar",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "f_35a_raaf",
+    "hasRadarPage": false,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "us_an_apg_81",
+    "radarDmPart": "radar_dm",
+    "esmCount": 1,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "us_an_apg_81",
+        "blk": "gamedata/sensors/us_an_apg_81.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "us_an_apg_81_esm",
+        "blk": "gamedata/sensors/us_an_apg_81_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "us_an_asq_239",
+        "blk": "gamedata/sensors/us_an_asq_239.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 4,
+        "id": "ir_tracker_tgp",
+        "blk": "gamedata/sensors/ir_tracker_tgp.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "radar",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "f_35i_adir",
+    "hasRadarPage": false,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "us_an_apg_81",
+    "radarDmPart": "radar_dm",
+    "esmCount": 1,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "us_an_apg_81",
+        "blk": "gamedata/sensors/us_an_apg_81.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "us_an_apg_81_esm",
+        "blk": "gamedata/sensors/us_an_apg_81_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "us_an_asq_239",
+        "blk": "gamedata/sensors/us_an_asq_239.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 4,
+        "id": "ir_tracker_tgp",
+        "blk": "gamedata/sensors/ir_tracker_tgp.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "radar",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
     "unitId": "f_4e_aup_greece",
     "hasRadarPage": true,
     "hasRadarDm": true,
@@ -7153,6 +7777,42 @@
         "index": 1,
         "id": "us_an_alr_46_v3",
         "blk": "gamedata/sensors/us_an_alr_46_v3.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "f_4f_kws_lv_wtd61",
+    "hasRadarPage": true,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "us_an_apg_65gy",
+    "radarDmPart": "radar_dm",
+    "esmCount": 0,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "us_an_apg_65gy",
+        "blk": "gamedata/sensors/us_an_apg_65gy.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "us_an_alr_68_v_3",
+        "blk": "gamedata/sensors/us_an_alr_68_v_3.blk",
         "dmPart": "",
         "node": "",
         "external": false,
@@ -11904,6 +12564,66 @@
     ]
   },
   {
+    "unitId": "j_15",
+    "hasRadarPage": true,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "cn_type_1493_pd",
+    "radarDmPart": "radar_dm",
+    "esmCount": 1,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "cn_type_1493_pd",
+        "blk": "gamedata/sensors/cn_type_1493_pd.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "cn_rwr_esm",
+        "blk": "gamedata/sensors/cn_rwr_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "cn_kj8602a",
+        "blk": "gamedata/sensors/cn_kj8602a.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "cn_s740",
+        "blk": "gamedata/sensors/cn_s740.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "mlws",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
     "unitId": "j_15t",
     "hasRadarPage": true,
     "hasRadarDm": true,
@@ -12087,6 +12807,78 @@
         "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
         "dmPart": "",
         "node": "optic1_gun",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "j_35",
+    "hasRadarPage": false,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "cn_klj_j35",
+    "radarDmPart": "radar_dm",
+    "esmCount": 1,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "cn_klj_j35",
+        "blk": "gamedata/sensors/cn_klj_j35.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "cn_rwr_esm",
+        "blk": "gamedata/sensors/cn_rwr_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "cn_krkz2200",
+        "blk": "gamedata/sensors/cn_krkz2200.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "ir_tracker_tgp",
+        "blk": "gamedata/sensors/ir_tracker_tgp.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "radar",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 4,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "",
         "external": false,
         "type": "lds",
         "ir": true,
@@ -15576,6 +16368,66 @@
     ]
   },
   {
+    "unitId": "mig_29k_india",
+    "hasRadarPage": false,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "su_n_010me_ols_ue",
+    "radarDmPart": "radar1_dm",
+    "esmCount": 2,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "su_n_010me_ols_ue",
+        "blk": "gamedata/sensors/su_n_010me_ols_ue.blk",
+        "dmPart": "radar1_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "su_spo_150_esm",
+        "blk": "gamedata/sensors/su_spo_150_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "su_spo-150",
+        "blk": "gamedata/sensors/su_spo-150.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
     "unitId": "mig_29kr_9_41r",
     "hasRadarPage": false,
     "hasRadarDm": true,
@@ -15689,6 +16541,78 @@
         "node": "",
         "external": false,
         "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "mig_29m2_egypt",
+    "hasRadarPage": false,
+    "hasRadarDm": false,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "su_n_010me_ols_ue",
+    "radarDmPart": "radar1_dm",
+    "esmCount": 2,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "su_n_010me_ols_ue",
+        "blk": "gamedata/sensors/su_n_010me_ols_ue.blk",
+        "dmPart": "radar1_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "su_spo_150_esm",
+        "blk": "gamedata/sensors/su_spo_150_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "su_spo-150m_02",
+        "blk": "gamedata/sensors/su_spo-150m_02.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 4,
+        "id": "su_mig_35_lws",
+        "blk": "gamedata/sensors/su_mig_35_lws.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "lws",
         "ir": true,
         "passive": false,
         "radioRadar": false
@@ -16082,18 +17006,18 @@
   {
     "unitId": "mig-17p_lim_5p",
     "hasRadarPage": true,
-    "hasRadarDm": true,
+    "hasRadarDm": false,
     "radarCount": 2,
     "radarIndex": 0,
     "radarId": "su_rp-5_search",
-    "radarDmPart": "radar_dm",
+    "radarDmPart": "radar1_dm",
     "esmCount": 1,
     "sensors": [
       {
         "index": 0,
         "id": "su_rp-5_search",
         "blk": "gamedata/sensors/su_rp-5_search.blk",
-        "dmPart": "radar_dm",
+        "dmPart": "radar1_dm",
         "node": "",
         "external": false,
         "type": "radar",
@@ -16105,7 +17029,7 @@
         "index": 1,
         "id": "su_rp-5_track",
         "blk": "gamedata/sensors/su_rp-5_track.blk",
-        "dmPart": "radar_dm",
+        "dmPart": "radar1_dm",
         "node": "",
         "external": false,
         "type": "radar",
@@ -16130,18 +17054,18 @@
   {
     "unitId": "mig-17pf_hungary",
     "hasRadarPage": true,
-    "hasRadarDm": true,
+    "hasRadarDm": false,
     "radarCount": 2,
     "radarIndex": 0,
     "radarId": "su_rp-5_search",
-    "radarDmPart": "radar_dm",
+    "radarDmPart": "radar1_dm",
     "esmCount": 1,
     "sensors": [
       {
         "index": 0,
         "id": "su_rp-5_search",
         "blk": "gamedata/sensors/su_rp-5_search.blk",
-        "dmPart": "radar_dm",
+        "dmPart": "radar1_dm",
         "node": "",
         "external": false,
         "type": "radar",
@@ -16153,7 +17077,7 @@
         "index": 1,
         "id": "su_rp-5_track",
         "blk": "gamedata/sensors/su_rp-5_track.blk",
-        "dmPart": "radar_dm",
+        "dmPart": "radar1_dm",
         "node": "",
         "external": false,
         "type": "radar",
@@ -16931,6 +17855,66 @@
       },
       {
         "index": 2,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "mirage_2000_9ead_uae",
+    "hasRadarPage": true,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "fr_thales_rdy",
+    "radarDmPart": "radar_dm",
+    "esmCount": 1,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "fr_thales_rdy",
+        "blk": "gamedata/sensors/fr_thales_rdy.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "fr_serval_rwr",
+        "blk": "gamedata/sensors/fr_serval_rwr.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "ir_tracker_tgp",
+        "blk": "gamedata/sensors/ir_tracker_tgp.blk",
+        "dmPart": "",
+        "node": "optic3_gun",
+        "external": false,
+        "type": "radar",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
         "id": "laserdesignatorsensor",
         "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
         "dmPart": "",
@@ -19711,7 +20695,7 @@
     "radarIndex": 0,
     "radarId": "sw_es_05",
     "radarDmPart": "radar_dm",
-    "esmCount": 0,
+    "esmCount": 1,
     "sensors": [
       {
         "index": 0,
@@ -19727,14 +20711,14 @@
       },
       {
         "index": 1,
-        "id": "swd_bow_21",
-        "blk": "gamedata/sensors/swd_bow_21.blk",
+        "id": "swd_arexis_rwr",
+        "blk": "gamedata/sensors/swd_arexis_rwr.blk",
         "dmPart": "",
         "node": "",
         "external": false,
         "type": "rwr",
         "ir": true,
-        "passive": false,
+        "passive": true,
         "radioRadar": false
       },
       {
@@ -20233,6 +21217,42 @@
   },
   {
     "unitId": "su_22m4_de_wtd61",
+    "hasRadarPage": false,
+    "hasRadarDm": true,
+    "radarCount": 0,
+    "radarIndex": null,
+    "radarId": "",
+    "radarDmPart": "",
+    "esmCount": 1,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "su_spo-15lm",
+        "blk": "gamedata/sensors/su_spo-15lm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 1,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "su_22m4_iriaf",
     "hasRadarPage": false,
     "hasRadarDm": true,
     "radarCount": 0,
@@ -21305,6 +22325,90 @@
         "node": "",
         "external": false,
         "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      }
+    ]
+  },
+  {
+    "unitId": "su_35s",
+    "hasRadarPage": true,
+    "hasRadarDm": true,
+    "radarCount": 1,
+    "radarIndex": 0,
+    "radarId": "su_n_035e_ols_35",
+    "radarDmPart": "radar_dm",
+    "esmCount": 2,
+    "sensors": [
+      {
+        "index": 0,
+        "id": "su_n_035e_ols_35",
+        "blk": "gamedata/sensors/su_n_035e_ols_35.blk",
+        "dmPart": "radar_dm",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": false,
+        "radioRadar": true
+      },
+      {
+        "index": 1,
+        "id": "su_spo_150_esm",
+        "blk": "gamedata/sensors/su_spo_150_esm.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "radar",
+        "ir": false,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 2,
+        "id": "su_spo-150-35",
+        "blk": "gamedata/sensors/su_spo-150-35.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "rwr",
+        "ir": true,
+        "passive": true,
+        "radioRadar": false
+      },
+      {
+        "index": 3,
+        "id": "laserdesignatorsensor",
+        "blk": "gamedata/sensors/LaserDesignatorSensor.blk",
+        "dmPart": "",
+        "node": "optic3_gun",
+        "external": false,
+        "type": "lds",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 4,
+        "id": "ir_tracker_tgp",
+        "blk": "gamedata/sensors/ir_tracker_tgp.blk",
+        "dmPart": "",
+        "node": "optic1_gun",
+        "external": false,
+        "type": "radar",
+        "ir": true,
+        "passive": false,
+        "radioRadar": false
+      },
+      {
+        "index": 5,
+        "id": "su_su_35s_lws",
+        "blk": "gamedata/sensors/su_su_35s_lws.blk",
+        "dmPart": "",
+        "node": "",
+        "external": false,
+        "type": "lws",
         "ir": true,
         "passive": false,
         "radioRadar": false

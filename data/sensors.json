@@ -180,6 +180,18 @@
     "domain": ""
   },
   {
+    "id": "cn_j_35_mlws",
+    "display": "MLWS",
+    "band": "",
+    "role": "",
+    "rangeMax": "",
+    "type": "mlws",
+    "fsm": "",
+    "weaponTargetsMax": "",
+    "irst": "",
+    "domain": ""
+  },
+  {
     "id": "cn_jl_10a",
     "display": "JL-10A",
     "band": 8,
@@ -271,6 +283,18 @@
     "rangeMax": 200000,
     "type": "radar",
     "fsm": "gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,track,tws,velocityLock",
+    "weaponTargetsMax": 8,
+    "irst": 1,
+    "domain": ""
+  },
+  {
+    "id": "cn_klj_j35",
+    "display": "KLJ-35",
+    "band": 8,
+    "role": "search",
+    "rangeMax": 150000,
+    "type": "radar",
+    "fsm": "gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws",
     "weaponTargetsMax": 8,
     "irst": 1,
     "domain": ""
@@ -1548,6 +1572,18 @@
     "domain": ""
   },
   {
+    "id": "jp_mmpm_track",
+    "display": "MMPM TA",
+    "band": 10,
+    "role": "search",
+    "rangeMax": 10000,
+    "type": "radar",
+    "fsm": "lock,search,searchModes,track",
+    "weaponTargetsMax": "",
+    "irst": "",
+    "domain": ""
+  },
+  {
     "id": "jp_type_03_search",
     "display": "Type 03 TA",
     "band": 5,
@@ -1869,6 +1905,18 @@
     "fsm": "lock,radarTrack,track",
     "weaponTargetsMax": 4,
     "irst": 1,
+    "domain": ""
+  },
+  {
+    "id": "su_3ts51_garpun_rubezh_search_and_track_ai",
+    "display": "3Ts25 Garpun",
+    "band": 0,
+    "role": "search",
+    "rangeMax": 150000,
+    "type": "radar",
+    "fsm": "lock,search,standbyOrSearch,track",
+    "weaponTargetsMax": "",
+    "irst": "",
     "domain": ""
   },
   {
@@ -2340,6 +2388,18 @@
     "domain": ""
   },
   {
+    "id": "su_mig_29_m_2_mlws",
+    "display": "MLWS",
+    "band": "",
+    "role": "",
+    "rangeMax": "",
+    "type": "mlws",
+    "fsm": "",
+    "weaponTargetsMax": "",
+    "irst": "",
+    "domain": ""
+  },
+  {
     "id": "su_mig_35_lws",
     "display": "LWS",
     "band": "",
@@ -2454,7 +2514,7 @@
     "role": "search",
     "rangeMax": 55000,
     "type": "radar",
-    "fsm": "gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws",
+    "fsm": "gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws,velocityLock",
     "weaponTargetsMax": 4,
     "irst": 1,
     "domain": ""
@@ -2466,7 +2526,19 @@
     "role": "search",
     "rangeMax": 55000,
     "type": "radar",
-    "fsm": "gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws",
+    "fsm": "gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws,velocityLock",
+    "weaponTargetsMax": 4,
+    "irst": 1,
+    "domain": ""
+  },
+  {
+    "id": "su_n_010me_ols_ue",
+    "display": "N010",
+    "band": 8,
+    "role": "search",
+    "rangeMax": 55000,
+    "type": "radar",
+    "fsm": "gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws,velocityLock",
     "weaponTargetsMax": 4,
     "irst": 1,
     "domain": ""
@@ -2545,6 +2617,18 @@
   },
   {
     "id": "su_n_035e",
+    "display": "N035",
+    "band": 8,
+    "role": "search",
+    "rangeMax": 300000,
+    "type": "radar",
+    "fsm": "gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,track,tws,velocityLock",
+    "weaponTargetsMax": 8,
+    "irst": 1,
+    "domain": ""
+  },
+  {
+    "id": "su_n_035e_ols_35",
     "display": "N035",
     "band": 8,
     "role": "search",
@@ -2904,6 +2988,18 @@
     "domain": ""
   },
   {
+    "id": "su_spo-150-35",
+    "display": "SPO-150-35",
+    "band": "",
+    "role": "",
+    "rangeMax": "",
+    "type": "rwr",
+    "fsm": "",
+    "weaponTargetsMax": "",
+    "irst": "",
+    "domain": ""
+  },
+  {
     "id": "su_spo-150m_02",
     "display": "SPO-150M-02",
     "band": "",
@@ -3007,6 +3103,30 @@
     "rangeMax": 7000,
     "type": "radar",
     "fsm": "lock,track",
+    "weaponTargetsMax": "",
+    "irst": "",
+    "domain": ""
+  },
+  {
+    "id": "su_su_35s_lws",
+    "display": "LWS",
+    "band": "",
+    "role": "",
+    "rangeMax": "",
+    "type": "lws",
+    "fsm": "",
+    "weaponTargetsMax": "",
+    "irst": "",
+    "domain": ""
+  },
+  {
+    "id": "su_su_35s_mlws",
+    "display": "MLWS",
+    "band": "",
+    "role": "",
+    "rangeMax": "",
+    "type": "mlws",
+    "fsm": "",
     "weaponTargetsMax": "",
     "irst": "",
     "domain": ""
@@ -3350,6 +3470,18 @@
   {
     "id": "swd_ar830",
     "display": "AR830",
+    "band": "",
+    "role": "",
+    "rangeMax": "",
+    "type": "rwr",
+    "fsm": "",
+    "weaponTargetsMax": "",
+    "irst": "",
+    "domain": ""
+  },
+  {
+    "id": "swd_arexis_rwr",
+    "display": "Arexis",
     "band": "",
     "role": "",
     "rangeMax": "",
@@ -4038,6 +4170,18 @@
     "role": "",
     "rangeMax": "",
     "type": "lws",
+    "fsm": "",
+    "weaponTargetsMax": "",
+    "irst": "",
+    "domain": ""
+  },
+  {
+    "id": "us_an_aaq_37_das",
+    "display": "AN/AAQ-37",
+    "band": "",
+    "role": "",
+    "rangeMax": "",
+    "type": "mlws",
     "fsm": "",
     "weaponTargetsMax": "",
     "irst": "",
@@ -4968,6 +5112,30 @@
     "domain": ""
   },
   {
+    "id": "us_an_apg_81",
+    "display": "AN/APG-81",
+    "band": 8,
+    "role": "search",
+    "rangeMax": 150000,
+    "type": "radar",
+    "fsm": "gtmTrack,helmetDesignation,illumination,irstSearchModes,irstTrack,lock,main,radarAcmHmdTrack,radarBvrLock,radarBvrTrack,radarSearchModes,search,sensorTypes,tws",
+    "weaponTargetsMax": 8,
+    "irst": 1,
+    "domain": ""
+  },
+  {
+    "id": "us_an_apg_81_esm",
+    "display": "AN/APG-81 ESM",
+    "band": 2,
+    "role": "search",
+    "rangeMax": 250000,
+    "type": "radar",
+    "fsm": "lock,track,tws",
+    "weaponTargetsMax": "",
+    "irst": "",
+    "domain": ""
+  },
+  {
     "id": "us_an_apg_82_v_1",
     "display": "AN/APG-63",
     "band": 8,
@@ -5431,6 +5599,18 @@
     "rangeMax": 250000,
     "type": "radar",
     "fsm": "lock,track,tws",
+    "weaponTargetsMax": "",
+    "irst": "",
+    "domain": ""
+  },
+  {
+    "id": "us_an_asq_239",
+    "display": "AN/ASQ-239",
+    "band": "",
+    "role": "",
+    "rangeMax": "",
+    "type": "rwr",
+    "fsm": "",
     "weaponTargetsMax": "",
     "irst": "",
     "domain": ""

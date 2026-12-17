@@ -116,6 +116,11 @@
   },
   {
     "aircraftId": "a_10a_early",
+    "presetId": "a_10a_early_bl755",
+    "name": "10x bl755"
+  },
+  {
+    "aircraftId": "a_10a_early",
     "presetId": "a_10a_early_cbu_87b",
     "name": "10x cbu 87b"
   },
@@ -198,6 +203,11 @@
     "aircraftId": "a_10a_late",
     "presetId": "a_10a_late_2000lb_mk_84_air",
     "name": "6x us 2000lb mk 84 ldgp air"
+  },
+  {
+    "aircraftId": "a_10a_late",
+    "presetId": "a_10a_late_bl755",
+    "name": "10x bl755"
   },
   {
     "aircraftId": "a_10a_late",
@@ -4087,7 +4097,7 @@
   {
     "aircraftId": "amx",
     "presetId": "amx_bl755",
-    "name": "4x bl755; bl755 fuse"
+    "name": "2x bl755; 2x bl755 x2; bl755 x2 fuse"
   },
   {
     "aircraftId": "amx",
@@ -4506,6 +4516,16 @@
   },
   {
     "aircraftId": "av_8b_na",
+    "presetId": "av_8b_plus_agm_154c1",
+    "name": "4x agm 154c1"
+  },
+  {
+    "aircraftId": "av_8b_na",
+    "presetId": "av_8b_plus_agm_154a",
+    "name": "4x agm 154a"
+  },
+  {
+    "aircraftId": "av_8b_na",
     "presetId": "av_8b_plus_gbu_16_aim_9l",
     "name": "2x aim9l default; 4x us gbu 16; litening pod"
   },
@@ -4636,6 +4656,16 @@
   },
   {
     "aircraftId": "av_8b_plus",
+    "presetId": "av_8b_plus_agm_154c1",
+    "name": "4x agm 154c1"
+  },
+  {
+    "aircraftId": "av_8b_plus",
+    "presetId": "av_8b_plus_agm_154a",
+    "name": "4x agm 154a"
+  },
+  {
+    "aircraftId": "av_8b_plus",
     "presetId": "av_8b_plus_agm_65d",
     "name": "4x agm 65d"
   },
@@ -4761,6 +4791,16 @@
   },
   {
     "aircraftId": "av_8b_plus_italy",
+    "presetId": "av_8b_plus_agm_154c1",
+    "name": "4x agm 154c1"
+  },
+  {
+    "aircraftId": "av_8b_plus_italy",
+    "presetId": "av_8b_plus_agm_154a",
+    "name": "4x agm 154a"
+  },
+  {
+    "aircraftId": "av_8b_plus_italy",
     "presetId": "av_8b_plus_agm_65d",
     "name": "4x agm 65d"
   },
@@ -4851,6 +4891,11 @@
   },
   {
     "aircraftId": "av_8s_late_thailand",
+    "presetId": "av_8s_late_thailand_bl755",
+    "name": "2x bl755; ltc"
+  },
+  {
+    "aircraftId": "av_8s_late_thailand",
     "presetId": "av_8s_late_thailand_aim9l",
     "name": "aim9l x2 left wing; aim9l x2 right wing"
   },
@@ -4908,6 +4953,11 @@
     "aircraftId": "av_8s_thailand",
     "presetId": "av_8s_thailand_default",
     "name": "2x aim9p"
+  },
+  {
+    "aircraftId": "av_8s_thailand",
+    "presetId": "av_8s_thailand_bl755",
+    "name": "2x aim9p; 2x bl755; ltc"
   },
   {
     "aircraftId": "av_8s_thailand",
@@ -7516,6 +7566,11 @@
   },
   {
     "aircraftId": "buccaneer_s1",
+    "presetId": "buccaneer_s1_bl755",
+    "name": "bl755 slot1; bl755 slot2; bl755 slot3; bl755 slot4; bl755 slot5"
+  },
+  {
+    "aircraftId": "buccaneer_s1",
     "presetId": "buccaneer_s1_1000lb_bombs_n117",
     "name": "4x 1000lbs n117; 1000lbs centr n117"
   },
@@ -7548,6 +7603,11 @@
     "aircraftId": "buccaneer_s2",
     "presetId": "buccaneer_s2_default",
     "name": "4x 500lbs mer"
+  },
+  {
+    "aircraftId": "buccaneer_s2",
+    "presetId": "buccaneer_s2_bl755",
+    "name": "bl755 slot1; bl755 slot2; bl755 slot3; bl755 slot4; bl755 slot5"
   },
   {
     "aircraftId": "buccaneer_s2",
@@ -7933,6 +7993,11 @@
     "aircraftId": "cf_188a_canada",
     "presetId": "cf_188a_mk83_air",
     "name": "2x aim 9l default; us mk83 air x2 slot2; us mk83 air x2 slot3; aim 7p default slot4; us mk83 air x1 slot5; aim 7p default slot6; us mk83 air x2 slot7; us mk83 air x2 slot8"
+  },
+  {
+    "aircraftId": "cf_188a_canada",
+    "presetId": "cf_188a_canada_bl755",
+    "name": "2x aim 9l default; 4x bl755; aim 7p default slot4; aim 7p default slot6"
   },
   {
     "aircraftId": "cf_188a_canada",
@@ -9187,7 +9252,12 @@
   {
     "aircraftId": "ef_2000_aesa",
     "presetId": "ef_2000_aesa_default",
-    "name": "aim 9m default slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; aim 9m default slot13"
+    "name": "de aim2000 iris t slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; de aim2000 iris t slot13"
+  },
+  {
+    "aircraftId": "ef_2000_aesa",
+    "presetId": "ef_2000_aesa_bl755",
+    "name": "bl755 slot2; bl755 slot3; bl755 slot4 x2; bl755 slot10 x2; bl755 slot11; bl755 slot12"
   },
   {
     "aircraftId": "ef_2000_aesa",
@@ -9198,6 +9268,11 @@
     "aircraftId": "ef_2000_aesa",
     "presetId": "ef_2000_aesa_aim_9m_x2",
     "name": "aim 9m default slot1; aim 9m slot2 x2; aim 9m slot12 x2; aim 9m default slot13"
+  },
+  {
+    "aircraftId": "ef_2000_aesa",
+    "presetId": "ef_2000_aesa_de_aim2000_iris_t_x2",
+    "name": "de aim2000 iris t slot1; de aim2000 iris t slot2 x2; de aim2000 iris t slot12 x2; de aim2000 iris t slot13"
   },
   {
     "aircraftId": "ef_2000_aesa",
@@ -9266,6 +9341,11 @@
   },
   {
     "aircraftId": "ef_2000_block_10",
+    "presetId": "ef_2000_block_10_bl755",
+    "name": "bl755 slot2; bl755 slot3; bl755 slot4 x2; bl755 slot10 x2; bl755 slot11; bl755 slot12"
+  },
+  {
+    "aircraftId": "ef_2000_block_10",
     "presetId": "ef_2000_block_10_aim_9m",
     "name": "aim 9m default slot1; aim 9m slot2; aim 9m slot12; aim 9m default slot13"
   },
@@ -9273,6 +9353,11 @@
     "aircraftId": "ef_2000_block_10",
     "presetId": "ef_2000_block_10_aim_9m_x2",
     "name": "aim 9m default slot1; aim 9m slot2 x2; aim 9m slot12 x2; aim 9m default slot13"
+  },
+  {
+    "aircraftId": "ef_2000_block_10",
+    "presetId": "ef_2000_block_10_de_aim2000_iris_t_x2",
+    "name": "de aim2000 iris t slot1; de aim2000 iris t slot2 x2; de aim2000 iris t slot12 x2; de aim2000 iris t slot13"
   },
   {
     "aircraftId": "ef_2000_block_10",
@@ -9336,8 +9421,18 @@
   },
   {
     "aircraftId": "ef_2000_fgr4",
+    "presetId": "ef_2000_fgr4_bl755",
+    "name": "bl755 slot2; bl755 slot3; bl755 slot4 x2; bl755 slot10 x2; bl755 slot11; bl755 slot12"
+  },
+  {
+    "aircraftId": "ef_2000_fgr4",
     "presetId": "typhoon_fgr4_aim_9m",
     "name": "aim 9m default slot1; aim 9m slot2 x2; aim 9m slot12 x2; aim 9m default slot13"
+  },
+  {
+    "aircraftId": "ef_2000_fgr4",
+    "presetId": "typhoon_fgr4_uk_aim132_asraam_x2",
+    "name": "uk aim132 asraam slot1; uk aim132 asraam slot2 x2; uk aim132 asraam slot12 x2; uk aim132 asraam slot13"
   },
   {
     "aircraftId": "ef_2000_fgr4",
@@ -9402,7 +9497,12 @@
   {
     "aircraftId": "ef_2000_typhoon_aesa",
     "presetId": "ef_2000_aesa_default",
-    "name": "aim 9m default slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; aim 9m default slot13"
+    "name": "uk aim132 asraam slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; uk aim132 asraam slot13"
+  },
+  {
+    "aircraftId": "ef_2000_typhoon_aesa",
+    "presetId": "ef_2000_typhoon_aesa_bl755",
+    "name": "bl755 slot2; bl755 slot3; bl755 slot4 x2; bl755 slot10 x2; bl755 slot11; bl755 slot12"
   },
   {
     "aircraftId": "ef_2000_typhoon_aesa",
@@ -9413,6 +9513,11 @@
     "aircraftId": "ef_2000_typhoon_aesa",
     "presetId": "ef_2000_aesa_aim_9m_x2",
     "name": "aim 9m default slot1; aim 9m slot2 x2; aim 9m slot12 x2; aim 9m default slot13"
+  },
+  {
+    "aircraftId": "ef_2000_typhoon_aesa",
+    "presetId": "ef_2000_typhoon_aesa_uk_aim132_asraam_x2",
+    "name": "uk aim132 asraam slot1; uk aim132 asraam slot2 x2; uk aim132 asraam slot12 x2; uk aim132 asraam slot13"
   },
   {
     "aircraftId": "ef_2000_typhoon_aesa",
@@ -9486,8 +9591,18 @@
   },
   {
     "aircraftId": "ef_2000a",
+    "presetId": "ef_2000a_bl755",
+    "name": "bl755 slot2; bl755 slot3; bl755 slot4 x2; bl755 slot10 x2; bl755 slot11; bl755 slot12"
+  },
+  {
+    "aircraftId": "ef_2000a",
     "presetId": "f_2000a_aim_9m",
     "name": "aim 9m default slot1; aim 9m slot2 x2; aim 9m slot12 x2; aim 9m default slot13"
+  },
+  {
+    "aircraftId": "ef_2000a",
+    "presetId": "f_2000a_de_aim2000_iris_t_x2",
+    "name": "de aim2000 iris t slot1; de aim2000 iris t slot2 x2; de aim2000 iris t slot12 x2; de aim2000 iris t slot13"
   },
   {
     "aircraftId": "ef_2000a",
@@ -9542,7 +9657,12 @@
   {
     "aircraftId": "ef_2000a_aesa",
     "presetId": "ef_2000_aesa_default",
-    "name": "aim 9m default slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; aim 9m default slot13"
+    "name": "de aim2000 iris t slot1; ptb 1; aim 120 default slot6; ptb 2; aim 120 default slot8; ptb 3; de aim2000 iris t slot13"
+  },
+  {
+    "aircraftId": "ef_2000a_aesa",
+    "presetId": "ef_2000a_aesa_bl755",
+    "name": "bl755 slot2; bl755 slot3; bl755 slot4 x2; bl755 slot10 x2; bl755 slot11; bl755 slot12"
   },
   {
     "aircraftId": "ef_2000a_aesa",
@@ -9553,6 +9673,11 @@
     "aircraftId": "ef_2000a_aesa",
     "presetId": "ef_2000_aesa_aim_9m_x2",
     "name": "aim 9m default slot1; aim 9m slot2 x2; aim 9m slot12 x2; aim 9m default slot13"
+  },
+  {
+    "aircraftId": "ef_2000a_aesa",
+    "presetId": "ef_2000_aesa_de_aim2000_iris_t_x2",
+    "name": "de aim2000 iris t slot1; de aim2000 iris t slot2 x2; de aim2000 iris t slot12 x2; de aim2000 iris t slot13"
   },
   {
     "aircraftId": "ef_2000a_aesa",
@@ -10296,6 +10421,11 @@
   },
   {
     "aircraftId": "f_111f",
+    "presetId": "f_111f_bl755",
+    "name": "4x bl755"
+  },
+  {
+    "aircraftId": "f_111f",
     "presetId": "f_111f_cbu_87b",
     "name": "bru 3a cbu 87b x4 left; 2x cbu 87b; bru 3a cbu 87b x4 right"
   },
@@ -10947,7 +11077,7 @@
   {
     "aircraftId": "f_15a",
     "presetId": "f_15a_aim_9l_default",
-    "name": "2x aim 9l default; 2x aim 7m default"
+    "name": "2x aim 9l default; aim 7m slot4 default; aim 7m slot8 default"
   },
   {
     "aircraftId": "f_15a",
@@ -10962,7 +11092,7 @@
   {
     "aircraftId": "f_15a",
     "presetId": "f_15a_aim_7m",
-    "name": "2x aim 7m default; 2x aim 7m"
+    "name": "aim 7m slot4 default; aim 7m slot5; aim 7m slot7; aim 7m slot8 default"
   },
   {
     "aircraftId": "f_15a",
@@ -11002,7 +11132,7 @@
   {
     "aircraftId": "f_15a_iaf",
     "presetId": "f_15a_aim_9l_default",
-    "name": "2x aim 9l default; 2x aim 7m default"
+    "name": "2x aim 9l default; aim 7m slot4 default; aim 7m slot8 default"
   },
   {
     "aircraftId": "f_15a_iaf",
@@ -11022,7 +11152,7 @@
   {
     "aircraftId": "f_15a_iaf",
     "presetId": "f_15a_aim_7m",
-    "name": "2x aim 7m default; 2x aim 7m"
+    "name": "aim 7m slot4 default; aim 7m slot5; aim 7m slot7; aim 7m slot8 default"
   },
   {
     "aircraftId": "f_15a_iaf",
@@ -11167,12 +11297,17 @@
   {
     "aircraftId": "f_15c_golden_eagle",
     "presetId": "f_15c_golden_eagle_aim_9m_default",
-    "name": "aim 9m slot1; aim 120d slot3 default; aim 120d slot11 default; aim 9m slot13"
+    "name": "aim 9x slot1; aim 120d slot3 default; aim 120d slot11 default; aim 9x slot13"
   },
   {
     "aircraftId": "f_15c_golden_eagle",
     "presetId": "f_15c_golden_eagle_aim_9m",
     "name": "aim 9m slot1 bol; aim 9m slot3 bol; aim 9m slot11 bol; aim 9m slot13 bol"
+  },
+  {
+    "aircraftId": "f_15c_golden_eagle",
+    "presetId": "f_15c_golden_eagle_aim_9x",
+    "name": "aim 9x slot1 bol; aim 9x slot3 bol; aim 9x slot11 bol; aim 9x slot13 bol"
   },
   {
     "aircraftId": "f_15c_golden_eagle",
@@ -11531,6 +11666,16 @@
   },
   {
     "aircraftId": "f_15e",
+    "presetId": "f_15e_agm_154c1",
+    "name": "agm 154c1 slot2; agm 154c1 slot5; ltc left; agm 154c1 slot7; agm 154c1 slot9; agm 154c1 slot12"
+  },
+  {
+    "aircraftId": "f_15e",
+    "presetId": "f_15e_agm_154a",
+    "name": "agm 154a slot2; agm 154a slot5; ltc left; agm 154a slot7; agm 154a slot9; agm 154a slot12"
+  },
+  {
+    "aircraftId": "f_15e",
     "presetId": "f_15e_agm_65d",
     "name": "3x agm 65d x3; ltc left"
   },
@@ -11592,12 +11737,17 @@
   {
     "aircraftId": "f_15ex",
     "presetId": "f_15ex_default",
-    "name": "aim 9m default slot2; ptb left; aim 120c default slot4; fueltank fuse slot6; ltc left; ptb fuse; fueltank fuse slot10; aim 120c default slot12; ptb right; aim 9m default slot14"
+    "name": "aim 9x default slot2; ptb left; aim 120c default slot4; fueltank fuse slot6; ltc left; ptb fuse; fueltank fuse slot10; aim 120c default slot12; ptb right; aim 9x default slot14"
   },
   {
     "aircraftId": "f_15ex",
     "presetId": "f_15ex_aim_9m",
     "name": "aim 9m slot1; aim 9m default slot2; aim 9m slot4; aim 9m slot12; aim 9m default slot14; aim 9m slot15"
+  },
+  {
+    "aircraftId": "f_15ex",
+    "presetId": "f_15ex_aim_9x",
+    "name": "aim 9x slot1; aim 9x default slot2; aim 9x slot4; aim 9x slot12; aim 9x default slot14; aim 9x slot15"
   },
   {
     "aircraftId": "f_15ex",
@@ -11642,7 +11792,7 @@
   {
     "aircraftId": "f_15ex",
     "presetId": "f_15ex_cbu_87b_wings",
-    "name": "mer cbu 87b x4 slot3; ltc left; mer cbu 87b x4 slot13"
+    "name": "mer cbu 87b x4 slot3; us cbu 87b x3 tank slot6; ltc left; us cbu 87b x3 tank slot10; mer cbu 87b x4 slot13"
   },
   {
     "aircraftId": "f_15ex",
@@ -11693,6 +11843,16 @@
     "aircraftId": "f_15ex",
     "presetId": "f_15ex_agm_154a1",
     "name": "agm 154a1 slot3; agm 154a1 slot6; agm 154a1 slot8; agm 154a1 slot10; agm 154a1 slot13"
+  },
+  {
+    "aircraftId": "f_15ex",
+    "presetId": "f_15ex_agm_154c1",
+    "name": "agm 154c1 slot3; agm 154c1 slot6; agm 154c1 slot8; agm 154c1 slot10; agm 154c1 slot13"
+  },
+  {
+    "aircraftId": "f_15ex",
+    "presetId": "f_15ex_agm_154a",
+    "name": "agm 154a slot3; agm 154a slot6; agm 154a slot8; agm 154a slot10; agm 154a slot13"
   },
   {
     "aircraftId": "f_15ex",
@@ -11778,6 +11938,11 @@
     "aircraftId": "f_15i_raam",
     "presetId": "f_15i_raam_aim_9m",
     "name": "aim 9m slot1; aim 9m slot3; ltc left; aim 9m slot11; 2x aim 9m slot13"
+  },
+  {
+    "aircraftId": "f_15i_raam",
+    "presetId": "f_15i_raam_python_4",
+    "name": "python 4 slot1; python 4 slot3; ltc left; python 4 slot11; python 4 slot13"
   },
   {
     "aircraftId": "f_15i_raam",
@@ -11912,12 +12077,17 @@
   {
     "aircraftId": "f_15ia",
     "presetId": "f_15ia_default",
-    "name": "aim 9m default slot2; ptb left; aim 120c default slot4; fueltank fuse slot6; ltc left; ptb fuse; fueltank fuse slot10; aim 120c default slot12; ptb right; aim 9m default slot14"
+    "name": "python 5 slot2; ptb left; aim 120c default slot4; fueltank fuse slot6; ltc left; ptb fuse; fueltank fuse slot10; aim 120c default slot12; ptb right; python 5 slot14"
   },
   {
     "aircraftId": "f_15ia",
     "presetId": "f_15ia_aim_9m",
     "name": "aim 9m slot1; aim 9m default slot2; aim 9m slot4; aim 9m slot12; aim 9m default slot14; aim 9m slot15"
+  },
+  {
+    "aircraftId": "f_15ia",
+    "presetId": "f_15ia_python_5",
+    "name": "python 5 slot1; python 5 slot2; python 5 slot4; python 5 slot12; python 5 slot14; python 5 slot15"
   },
   {
     "aircraftId": "f_15ia",
@@ -12007,7 +12177,7 @@
   {
     "aircraftId": "f_15ia",
     "presetId": "f_15ia_cbu_58b_wings",
-    "name": "mer cbu 58b x4 slot3; ltc left; mer cbu 58b x4 slot13"
+    "name": "mer cbu 58b x4 slot3; us cbu 58b x3 tank slot6; ltc left; us cbu 58b x3 tank slot10; mer cbu 58b x4 slot13"
   },
   {
     "aircraftId": "f_15ia",
@@ -12053,6 +12223,16 @@
     "aircraftId": "f_15ia",
     "presetId": "f_15ia_agm_154a1",
     "name": "agm 154a1 slot3; agm 154a1 slot6; agm 154a1 slot8; agm 154a1 slot10; agm 154a1 slot13"
+  },
+  {
+    "aircraftId": "f_15ia",
+    "presetId": "f_15ia_agm_154c1",
+    "name": "agm 154c1 slot3; agm 154c1 slot6; agm 154c1 slot8; agm 154c1 slot10; agm 154c1 slot13"
+  },
+  {
+    "aircraftId": "f_15ia",
+    "presetId": "f_15ia_agm_154a",
+    "name": "agm 154a slot3; agm 154a slot6; agm 154a slot8; agm 154a slot10; agm 154a slot13"
   },
   {
     "aircraftId": "f_15ia",
@@ -12107,7 +12287,7 @@
   {
     "aircraftId": "f_15j",
     "presetId": "f_15a_aim_9l_default",
-    "name": "2x aim 9l default; 2x aim 7m default"
+    "name": "2x aim 9l default; aim 7m slot4 default; aim 7m slot8 default"
   },
   {
     "aircraftId": "f_15j",
@@ -12127,7 +12307,7 @@
   {
     "aircraftId": "f_15j",
     "presetId": "f_15a_aim_7m",
-    "name": "2x aim 7m default; 2x aim 7m"
+    "name": "aim 7m slot4 default; aim 7m slot5; aim 7m slot7; aim 7m slot8 default"
   },
   {
     "aircraftId": "f_15j",
@@ -12263,6 +12443,11 @@
     "aircraftId": "f_16a_block_10",
     "presetId": "f_16a_block_10_mk84_air",
     "name": "4x us mk84 air"
+  },
+  {
+    "aircraftId": "f_16a_block_10",
+    "presetId": "f_16a_block_10_bl755",
+    "name": "2x ter bl755; 2x bl755"
   },
   {
     "aircraftId": "f_16a_block_10",
@@ -12453,6 +12638,11 @@
     "aircraftId": "f_16a_block_10_norway",
     "presetId": "f_16a_block_10_norway_mk84_air",
     "name": "4x us mk84 air"
+  },
+  {
+    "aircraftId": "f_16a_block_10_norway",
+    "presetId": "f_16a_block_10_norway_bl755",
+    "name": "2x ter bl755; 2x bl755"
   },
   {
     "aircraftId": "f_16a_block_10_norway",
@@ -12716,6 +12906,16 @@
   },
   {
     "aircraftId": "f_16a_block_15_belgium",
+    "presetId": "f_16a_block_15_belgium_bl755",
+    "name": "2x ter bl755; 2x bl755"
+  },
+  {
+    "aircraftId": "f_16a_block_15_belgium",
+    "presetId": "f_16a_block_15_belgium_bl755_ltc",
+    "name": "ter bl755 left pids; 2x bl755; ter bl755 right pids"
+  },
+  {
+    "aircraftId": "f_16a_block_15_belgium",
     "presetId": "f_16a_block_15_belgium_cbu_58b",
     "name": "ter cbu 58b x2 left; mer cbu 58b x4 left; us cbu 58b; mer cbu 58b x4 right; ter cbu 58b x2 right"
   },
@@ -12808,6 +13008,11 @@
     "aircraftId": "f_16a_block_15_ocu_thailand",
     "presetId": "f_16a_block_15_ocu_thailand_default",
     "name": "2x python 3 wingtip default; 2x aim 120 default; ptb slot4; ptb; ptb slot7"
+  },
+  {
+    "aircraftId": "f_16a_block_15_ocu_thailand",
+    "presetId": "f_16a_block_15_ocu_thailand_bl755",
+    "name": "2x ter bl755; 2x bl755"
   },
   {
     "aircraftId": "f_16a_block_15_ocu_thailand",
@@ -13018,6 +13223,11 @@
     "aircraftId": "f_16a_block_5_netherlands",
     "presetId": "f_16a_block_10_mk84_air",
     "name": "4x us mk84 air"
+  },
+  {
+    "aircraftId": "f_16a_block_5_netherlands",
+    "presetId": "f_16a_block_5_netherlands_bl755",
+    "name": "2x ter bl755; 2x bl755"
   },
   {
     "aircraftId": "f_16a_block_5_netherlands",
@@ -13256,8 +13466,28 @@
   },
   {
     "aircraftId": "f_16a_block_72v_china",
+    "presetId": "f_16a_block_72v_china_agm154c1",
+    "name": "agm 154c1 x2 slot3; agm 154c1 x2 slot8"
+  },
+  {
+    "aircraftId": "f_16a_block_72v_china",
+    "presetId": "f_16a_block_72v_china_agm154a",
+    "name": "agm 154a x2 slot3; agm 154a x2 slot8"
+  },
+  {
+    "aircraftId": "f_16a_block_72v_china",
     "presetId": "f_16a_block_72v_china_agm154_pids",
     "name": "agm 154a1 x2 pids slot3; agm 154a1 x2 pids slot8"
+  },
+  {
+    "aircraftId": "f_16a_block_72v_china",
+    "presetId": "f_16a_block_72v_china_agm154c1_pids",
+    "name": "agm 154c1 x2 pids slot3; agm 154c1 x2 pids slot8"
+  },
+  {
+    "aircraftId": "f_16a_block_72v_china",
+    "presetId": "f_16a_block_72v_china_agm154a_pids",
+    "name": "agm 154a x2 pids slot3; agm 154a x2 pids slot8"
   },
   {
     "aircraftId": "f_16a_block_72v_china",
@@ -13428,6 +13658,16 @@
     "aircraftId": "f_16am_block_15_mlu_belgium",
     "presetId": "f_16am_block_15_mlu_belgium_mk84_air_pids",
     "name": "2x us mk84 air pids; 2x us mk84 air"
+  },
+  {
+    "aircraftId": "f_16am_block_15_mlu_belgium",
+    "presetId": "f_16am_block_15_mlu_belgium_bl755",
+    "name": "2x ter bl755; 2x bl755"
+  },
+  {
+    "aircraftId": "f_16am_block_15_mlu_belgium",
+    "presetId": "f_16am_block_15_mlu_belgium_bl755_ltc_maws",
+    "name": "ter bl755 left pids; 2x bl755; ter bl755 right pids"
   },
   {
     "aircraftId": "f_16am_block_15_mlu_belgium",
@@ -13636,6 +13876,16 @@
   },
   {
     "aircraftId": "f_16am_block_20_mlu_netherlands",
+    "presetId": "f_16am_block_20_mlu_netherlands_bl755",
+    "name": "2x ter bl755; 2x bl755"
+  },
+  {
+    "aircraftId": "f_16am_block_20_mlu_netherlands",
+    "presetId": "f_16am_block_20_mlu_netherlands_bl755_ltc_maws",
+    "name": "ter bl755 left pids; 2x bl755; ter bl755 right pids"
+  },
+  {
+    "aircraftId": "f_16am_block_20_mlu_netherlands",
     "presetId": "f_16am_block_20_mlu_netherlands_cbu_87b",
     "name": "2x aim 9m wingtip default; 2x aim 120a default; 2x ter cbu 87b x2 left; 2x ter cbu 87b x2 right"
   },
@@ -13816,6 +14066,16 @@
   },
   {
     "aircraftId": "f_16am_block_20_mlu_norway",
+    "presetId": "f_16am_block_20_mlu_norway_bl755",
+    "name": "2x ter bl755; 2x bl755"
+  },
+  {
+    "aircraftId": "f_16am_block_20_mlu_norway",
+    "presetId": "f_16am_block_20_mlu_norway_bl755_ltc_maws",
+    "name": "ter bl755 left pids; 2x bl755; ter bl755 right pids"
+  },
+  {
+    "aircraftId": "f_16am_block_20_mlu_norway",
     "presetId": "f_16am_block_15_mlu_belgium_cbu_87b",
     "name": "2x ter cbu 87b x2 left; 2x ter cbu 87b x2 right"
   },
@@ -13948,6 +14208,96 @@
     "aircraftId": "f_16am_block_20_mlu_norway",
     "presetId": "f_16am_block_20_mlu_norway_gbu_62_laser_pids",
     "name": "us gbu 62 laser x2 pids slot3; 2x us gbu 62 laser; sniper pod; us gbu 62 laser x2 pids slot8"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_default",
+    "name": "2x aim 9p5 wingtip default; 2x aim 120b default; 2x aim 120b; ptb slot4; ptb; ptb slot7"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_aim_9p5",
+    "name": "2x aim 9p5 wingtip default; 4x aim 9p5"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_aim_120b",
+    "name": "aim 120b wingtip left; 2x aim 120b default; 2x aim 120b; aim 120b wingtip right"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_lau_3",
+    "name": "2x aim 9p5 wingtip default; 2x aim 120b default; 2x ter lau 3a"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_lau_68",
+    "name": "2x aim 9p5 wingtip default; 2x aim 120b default; 2x us hydra 70 lau 68"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_agm65",
+    "name": "2x agm 65d"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_agm65_x3",
+    "name": "2x agm 65d x3"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_agm65g",
+    "name": "2x agm 65g"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_mk82_ter",
+    "name": "2x aim 9p5 wingtip default; 2x aim 120b default; 4x ter mk82"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_mk84",
+    "name": "2x aim 9p5 wingtip default; 2x aim 120b default; 4x us mk84"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_mk82_snakeye",
+    "name": "2x aim 9p5 wingtip default; 2x aim 120b default; 4x ter mk82 snakeye"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_mk84_air",
+    "name": "2x aim 9p5 wingtip default; 2x aim 120b default; 4x us mk84 air"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_bl755",
+    "name": "2x aim 9p5 wingtip default; 2x aim 120b default; 2x ter bl755; 2x bl755"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_blu_1",
+    "name": "2x aim 9p5 wingtip default; 2x aim 120b default; blu 27 slot3; blu 27 slot4; blu 27 slot6; blu 27 slot7"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_gbu_38",
+    "name": "us gbu 38 x2 slot3; 2x us gbu 38; us gbu 38 x2 slot8"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_gbu_54",
+    "name": "us gbu 54 x2 slot3; 2x us gbu 54; sniper pod; us gbu 54 x2 slot8"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_aim_120b_aim_9p5",
+    "name": "2x aim 9p5 wingtip default; 2x aim 120b default; 2x aim 120b"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "presetId": "f_16bm_indonesia_gbu_54_mk_84_aim_120_aim_9p5",
+    "name": "2x aim 9p5 wingtip default; 2x aim 120b default; us gbu 54 x2 slot3; 2x us mk84 air; sniper pod; us gbu 54 x2 slot8"
   },
   {
     "aircraftId": "f_16c_block_40_barak_2",
@@ -14581,8 +14931,28 @@
   },
   {
     "aircraftId": "f_16c_block_52_aesa",
+    "presetId": "f_16c_block_52_aesa_agm154c1",
+    "name": "agm 154c1 x2 slot3; agm 154c1 x2 slot8"
+  },
+  {
+    "aircraftId": "f_16c_block_52_aesa",
+    "presetId": "f_16c_block_52_aesa_agm154a",
+    "name": "agm 154a x2 slot3; agm 154a x2 slot8"
+  },
+  {
+    "aircraftId": "f_16c_block_52_aesa",
     "presetId": "f_16c_block_52_aesa_agm154_pids",
     "name": "agm 154a1 x2 pids slot3; agm 154a1 x2 pids slot8"
+  },
+  {
+    "aircraftId": "f_16c_block_52_aesa",
+    "presetId": "f_16c_block_52_aesa_agm154c1_pids",
+    "name": "agm 154c1 x2 pids slot3; agm 154c1 x2 pids slot8"
+  },
+  {
+    "aircraftId": "f_16c_block_52_aesa",
+    "presetId": "f_16c_block_52_aesa_agm154a_pids",
+    "name": "agm 154a x2 pids slot3; agm 154a x2 pids slot8"
   },
   {
     "aircraftId": "f_16c_block_52_aesa",
@@ -14778,6 +15148,11 @@
     "aircraftId": "f_16i_sufa",
     "presetId": "f_16i_sufa_aim_9m",
     "name": "2x aim 9m wingtip default; 4x aim 9m"
+  },
+  {
+    "aircraftId": "f_16i_sufa",
+    "presetId": "f_16i_sufa_python_4",
+    "name": "python 4 slot1; python 4 slot2; python 4 slot3; python 4 slot10; python 4 slot11; python 4 slot12"
   },
   {
     "aircraftId": "f_16i_sufa",
@@ -15305,6 +15680,811 @@
     "name": "2x jp aam3 default; 2x jp aam4 default; b61 30kt; ptb slot5; ptb slot8"
   },
   {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_default",
+    "name": "aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_aim_120c",
+    "name": "aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_aim_120d",
+    "name": "aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_aim_120c_beast_mode",
+    "name": "aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_aim_120d_beast_mode",
+    "name": "aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_aim_9x",
+    "name": "aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_gbu_12",
+    "name": "4x us gbu 12; 2x us gbu 12 inner"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_gbu_48",
+    "name": "4x us gbu 48; 2x us gbu 48 inner"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_gbu_49",
+    "name": "4x us gbu 49; 2x us gbu 49 inner"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_gbu_31",
+    "name": "4x us gbu 31; 2x us gbu 31 inner"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_gbu_32",
+    "name": "4x us gbu 32; 2x us gbu 32 inner"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_gbu_38",
+    "name": "us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_gbu_64",
+    "name": "4x us gbu 64"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_gbu_39",
+    "name": "4x us gbu 39; 2x us gbu 39 inner"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_gbu_53",
+    "name": "4x us gbu 53; 2x us gbu 53 inner"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_gbu_54",
+    "name": "us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_agm_88g",
+    "name": "2x us agm 88g; 2x us agm 88g inner"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_agm_154",
+    "name": "4x us agm 154a; 2x us agm 154a inner"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_agm_154_1",
+    "name": "4x us agm 154a1; 2x us agm 154a1 inner"
+  },
+  {
+    "aircraftId": "f_35a",
+    "presetId": "f_35a_agm_154_c1",
+    "name": "4x us agm 154c1; 2x us agm 154c1 inner"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_default",
+    "name": "aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_aim_120c",
+    "name": "aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_aim_120d",
+    "name": "aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_aim_120c_beast_mode",
+    "name": "aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_aim_120d_beast_mode",
+    "name": "aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_aim_9x",
+    "name": "aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_gbu_12",
+    "name": "4x us gbu 12; 2x us gbu 12 inner"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_gbu_48",
+    "name": "4x us gbu 48; 2x us gbu 48 inner"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_gbu_49",
+    "name": "4x us gbu 49; 2x us gbu 49 inner"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_gbu_31",
+    "name": "4x us gbu 31; 2x us gbu 31 inner"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_gbu_32",
+    "name": "4x us gbu 32; 2x us gbu 32 inner"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_gbu_38",
+    "name": "us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_gbu_64",
+    "name": "4x us gbu 64"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_gbu_39",
+    "name": "4x us gbu 39; 2x us gbu 39 inner"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_gbu_53",
+    "name": "4x us gbu 53; 2x us gbu 53 inner"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_gbu_54",
+    "name": "us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_agm_88g",
+    "name": "2x us agm 88g; 2x us agm 88g inner"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_agm_154",
+    "name": "4x us agm 154a; 2x us agm 154a inner"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_agm_154_1",
+    "name": "4x us agm 154a1; 2x us agm 154a1 inner"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "presetId": "f_35a_agm_154_c1",
+    "name": "4x us agm 154c1; 2x us agm 154c1 inner"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_default",
+    "name": "aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_aim_120c",
+    "name": "aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_aim_120d",
+    "name": "aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_aim_120c_beast_mode",
+    "name": "aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_aim_120d_beast_mode",
+    "name": "aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_aim_9x",
+    "name": "aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_gbu_12",
+    "name": "4x us gbu 12; 2x us gbu 12 inner"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_gbu_48",
+    "name": "4x us gbu 48; 2x us gbu 48 inner"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_gbu_49",
+    "name": "4x us gbu 49; 2x us gbu 49 inner"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_gbu_31",
+    "name": "4x us gbu 31; 2x us gbu 31 inner"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_gbu_32",
+    "name": "4x us gbu 32; 2x us gbu 32 inner"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_gbu_38",
+    "name": "us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_gbu_64",
+    "name": "4x us gbu 64"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_gbu_39",
+    "name": "4x us gbu 39; 2x us gbu 39 inner"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_gbu_53",
+    "name": "4x us gbu 53; 2x us gbu 53 inner"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_gbu_54",
+    "name": "us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_agm_88g",
+    "name": "2x us agm 88g; 2x us agm 88g inner"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_agm_154",
+    "name": "4x us agm 154a; 2x us agm 154a inner"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_agm_154_1",
+    "name": "4x us agm 154a1; 2x us agm 154a1 inner"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "presetId": "f_35a_agm_154_c1",
+    "name": "4x us agm 154c1; 2x us agm 154c1 inner"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_default",
+    "name": "aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_aim_120c",
+    "name": "aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_aim_120d",
+    "name": "aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_aim_120c_beast_mode",
+    "name": "aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_aim_120d_beast_mode",
+    "name": "aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_aim_9x",
+    "name": "aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_gbu_12",
+    "name": "4x us gbu 12; 2x us gbu 12 inner"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_gbu_48",
+    "name": "4x us gbu 48; 2x us gbu 48 inner"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_gbu_49",
+    "name": "4x us gbu 49; 2x us gbu 49 inner"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_gbu_31",
+    "name": "4x us gbu 31; 2x us gbu 31 inner"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_gbu_32",
+    "name": "4x us gbu 32; 2x us gbu 32 inner"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_gbu_38",
+    "name": "us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_gbu_64",
+    "name": "4x us gbu 64"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_gbu_39",
+    "name": "4x us gbu 39; 2x us gbu 39 inner"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_gbu_53",
+    "name": "4x us gbu 53; 2x us gbu 53 inner"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_gbu_54",
+    "name": "us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_agm_88g",
+    "name": "2x us agm 88g; 2x us agm 88g inner"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_agm_154",
+    "name": "4x us agm 154a; 2x us agm 154a inner"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_agm_154_1",
+    "name": "4x us agm 154a1; 2x us agm 154a1 inner"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "presetId": "f_35a_agm_154_c1",
+    "name": "4x us agm 154c1; 2x us agm 154c1 inner"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_default",
+    "name": "aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_aim_120c",
+    "name": "aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_aim_120d",
+    "name": "aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_aim_120c_beast_mode",
+    "name": "aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_aim_120d_beast_mode",
+    "name": "aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_aim_9x",
+    "name": "aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_gbu_12",
+    "name": "4x us gbu 12; 2x us gbu 12 inner"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_gbu_48",
+    "name": "4x us gbu 48; 2x us gbu 48 inner"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_gbu_49",
+    "name": "4x us gbu 49; 2x us gbu 49 inner"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_gbu_31",
+    "name": "4x us gbu 31; 2x us gbu 31 inner"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_gbu_32",
+    "name": "4x us gbu 32; 2x us gbu 32 inner"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_gbu_38",
+    "name": "us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_gbu_64",
+    "name": "4x us gbu 64"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_gbu_39",
+    "name": "4x us gbu 39; 2x us gbu 39 inner"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_gbu_53",
+    "name": "4x us gbu 53; 2x us gbu 53 inner"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_gbu_54",
+    "name": "us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_agm_88g",
+    "name": "2x us agm 88g; 2x us agm 88g inner"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_agm_154",
+    "name": "4x us agm 154a; 2x us agm 154a inner"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_agm_154_1",
+    "name": "4x us agm 154a1; 2x us agm 154a1 inner"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "presetId": "f_35a_agm_154_c1",
+    "name": "4x us agm 154c1; 2x us agm 154c1 inner"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_default",
+    "name": "aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_aim_120c",
+    "name": "aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_aim_120d",
+    "name": "aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_aim_120c_beast_mode",
+    "name": "aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_aim_120d_beast_mode",
+    "name": "aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_aim_9x",
+    "name": "aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_gbu_12",
+    "name": "4x us gbu 12; 2x us gbu 12 inner"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_gbu_48",
+    "name": "4x us gbu 48; 2x us gbu 48 inner"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_gbu_49",
+    "name": "4x us gbu 49; 2x us gbu 49 inner"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_gbu_31",
+    "name": "4x us gbu 31; 2x us gbu 31 inner"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_gbu_32",
+    "name": "4x us gbu 32; 2x us gbu 32 inner"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_gbu_38",
+    "name": "us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_gbu_64",
+    "name": "4x us gbu 64"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_gbu_39",
+    "name": "4x us gbu 39; 2x us gbu 39 inner"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_gbu_53",
+    "name": "4x us gbu 53; 2x us gbu 53 inner"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_gbu_54",
+    "name": "us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_agm_88g",
+    "name": "2x us agm 88g; 2x us agm 88g inner"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_agm_154",
+    "name": "4x us agm 154a; 2x us agm 154a inner"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_agm_154_1",
+    "name": "4x us agm 154a1; 2x us agm 154a1 inner"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "presetId": "f_35a_agm_154_c1",
+    "name": "4x us agm 154c1; 2x us agm 154c1 inner"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_default",
+    "name": "aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_aim_120c",
+    "name": "aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_aim_120d",
+    "name": "aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_aim_120c_beast_mode",
+    "name": "aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_aim_120d_beast_mode",
+    "name": "aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_aim_9x",
+    "name": "aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_gbu_12",
+    "name": "4x us gbu 12; 2x us gbu 12 inner"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_gbu_48",
+    "name": "4x us gbu 48; 2x us gbu 48 inner"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_gbu_49",
+    "name": "4x us gbu 49; 2x us gbu 49 inner"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_gbu_31",
+    "name": "4x us gbu 31; 2x us gbu 31 inner"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_gbu_32",
+    "name": "4x us gbu 32; 2x us gbu 32 inner"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_gbu_38",
+    "name": "us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_gbu_64",
+    "name": "4x us gbu 64"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_gbu_39",
+    "name": "4x us gbu 39; 2x us gbu 39 inner"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_gbu_53",
+    "name": "4x us gbu 53; 2x us gbu 53 inner"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_gbu_54",
+    "name": "us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_agm_88g",
+    "name": "2x us agm 88g; 2x us agm 88g inner"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_agm_154",
+    "name": "4x us agm 154a; 2x us agm 154a inner"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_agm_154_1",
+    "name": "4x us agm 154a1; 2x us agm 154a1 inner"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "presetId": "f_35a_agm_154_c1",
+    "name": "4x us agm 154c1; 2x us agm 154c1 inner"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_default",
+    "name": "aim 9x slot 1 wingtip default; aim 120d slot5; aim 120d slot6; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_aim_120c",
+    "name": "aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_aim_120d",
+    "name": "aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_aim_120c_beast_mode",
+    "name": "aim 120c x2 slot2; aim 120c x2 slot3; aim 120c slot4; aim 120c slot5; aim 120c slot6; aim 120c slot7; aim 120c x2 slot8; aim 120c x2 slot9"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_aim_120d_beast_mode",
+    "name": "aim 120d x2 slot2; aim 120d x2 slot3; aim 120d slot4; aim 120d slot5; aim 120d slot6; aim 120d slot7; aim 120d x2 slot8; aim 120d x2 slot9"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_aim_9x",
+    "name": "aim 9x slot 1 wingtip default; aim 9x slot 10 wingtip default"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_gbu_12",
+    "name": "4x us gbu 12; 2x us gbu 12 inner"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_gbu_48",
+    "name": "4x us gbu 48; 2x us gbu 48 inner"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_gbu_49",
+    "name": "4x us gbu 49; 2x us gbu 49 inner"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_gbu_31",
+    "name": "4x us gbu 31; 2x us gbu 31 inner"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_gbu_32",
+    "name": "4x us gbu 32; 2x us gbu 32 inner"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_gbu_38",
+    "name": "us gbu 38 x2 slot2; us gbu 38 x2 slot3; 2x us gbu 38 inner; us gbu 38 x2 slot8; us gbu 38 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_gbu_64",
+    "name": "4x us gbu 64"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_gbu_39",
+    "name": "4x us gbu 39; 2x us gbu 39 inner"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_gbu_53",
+    "name": "4x us gbu 53; 2x us gbu 53 inner"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_gbu_54",
+    "name": "us gbu 54 x2 slot2; us gbu 54 x2 slot3; 2x us gbu 54 inner; us gbu 54 x2 slot8; us gbu 54 x2 slot9"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35i_spice_1000",
+    "name": "4x is spice 1000; 2x is spice 1000 inner"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_agm_88g",
+    "name": "2x us agm 88g; 2x us agm 88g inner"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_agm_154",
+    "name": "4x us agm 154a; 2x us agm 154a inner"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_agm_154_1",
+    "name": "4x us agm 154a1; 2x us agm 154a1 inner"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "presetId": "f_35a_agm_154_c1",
+    "name": "4x us agm 154c1; 2x us agm 154c1 inner"
+  },
+  {
     "aircraftId": "f_47n_25_re_china",
     "presetId": "f_47n_25_re_china_default",
     "name": "no suspended armament"
@@ -15513,6 +16693,111 @@
     "aircraftId": "f_4e_event",
     "presetId": "f_4e_event_napalm_smoke",
     "name": "2x mer blu 27 x1; 2x ter lau 10a; mer lau 10a smoke; 2x aim 9j; 4x aim 7e2"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_default",
+    "name": "aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; ptb slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_suu_23a",
+    "name": "suu 23a gunpod wing slot1; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; ptb slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; suu 23a gunpod wing slot11"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_default_aim_9l_i",
+    "name": "aim 9l i default slot3; aim 120a slot4 default; aim 120a slot8 default; aim 9l i default slot9"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_aim_9l_i",
+    "name": "aim 9l i slot3; aim 9l i slot9"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_aim_120a",
+    "name": "aim 120a slot4 default; aim 120a slot5; aim 120a slot7; aim 120a slot8 default"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_bomb_mk81",
+    "name": "mer mk81 x6 slot1; ter mk81 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer mk81 x6 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter mk81 slot10; mer mk81 x6 slot11"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_bomb_mk82",
+    "name": "mer mk82 x6 slot1; ter mk82 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer mk82 x6 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter mk82 slot10; mer mk82 x6 slot11"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_bomb_mk82_snakeye",
+    "name": "mer mk82 x6 snakeye slot1; ter mk82 snakeye slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer mk82 x6 snakeye slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter mk82 snakeye slot10; mer mk82 x6 snakeye slot11"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_bomb_250_samp_type_25",
+    "name": "ter 250 samp type 25 slot1; ter 250 samp type 25 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; ter 250 samp type 25 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter 250 samp type 25 slot10; ter 250 samp type 25 slot11"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_bomb_250_samp_type_25_200",
+    "name": "ter 250 samp type 25 200 slot1; ter 250 samp type 25 200 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; ter 250 samp type 25 200 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter 250 samp type 25 200 slot10; ter 250 samp type 25 200 slot11"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_bomb_m117",
+    "name": "mer m117 x3 left wing slot1; ter m117 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer m117 x5 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter m117 slot10; mer m117 x3 right wing slot11"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_blu_27",
+    "name": "2x mer blu 27 x1; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer blu 27 x2; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_blu_1",
+    "name": "mer blu 1 x2 left; 2x ter blu 1 x2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer blu 1 x3; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; mer blu 1 x2 right"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_bomb_mk83",
+    "name": "mer mk83 x2 slot1; ter mk83 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer mk83 x3 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter mk83 slot10; mer mk83 x2 slot11"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_bl755",
+    "name": "mer bl755 x2 slot1; ter bl755 x2 slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer bl755 x3 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter bl755 x2 slot10; mer bl755 x2 slot11"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_bomb_mk84",
+    "name": "us mk84 slot1; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; us mk84 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; us mk84 slot11"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_bomb_m118",
+    "name": "aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; us m118 slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_rockets_lau18",
+    "name": "mer lau 3a slot1; ter lau 3a slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer lau 3a slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter lau 3a slot10; mer lau 3a slot11"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_rockets_zuni",
+    "name": "mer lau 10a slot1; ter lau 10a slot2; aim 9l i slot3; aim 120a slot4 default; aim 120a slot5; mer lau 10a slot6; aim 120a slot7; aim 120a slot8 default; aim 9l i slot9; ter lau 10a slot10; mer lau 10a slot11"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_agm_65d",
+    "name": "agm 65d slot2; agm 65d slot10"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "presetId": "f_4f_kws_lv_wtd61_agm_65g",
+    "name": "agm 65g slot2; agm 65g slot10"
   },
   {
     "aircraftId": "f_6c_pakistan",
@@ -16811,6 +18096,11 @@
   },
   {
     "aircraftId": "f-4c",
+    "presetId": "f_4c_bl755",
+    "name": "bl755 slot2; bl755 slot6; bl755 slot10"
+  },
+  {
+    "aircraftId": "f-4c",
     "presetId": "f_4c_rockets_agm12",
     "name": "4x agm 12b; suu 23a gunpod"
   },
@@ -17018,6 +18308,11 @@
     "aircraftId": "f-4e",
     "presetId": "f_4e_bomb_mk84_air",
     "name": "3x us mk84 air"
+  },
+  {
+    "aircraftId": "f-4e",
+    "presetId": "f_4e_bl755",
+    "name": "bl755 slot2; bl755 slot6; bl755 slot10"
   },
   {
     "aircraftId": "f-4e",
@@ -19031,6 +20326,11 @@
   },
   {
     "aircraftId": "f-5e_switzerland",
+    "presetId": "f_5e_switzerland_bl755",
+    "name": "5x bl755"
+  },
+  {
+    "aircraftId": "f-5e_switzerland",
     "presetId": "f_5e_switzerland_bomb_blu_1",
     "name": "5x blu27"
   },
@@ -20876,6 +22176,11 @@
   },
   {
     "aircraftId": "fa_18a",
+    "presetId": "fa_18a_mk20_rockeye",
+    "name": "us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot5; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18a",
     "presetId": "fa_18a_mk83_air",
     "name": "us mk83 air x2 slot2; us mk83 air x2 slot3; us mk83 air x1 slot5; us mk83 air x2 slot7; us mk83 air x2 slot8"
   },
@@ -20961,6 +22266,11 @@
   },
   {
     "aircraftId": "fa_18a_hug_2_raaf",
+    "presetId": "fa_18a_hug_2_raaf_mk20_rockeye",
+    "name": "us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot5; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18a_hug_2_raaf",
     "presetId": "fa_18a_hug_2_raaf_mk83_air",
     "name": "us mk83 air x2 slot2; us mk83 air x2 slot3; us mk83 air x1 slot5; us mk83 air x2 slot7; us mk83 air x2 slot8"
   },
@@ -21036,6 +22346,16 @@
   },
   {
     "aircraftId": "fa_18a_hug_2_raaf",
+    "presetId": "fa_18a_hug_2_raaf_agm_154c1",
+    "name": "agm 154c1 x2 slot2; agm 154c1 x2 slot3; agm 154c1 x2 slot7; agm 154c1 x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18a_hug_2_raaf",
+    "presetId": "fa_18a_hug_2_raaf_agm_154a",
+    "name": "agm 154a x2 slot2; agm 154a x2 slot3; agm 154a x2 slot7; agm 154a x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18a_hug_2_raaf",
     "presetId": "fa_18a_hug_2_raaf_agm_65e",
     "name": "4x agm 65e; litening pod"
   },
@@ -21103,6 +22423,11 @@
     "aircraftId": "fa_18a_raaf",
     "presetId": "fa_18a_mk82_snakeye",
     "name": "us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot5; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8"
+  },
+  {
+    "aircraftId": "fa_18a_raaf",
+    "presetId": "fa_18a_mk20_rockeye",
+    "name": "us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot5; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8"
   },
   {
     "aircraftId": "fa_18a_raaf",
@@ -21178,6 +22503,11 @@
     "aircraftId": "fa_18c_early",
     "presetId": "fa_18c_early_mk82_snakeye",
     "name": "2x aim 9l default; us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; aim 7p default slot4; us mk82 x2 snakeye slot5; aim 7p default slot6; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8"
+  },
+  {
+    "aircraftId": "fa_18c_early",
+    "presetId": "fa_18c_early_mk20_rockeye",
+    "name": "2x aim 9l default; us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; aim 7p default slot4; us mk20 rockeye x2 slot5; aim 7p default slot6; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8"
   },
   {
     "aircraftId": "fa_18c_early",
@@ -21371,6 +22701,11 @@
   },
   {
     "aircraftId": "fa_18c_late",
+    "presetId": "fa_18c_late_mk20_rockeye",
+    "name": "us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot5; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18c_late",
     "presetId": "fa_18c_late_mk83_air",
     "name": "us mk83 air x2 slot2; us mk83 air x2 slot3; us mk83 air x1 slot5; us mk83 air x2 slot7; us mk83 air x2 slot8"
   },
@@ -21443,6 +22778,16 @@
     "aircraftId": "fa_18c_late",
     "presetId": "fa_18c_late_agm_154a1",
     "name": "agm 154a1 x2 slot2; agm 154a1 x2 slot3; agm 154a1 x2 slot7; agm 154a1 x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18c_late",
+    "presetId": "fa_18c_late_agm_154c1",
+    "name": "agm 154c1 x2 slot2; agm 154c1 x2 slot3; agm 154c1 x2 slot7; agm 154c1 x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18c_late",
+    "presetId": "fa_18c_late_agm_154a",
+    "name": "agm 154a x2 slot2; agm 154a x2 slot3; agm 154a x2 slot7; agm 154a x2 slot8"
   },
   {
     "aircraftId": "fa_18c_late",
@@ -21533,6 +22878,11 @@
     "aircraftId": "fa_18c_late_switzerland",
     "presetId": "fa_18c_late_switzerland_mk82_snakeye",
     "name": "us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot5; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8"
+  },
+  {
+    "aircraftId": "fa_18c_late_switzerland",
+    "presetId": "fa_18c_late_switzerland_mk20_rockeye",
+    "name": "us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot5; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8"
   },
   {
     "aircraftId": "fa_18c_late_switzerland",
@@ -21696,6 +23046,16 @@
   },
   {
     "aircraftId": "fa_18c_mlu_2_finland",
+    "presetId": "fa_18c_mlu_2_finland_agm_154c1",
+    "name": "agm 154c1 x2 slot2; agm 154c1 x2 slot3; agm 154c1 x2 slot7; agm 154c1 x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18c_mlu_2_finland",
+    "presetId": "fa_18c_mlu_2_finland_agm_154a",
+    "name": "agm 154a x2 slot2; agm 154a x2 slot3; agm 154a x2 slot7; agm 154a x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18c_mlu_2_finland",
     "presetId": "fa_18c_mlu_2_finland_agm_88",
     "name": "4x agm 88"
   },
@@ -21738,6 +23098,11 @@
     "aircraftId": "fa_18c_switzerland",
     "presetId": "fa_18c_switzerland_mk82_snakeye",
     "name": "2x aim 9l; us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; aim 7p default slot4; us mk82 x2 snakeye slot5; aim 7p default slot6; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8"
+  },
+  {
+    "aircraftId": "fa_18c_switzerland",
+    "presetId": "fa_18c_switzerland_mk20_rockeye",
+    "name": "2x aim 9l; us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; aim 7p default slot4; us mk20 rockeye x2 slot5; aim 7p default slot6; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8"
   },
   {
     "aircraftId": "fa_18c_switzerland",
@@ -21871,6 +23236,11 @@
   },
   {
     "aircraftId": "fa_18d_late",
+    "presetId": "fa_18d_late_mk20_rockeye",
+    "name": "2x aim 9m default; us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; aim 120 default slot4; us mk20 rockeye x2 slot5; aim 120 default slot6; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18d_late",
     "presetId": "fa_18d_late_mk83_air",
     "name": "2x aim 9m default; us mk83 air x2 slot2; us mk83 air x2 slot3; aim 120 default slot4; us mk83 air x1 slot5; aim 120 default slot6; us mk83 air x2 slot7; us mk83 air x2 slot8"
   },
@@ -21943,6 +23313,16 @@
     "aircraftId": "fa_18d_late",
     "presetId": "fa_18d_late_agm_154a1",
     "name": "agm 154a1 x2 slot2; agm 154a1 x2 slot3; agm 154a1 x2 slot7; agm 154a1 x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18d_late",
+    "presetId": "fa_18d_late_agm_154c1",
+    "name": "agm 154c1 x2 slot2; agm 154c1 x2 slot3; agm 154c1 x2 slot7; agm 154c1 x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18d_late",
+    "presetId": "fa_18d_late_agm_154a",
+    "name": "agm 154a x2 slot2; agm 154a x2 slot3; agm 154a x2 slot7; agm 154a x2 slot8"
   },
   {
     "aircraftId": "fa_18d_late",
@@ -22070,6 +23450,16 @@
     "name": "2x aim 9m default; agm 154a1 x2 slot2; agm 154a1 x2 slot3; aim 120 default slot4; aim 120 default slot6; agm 154a1 x2 slot7; agm 154a1 x2 slot8"
   },
   {
+    "aircraftId": "fa_18d_late",
+    "presetId": "fa_18d_late_agm_154c1_aam",
+    "name": "2x aim 9m default; agm 154c1 x2 slot2; agm 154c1 x2 slot3; aim 120 default slot4; aim 120 default slot6; agm 154c1 x2 slot7; agm 154c1 x2 slot8"
+  },
+  {
+    "aircraftId": "fa_18d_late",
+    "presetId": "fa_18d_late_agm_154a_aam",
+    "name": "2x aim 9m default; agm 154a x2 slot2; agm 154a x2 slot3; aim 120 default slot4; aim 120 default slot6; agm 154a x2 slot7; agm 154a x2 slot8"
+  },
+  {
     "aircraftId": "fa_18d_late_malaysia",
     "presetId": "fa_18d_late_malaysia_default",
     "name": "2x aim 9m default; ptb wing left; aim 120c default slot4; ptb fuse; aim 120c default slot6; ptb wing right"
@@ -22118,6 +23508,11 @@
     "aircraftId": "fa_18d_late_malaysia",
     "presetId": "fa_18d_late_malaysia_mk82_snakeye",
     "name": "us mk82 x2 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot5; us mk82 x2 snakeye slot7; us mk82 x2 snakeye slot8"
+  },
+  {
+    "aircraftId": "fa_18d_late_malaysia",
+    "presetId": "fa_18d_late_malaysia_mk20_rockeye",
+    "name": "us mk20 rockeye x2 slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot5; us mk20 rockeye x2 slot7; us mk20 rockeye x2 slot8"
   },
   {
     "aircraftId": "fa_18d_late_malaysia",
@@ -22226,6 +23621,11 @@
   },
   {
     "aircraftId": "fa_18e_block_2",
+    "presetId": "fa_18e_block_2_aim_9x_2",
+    "name": "aim 9x slot1; aim 9x slot2; aim 9x x2 slot3; aim 9x x2 slot4; aim 9x x2 slot8; aim 9x x2 slot9; aim 9x slot10; aim 9x slot11"
+  },
+  {
+    "aircraftId": "fa_18e_block_2",
     "presetId": "fa_18e_block_2_aim_120c",
     "name": "aim 120c slot2; aim 120c x2 slot3; aim 120c x2 slot4; aim 120c default slot5; aim 120c default slot7; aim 120c x2 slot8; aim 120c x2 slot9; aim 120c slot10"
   },
@@ -22253,6 +23653,11 @@
     "aircraftId": "fa_18e_block_2",
     "presetId": "fa_18e_block_2_mk82_snakeye",
     "name": "us mk82 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot4; us mk82 snakeye x1 slot6; us mk82 x2 snakeye slot8; us mk82 x2 snakeye slot9; us mk82 snakeye slot10"
+  },
+  {
+    "aircraftId": "fa_18e_block_2",
+    "presetId": "fa_18e_block_2_mk20_rockeye",
+    "name": "us mk20 rockeye slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot4; us mk20 rockeye x1 slot6; us mk20 rockeye x2 slot8; us mk20 rockeye x2 slot9; us mk20 rockeye slot10"
   },
   {
     "aircraftId": "fa_18e_block_2",
@@ -22341,6 +23746,16 @@
   },
   {
     "aircraftId": "fa_18e_block_2",
+    "presetId": "fa_18e_block_2_agm_154c1",
+    "name": "agm 154c1 slot2; agm 154c1 x2 slot3; agm 154c1 x2 slot4; agm 154c1 x2 slot8; agm 154c1 x2 slot9; agm 154c1 slot10"
+  },
+  {
+    "aircraftId": "fa_18e_block_2",
+    "presetId": "fa_18e_block_2_agm_154a",
+    "name": "agm 154a slot2; agm 154a x2 slot3; agm 154a x2 slot4; agm 154a x2 slot8; agm 154a x2 slot9; agm 154a slot10"
+  },
+  {
+    "aircraftId": "fa_18e_block_2",
     "presetId": "fa_18e_block_2_agm_65e",
     "name": "agm 65e slot2; agm 65e slot3; agm 65e slot4; an asq 228 pod; agm 65e slot8; agm 65e slot9; agm 65e slot10"
   },
@@ -22391,6 +23806,11 @@
   },
   {
     "aircraftId": "fa_18f_block_2_raaf",
+    "presetId": "fa_18f_block_2_raaf_aim_9x_2",
+    "name": "aim 9x slot1; aim 9x slot2; aim 9x x2 slot3; aim 9x x2 slot4; aim 9x x2 slot8; aim 9x x2 slot9; aim 9x slot10; aim 9x slot11"
+  },
+  {
+    "aircraftId": "fa_18f_block_2_raaf",
     "presetId": "fa_18f_block_2_raaf_aim_120c",
     "name": "aim 120c slot2; aim 120c x2 slot3; aim 120c x2 slot4; aim 120c default slot5; aim 120c default slot7; aim 120c x2 slot8; aim 120c x2 slot9; aim 120c slot10"
   },
@@ -22418,6 +23838,11 @@
     "aircraftId": "fa_18f_block_2_raaf",
     "presetId": "fa_18f_block_2_raaf_mk82_snakeye",
     "name": "us mk82 snakeye slot2; us mk82 x2 snakeye slot3; us mk82 x2 snakeye slot4; us mk82 snakeye x1 slot6; us mk82 x2 snakeye slot8; us mk82 x2 snakeye slot9; us mk82 snakeye slot10"
+  },
+  {
+    "aircraftId": "fa_18f_block_2_raaf",
+    "presetId": "fa_18f_block_2_raaf_mk20_rockeye",
+    "name": "us mk20 rockeye slot2; us mk20 rockeye x2 slot3; us mk20 rockeye x2 slot4; us mk20 rockeye x1 slot6; us mk20 rockeye x2 slot8; us mk20 rockeye x2 slot9; us mk20 rockeye slot10"
   },
   {
     "aircraftId": "fa_18f_block_2_raaf",
@@ -22503,6 +23928,16 @@
     "aircraftId": "fa_18f_block_2_raaf",
     "presetId": "fa_18f_block_2_agm_154a1",
     "name": "agm 154a1 slot2; agm 154a1 x2 slot3; agm 154a1 x2 slot4; agm 154a1 x2 slot8; agm 154a1 x2 slot9; agm 154a1 slot10"
+  },
+  {
+    "aircraftId": "fa_18f_block_2_raaf",
+    "presetId": "fa_18f_block_2_agm_154c1",
+    "name": "agm 154c1 slot2; agm 154c1 x2 slot3; agm 154c1 x2 slot4; agm 154c1 x2 slot8; agm 154c1 x2 slot9; agm 154c1 slot10"
+  },
+  {
+    "aircraftId": "fa_18f_block_2_raaf",
+    "presetId": "fa_18f_block_2_agm_154a",
+    "name": "agm 154a slot2; agm 154a x2 slot3; agm 154a x2 slot4; agm 154a x2 slot8; agm 154a x2 slot9; agm 154a slot10"
   },
   {
     "aircraftId": "fa_18f_block_2_raaf",
@@ -22743,6 +24178,11 @@
     "aircraftId": "fiat_g91_r3",
     "presetId": "fiat_g91_r3_default",
     "name": "cannon left; cannon right"
+  },
+  {
+    "aircraftId": "fiat_g91_r3",
+    "presetId": "fiat_g91_r3_bl755",
+    "name": "4x bl755"
   },
   {
     "aircraftId": "fiat_g91_r3",
@@ -25280,6 +26720,11 @@
     "name": "no suspended armament"
   },
   {
+    "aircraftId": "he-111h-16_winter",
+    "presetId": "he-111h-16_winter_250kg_depth",
+    "name": "no suspended armament"
+  },
+  {
     "aircraftId": "he-111h-2",
     "presetId": "he-111h-2_32_50kg",
     "name": "no suspended armament"
@@ -25866,6 +27311,11 @@
   },
   {
     "aircraftId": "hunter_f58_switzerland",
+    "presetId": "hunter_f58_switzerland_bl755",
+    "name": "2x bl755"
+  },
+  {
+    "aircraftId": "hunter_f58_switzerland",
     "presetId": "hunter_f58_flz_lwf_63_80",
     "name": "2x sws flz lwf 63 80"
   },
@@ -25903,6 +27353,11 @@
     "aircraftId": "hunter_f58a_1971_switzerland",
     "presetId": "hunter_f58a_1971_default",
     "name": "ptb left; ptb right"
+  },
+  {
+    "aircraftId": "hunter_f58a_1971_switzerland",
+    "presetId": "hunter_f58a_1971_switzerland_bl755",
+    "name": "2x bl755"
   },
   {
     "aircraftId": "hunter_f58a_1971_switzerland",
@@ -27726,6 +29181,11 @@
   },
   {
     "aircraftId": "j_10c",
+    "presetId": "j_10c_pl10",
+    "name": "6x pl10"
+  },
+  {
+    "aircraftId": "j_10c",
     "presetId": "j_10c_pl12",
     "name": "pl12 x2 slot2; pl12 slot3; pl12 x2 default slot6; pl12 slot9; pl12 x2 slot10"
   },
@@ -27801,6 +29261,16 @@
   },
   {
     "aircraftId": "j_10c",
+    "presetId": "j_10c_ch_gb6a_cluster",
+    "name": "4x ch gb6a cluster"
+  },
+  {
+    "aircraftId": "j_10c",
+    "presetId": "j_10c_ch_gb6a_penetration",
+    "name": "4x ch gb6a penetration"
+  },
+  {
+    "aircraftId": "j_10c",
     "presetId": "j_10c_ld10",
     "name": "ld10 x2 slot2; ld10 slot3; ld10 x2 slot6; ld10 slot9; ld10 x2 slot10"
   },
@@ -27808,6 +29278,11 @@
     "aircraftId": "j_10c",
     "presetId": "j_10c_cm_102",
     "name": "cm 102 slot2; cm 102 slot3; cm 102 slot9; cm 102 slot10"
+  },
+  {
+    "aircraftId": "j_10c",
+    "presetId": "j_10c_kh29t",
+    "name": "kh 29t slot2; kh 29t slot10"
   },
   {
     "aircraftId": "j_10c",
@@ -28140,14 +29615,124 @@
     "name": "ls6 500 slot2; ls6 500 slot3; k adc03a; ls6 500 slot8; ls6 500 slot9"
   },
   {
+    "aircraftId": "j_15",
+    "presetId": "j_15_default",
+    "name": "pl8b default slot1; pl8b slot2; pl12 slot3; pl12 slot5; pl12 slot6; pl12 slot7; pl12 slot8; pl12 slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_pl8b",
+    "name": "pl8b default slot1; pl8b slot2; pl8b slot3; pl8b slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_pl12",
+    "name": "pl12 slot3; pl12 slot5; pl12 slot6; pl12 slot7; pl12 slot8; pl12 slot10"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_90_1",
+    "name": "pl8b default slot1; pl8b slot2; type 90 1 slot3; pl12 slot5; pl12 slot6; pl12 slot7; pl12 slot8; type 90 1 slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_kd_88_tv",
+    "name": "kd 88 tv slot4; ch kd88 datalink pod; kd 88 tv slot9"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_kd_88_tv_aam",
+    "name": "pl8b default slot1; pl8b slot2; pl12 slot3; kd 88 tv slot4; ch kd88 datalink pod; pl12 slot6; pl12 slot7; pl12 slot8; kd 88 tv slot9; pl12 slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_kd_88_ir",
+    "name": "kd 88 ir slot4; ch kd88 datalink pod; kd 88 ir slot9"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_kd_88_ir_aam",
+    "name": "pl8b default slot1; pl8b slot2; pl12 slot3; kd 88 ir slot4; ch kd88 datalink pod; pl12 slot6; pl12 slot7; pl12 slot8; kd 88 ir slot9; pl12 slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_yj_83k",
+    "name": "yj 83k slot3; yj 83k slot4; yj 83k slot9; yj 83k slot10"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_yj_83k_aam",
+    "name": "pl8b default slot1; pl8b slot2; yj 83k slot3; yj 83k slot4; pl12 slot5; pl12 slot6; pl12 slot7; pl12 slot8; yj 83k slot9; yj 83k slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_yj91as",
+    "name": "yj91as slot3; yj91as slot4; yj91as slot5; yj91as slot8; yj91as slot9; yj91as slot10"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_yj91as_aam",
+    "name": "pl8b default slot1; pl8b slot2; yj91as slot3; yj91as slot4; yj91as slot5; pl12 slot6; pl12 slot7; yj91as slot8; yj91as slot9; yj91as slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_yj91a",
+    "name": "yj91a slot3; yj91a slot4; yj91a slot5; yj91a slot8; yj91a slot9; yj91a slot10"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_yj91a_aam",
+    "name": "pl8b default slot1; pl8b slot2; yj91a slot3; yj91a slot4; yj91a slot5; pl12 slot6; pl12 slot7; yj91a slot8; yj91a slot9; yj91a slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_ld10",
+    "name": "ld10 slot3; ld10 slot5; ld10 slot6; ld10 slot7; ld10 slot8; ld10 slot10"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_ld10_aam",
+    "name": "pl8b default slot1; pl8b slot2; ld10 slot3; ld10 slot5; ld10 slot6; ld10 slot7; ld10 slot8; ld10 slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_250_3",
+    "name": "pl8b default slot1; 250 3 slot2; 250 3 slot3; 250 3 slot4; 250 3 slot5; 250 3 slot6; 250 3 slot7; 250 3 slot8; 250 3 slot9; 250 3 slot10; 250 3 slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_500_3",
+    "name": "pl8b default slot1; pl8b slot2; 500 3 slot3; 500 3 slot4; 500 3 slot5; 500 3 slot6; 500 3 slot7; 500 3 slot8; 500 3 slot9; 500 3 slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_250_4",
+    "name": "pl8b default slot1; 250 4 slot2; 250 4 slot3; 250 4 slot4; 250 4 slot5; 250 4 slot6; 250 4 slot7; 250 4 slot8; 250 4 slot9; 250 4 slot10; 250 4 slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_250_3_cluster",
+    "name": "pl8b default slot1; pl8b slot2; 250 3 cluster slot3; 250 3 cluster slot4; 250 3 cluster slot5; 250 3 cluster slot6; 250 3 cluster slot7; 250 3 cluster slot8; 250 3 cluster slot9; 250 3 cluster slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15",
+    "presetId": "j_15_500_4",
+    "name": "pl8b default slot1; pl8b slot2; 500 4 slot3; 500 4 slot4; 500 4 slot5; 500 4 slot6; 500 4 slot7; 500 4 slot8; 500 4 slot9; 500 4 slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
     "aircraftId": "j_15t",
     "presetId": "j_15t_default",
-    "name": "pl8b default slot1; pl12a default slot4; pl12a default slot9; pl8b default slot12"
+    "name": "pl10 default slot1; pl12a default slot4; pl12a default slot9; pl10 default slot12"
   },
   {
     "aircraftId": "j_15t",
     "presetId": "j_15t_pl8b",
     "name": "pl8b default slot1; pl8b slot2; pl8b slot3; pl8b slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_15t",
+    "presetId": "j_15t_pl10",
+    "name": "pl10 default slot1; pl10 slot2; pl10 slot3; pl10 slot10; pl10 slot11; pl10 default slot12"
   },
   {
     "aircraftId": "j_15t",
@@ -28237,7 +29822,7 @@
   {
     "aircraftId": "j_15t",
     "presetId": "j_15t_ls6_250",
-    "name": "ls6 250 slot2; ls6 250 slot3; ls6 250 slot5; ls6 250 slot6; ls6 250 slot7; k adc03a; ls6 250 slot10; ls6 250 slot11"
+    "name": "ls6 250 slot2; ls6 250 slot3; ls6 250 slot5; ls6 250 slot6; ls6 250 slot7; ls6 250 slot8; ls6 250 slot10; ls6 250 slot11"
   },
   {
     "aircraftId": "j_15t",
@@ -28256,18 +29841,33 @@
   },
   {
     "aircraftId": "j_15t",
+    "presetId": "j_15t_ch_gb6a_cluster",
+    "name": "ch gb6a cluster slot3; ch gb6a cluster slot4; ch gb6a cluster slot9; ch gb6a cluster slot10"
+  },
+  {
+    "aircraftId": "j_15t",
+    "presetId": "j_15t_ch_gb6a_penetration",
+    "name": "ch gb6a penetration slot3; ch gb6a penetration slot4; ch gb6a penetration slot9; ch gb6a penetration slot10"
+  },
+  {
+    "aircraftId": "j_15t",
     "presetId": "j_15t_gb3",
     "name": "gb3 slot2; gb3 x3 slot3; gb3 slot6; gb3 slot7; gb3 x3 slot10; gb3 slot11"
   },
   {
     "aircraftId": "j_16",
     "presetId": "j_16_default",
-    "name": "pl8b default slot1; pl12a default slot4; pl12a default slot9; pl8b default slot12"
+    "name": "pl10 default slot1; pl12a default slot4; pl12a default slot9; pl10 default slot12"
   },
   {
     "aircraftId": "j_16",
     "presetId": "j_16_pl8b",
     "name": "pl8b default slot1; pl8b slot2; pl8b slot3; pl8b slot10; pl8b slot11; pl8b default slot12"
+  },
+  {
+    "aircraftId": "j_16",
+    "presetId": "j_16_pl10",
+    "name": "pl10 default slot1; pl10 slot2; pl10 slot3; pl10 slot10; pl10 slot11; pl10 default slot12"
   },
   {
     "aircraftId": "j_16",
@@ -28391,6 +29991,16 @@
   },
   {
     "aircraftId": "j_16",
+    "presetId": "j_16_ch_gb6a_cluster",
+    "name": "ch gb6a cluster slot3; ch gb6a cluster slot4; ch gb6a cluster slot9; ch gb6a cluster slot10"
+  },
+  {
+    "aircraftId": "j_16",
+    "presetId": "j_16_ch_gb6a_penetration",
+    "name": "ch gb6a penetration slot3; ch gb6a penetration slot4; ch gb6a penetration slot9; ch gb6a penetration slot10"
+  },
+  {
+    "aircraftId": "j_16",
     "presetId": "j_16_gb3",
     "name": "gb3 slot2; gb3 x2 slot3; gb3 slot4; gb3 x2 slot5; gb3 slot6; gb3 slot7; gb3 x2 slot8; gb3 slot9; gb3 x2 slot10; gb3 slot11"
   },
@@ -28398,6 +30008,11 @@
     "aircraftId": "j_22m1a",
     "presetId": "j_22m1a_default",
     "name": "ptb"
+  },
+  {
+    "aircraftId": "j_22m1a",
+    "presetId": "j_22m1a_bl755",
+    "name": "4x bl755"
   },
   {
     "aircraftId": "j_22m1a",
@@ -28452,7 +30067,7 @@
   {
     "aircraftId": "j_22m1a",
     "presetId": "j_22m1a_kosava_3_tm",
-    "name": "kosava 3 tm slot1; kosava 3 tm slot2; kosava 3 tm slot4; kosava 3 tm slot5"
+    "name": "kosava 3 tm slot1; kosava 3 tm slot2; asvl 500 datalink pod; kosava 3 tm slot4; kosava 3 tm slot5"
   },
   {
     "aircraftId": "j_22m1a",
@@ -28468,6 +30083,91 @@
     "aircraftId": "j_22m1a",
     "presetId": "j_22m1a_e_24_a1",
     "name": "e 24 a1 slot1; e 24 a1 slot2; e 24 a1 slot4; e 24 a1 slot5"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_default",
+    "name": "pl10 default slot1; pl12a default slot4; pl12a default slot7; pl10 default slot10"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_pl12a",
+    "name": "pl12a default slot4; pl12a slot5; pl12a slot6; pl12a default slot7"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_pl12a_beast_mode",
+    "name": "pl12a slot1; pl12a slot2; pl12a slot3; pl12a default slot4; pl12a slot5; pl12a slot6; pl12a default slot7; pl12a slot8; pl12a slot9; pl12a slot10"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_pl10",
+    "name": "pl10 default slot1; pl10 slot2; pl10 slot3; pl10 slot8; pl10 slot9; pl10 default slot10"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_gb3",
+    "name": "gb3 slot2; gb3 slot3; gb3 slot8; gb3 slot9"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_ls1000",
+    "name": "ls1000 slot2; ls1000 slot3; ls1000 slot8; ls1000 slot9"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_ls6_500_ir",
+    "name": "ls6 500 ir slot2; ls6 500 ir slot3; ls6 500 ir slot8; ls6 500 ir slot9"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_ls6_500",
+    "name": "ls6 500 slot2; ls6 500 slot3; ls6 500 slot8; ls6 500 slot9"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_ch_gb6a_cluster",
+    "name": "ch gb6a cluster slot2; ch gb6a cluster slot3; ch gb6a cluster slot8; ch gb6a cluster slot9"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_ch_gb6a_penetration",
+    "name": "ch gb6a penetration slot2; ch gb6a penetration slot3; ch gb6a penetration slot8; ch gb6a penetration slot9"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_ls6_250_ir",
+    "name": "ls6 250 ir slot2; ls6 250 ir slot3; ls6 250 ir slot8; ls6 250 ir slot9"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_ls6_250",
+    "name": "ls6 250 slot2; ls6 250 slot3; ls6 250 slot8; ls6 250 slot9"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_kd_88_ir",
+    "name": "kd 88 ir slot2; kd 88 ir slot3; kd 88 ir slot8; kd 88 ir slot9"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_ld10",
+    "name": "ld10 slot1; ld10 slot2; ld10 slot3; ld10 slot4; ld10 slot5; ld10 slot6; ld10 slot7; ld10 slot8; ld10 slot9; ld10 slot10"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_cm102",
+    "name": "cm 102 slot2; cm 102 slot3; cm 102 slot8; cm 102 slot9"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_yj91a",
+    "name": "yj91a slot2; yj91a slot3; yj91a slot8; yj91a slot9"
+  },
+  {
+    "aircraftId": "j_35",
+    "presetId": "j_35_yj91as",
+    "name": "yj91as slot2; yj91as slot3; yj91as slot8; yj91as slot9"
   },
   {
     "aircraftId": "j_7_mk2",
@@ -30158,6 +31858,16 @@
     "aircraftId": "jh_7a2",
     "presetId": "jh_7a2_sl_1000j",
     "name": "ls1000 slot4; ls1000 slot5; k adc03a; ls1000 slot8; ls1000 slot9"
+  },
+  {
+    "aircraftId": "jh_7a2",
+    "presetId": "jh_7a2_ch_gb6a_cluster",
+    "name": "ch gb6a cluster slot4; ch gb6a cluster slot5; ch gb6a cluster slot8; ch gb6a cluster slot9"
+  },
+  {
+    "aircraftId": "jh_7a2",
+    "presetId": "jh_7a2_ch_gb6a_penetration",
+    "name": "ch gb6a penetration slot4; ch gb6a penetration slot5; ch gb6a penetration slot8; ch gb6a penetration slot9"
   },
   {
     "aircraftId": "jh_7a2",
@@ -35726,6 +37436,16 @@
   },
   {
     "aircraftId": "mig_23m",
+    "presetId": "mig_23m_bomb_rbk_500_ao_2_5rtm",
+    "name": "4x rbk 500 ao 2 5rtm"
+  },
+  {
+    "aircraftId": "mig_23m",
+    "presetId": "mig_23m_bomb_rbk_500_ptab",
+    "name": "4x rbk 500 ptab"
+  },
+  {
+    "aircraftId": "mig_23m",
     "presetId": "mig_23m_bomb_ofab250sh",
     "name": "4x ofab 250sh"
   },
@@ -35816,6 +37536,16 @@
   },
   {
     "aircraftId": "mig_23mf_germany",
+    "presetId": "mig_23mf_bomb_rbk_500_ao_2_5rtm",
+    "name": "4x rbk 500 ao 2 5rtm"
+  },
+  {
+    "aircraftId": "mig_23mf_germany",
+    "presetId": "mig_23mf_bomb_rbk_500_ptab",
+    "name": "4x rbk 500 ptab"
+  },
+  {
+    "aircraftId": "mig_23mf_germany",
     "presetId": "mig_23mf_bomb_ofab250sh",
     "name": "4x ofab 250sh"
   },
@@ -35906,6 +37636,16 @@
   },
   {
     "aircraftId": "mig_23mf_hungary",
+    "presetId": "mig_23mf_bomb_rbk_500_ao_2_5rtm",
+    "name": "4x rbk 500 ao 2 5rtm"
+  },
+  {
+    "aircraftId": "mig_23mf_hungary",
+    "presetId": "mig_23mf_bomb_rbk_500_ptab",
+    "name": "4x rbk 500 ptab"
+  },
+  {
+    "aircraftId": "mig_23mf_hungary",
     "presetId": "mig_23mf_bomb_ofab250sh",
     "name": "4x ofab 250sh"
   },
@@ -35988,6 +37728,16 @@
     "aircraftId": "mig_23ml",
     "presetId": "mig_23ml_bomb_fab500m_62",
     "name": "4x fab 500m 62t; ltc"
+  },
+  {
+    "aircraftId": "mig_23ml",
+    "presetId": "mig_23ml_bomb_rbk_500_ao_2_5rtm",
+    "name": "4x rbk 500 ao 2 5rtm; ltc"
+  },
+  {
+    "aircraftId": "mig_23ml",
+    "presetId": "mig_23ml_bomb_rbk_500_ptab",
+    "name": "4x rbk 500 ptab; ltc"
   },
   {
     "aircraftId": "mig_23ml",
@@ -36121,6 +37871,16 @@
   },
   {
     "aircraftId": "mig_23mla",
+    "presetId": "mig_23mla_bomb_rbk_500_ao_2_5rtm",
+    "name": "4x rbk 500 ao 2 5rtm"
+  },
+  {
+    "aircraftId": "mig_23mla",
+    "presetId": "mig_23mla_bomb_rbk_500_ptab",
+    "name": "4x rbk 500 ptab"
+  },
+  {
+    "aircraftId": "mig_23mla",
     "presetId": "mig_23mla_bomb_ofab250sh",
     "name": "4x ofab 250sh"
   },
@@ -36211,6 +37971,11 @@
   },
   {
     "aircraftId": "mig_23mld",
+    "presetId": "mig_23mld_rocket_r73",
+    "name": "4x r 73"
+  },
+  {
+    "aircraftId": "mig_23mld",
     "presetId": "mig_23mld_rocket_ub16",
     "name": "4x ub 16 57 s5k"
   },
@@ -36253,6 +38018,16 @@
     "aircraftId": "mig_23mld",
     "presetId": "mig_23mld_bomb_fab500m_62",
     "name": "4x fab 500m 62t"
+  },
+  {
+    "aircraftId": "mig_23mld",
+    "presetId": "mig_23mld_bomb_rbk_500_ao_2_5rtm",
+    "name": "4x rbk 500 ao 2 5rtm"
+  },
+  {
+    "aircraftId": "mig_23mld",
+    "presetId": "mig_23mld_bomb_rbk_500_ptab",
+    "name": "4x rbk 500 ptab"
   },
   {
     "aircraftId": "mig_23mld",
@@ -36353,6 +38128,11 @@
     "aircraftId": "mig_27k",
     "presetId": "mig_27k_kab500l",
     "name": "4x kab 500l"
+  },
+  {
+    "aircraftId": "mig_27k",
+    "presetId": "mig_27k_kab500l_k",
+    "name": "4x kab 500l k"
   },
   {
     "aircraftId": "mig_27k",
@@ -36796,6 +38576,11 @@
   },
   {
     "aircraftId": "mig_29_9_12_sniper",
+    "presetId": "mig_29_9_12_sniper_r73",
+    "name": "6x r73"
+  },
+  {
+    "aircraftId": "mig_29_9_12_sniper",
     "presetId": "mig_29_9_12_sniper_s24_r60mk",
     "name": "2x default r60mk; 4x s24"
   },
@@ -37195,6 +38980,166 @@
     "name": "4x zb 500"
   },
   {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_default",
+    "name": "2x r73 default; 2x r77 default; 4x r77; ptb slot5"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_drop_tank",
+    "name": "ptb slot3; ptb slot4; ptb slot5; ptb slot6; ptb slot7"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_r73",
+    "name": "2x r73 default; 6x r73"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_r77",
+    "name": "2x r77 default; 4x r77"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_b8m1",
+    "name": "2x r73 default; 2x r77 default; 4x b8m1 s 8ko"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_c13",
+    "name": "2x r73 default; 2x r77 default; 4x s 13"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_s_24_b",
+    "name": "2x r73 default; 2x r77 default; 4x s 24 b"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_s_25_o",
+    "name": "2x r73 default; 2x r77 default; s 25 o slot3; s 25 o slot4; s 25 o slot6; s 25 o slot7"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_4x_s_25l",
+    "name": "s25l slot3; s25l slot4; s25l slot6; s25l slot7"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_4x_s_25l_aam",
+    "name": "2x r73 default; 2x r77 default; s25l slot3; s25l slot4; s25l slot6; s25l slot7"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_4x_kh_25ml",
+    "name": "4x kh 25ml"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_4x_kh_25ml_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kh 25ml"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_4x_kh_29l",
+    "name": "4x kh 29l"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_4x_kh_29l_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kh 29l"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_kh_29t",
+    "name": "kh 29td slot3; kh 29td slot4; kh 29td slot6; kh 29td slot7"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_kh_29t_aam",
+    "name": "2x r73 default; 2x r77 default; kh 29td slot3; kh 29td slot4; kh 29td slot6; kh 29td slot7"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_kh_31p_l_111",
+    "name": "2x r73 default; 2x r77 default; kh 31p 111 slot3; kh 31p 111 slot4; kh 31p 111 slot6; kh 31p 111 slot7"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_kh_31p_l_112",
+    "name": "2x r73 default; 2x r77 default; kh 31p 112 slot3; kh 31p 112 slot4; kh 31p 112 slot6; kh 31p 112 slot7"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_kh_31p_l_113",
+    "name": "2x r73 default; 2x r77 default; kh 31p 113 slot3; kh 31p 113 slot4; kh 31p 113 slot6; kh 31p 113 slot7"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_kh_31a",
+    "name": "2x r73 default; 2x r77 default; kh 31a slot3; kh 31a slot4; kh 31a slot6; kh 31a slot7"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_fab_100_120",
+    "name": "2x r73 default; 2x r77 default; 4x fab 100 x4"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_fab_250m_62",
+    "name": "2x r73 default; 2x r77 default; 4x fab 250m 62 x2"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_fab_500m_62",
+    "name": "2x r73 default; 2x r77 default; 2x fab 500m 62t; 2x fab 500 m62 x2"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_ofab_250sh",
+    "name": "2x r73 default; 2x r77 default; 4x ofab 250sh x2"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_fab_500sh",
+    "name": "2x r73 default; 2x r77 default; 2x fab 500sh; 2x fab 500sh x2"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_gbu_16",
+    "name": "3x us gbu 16; litening pod"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_gbu_16_aam",
+    "name": "2x r73 default; 2x r77 default; 3x us gbu 16; litening pod"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_kab500kr_e",
+    "name": "4x kab 500kr"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_kab500kr_e_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kab 500kr"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_rbk_500_ao_2_5rtm",
+    "name": "2x r73 default; 2x r77 default; 2x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_rbk_500_ptab",
+    "name": "2x r73 default; 2x r77 default; 2x rbk 500 ptab; 2x rbk 500 ptab x2"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "presetId": "mig_29k_india_zb500",
+    "name": "2x r73 default; 2x r77 default; 4x zb 500"
+  },
+  {
     "aircraftId": "mig_29kr_9_41r",
     "presetId": "mig_29kr_9_41r_default",
     "name": "2x r73 default; 2x r77 default; ptb slot3; ptb slot4; ptb slot5; ptb slot6; ptb slot7"
@@ -37438,6 +39383,236 @@
     "aircraftId": "mig_29m_9_15",
     "presetId": "mig_29m_9_15_4x_zb500",
     "name": "4x zb 500"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_default",
+    "name": "2x r73 default; 2x r77 default; 4x r77; ptb slot6"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_ptb",
+    "name": "ptb slot3; ptb slot4; ptb slot6; ptb slot8; ptb slot9"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_8x_r73",
+    "name": "2x r73 default; 6x r73"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_r27t",
+    "name": "4x r27t"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_r27r",
+    "name": "4x r27r"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_2x_r27et",
+    "name": "2x r27et"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_2x_r27er",
+    "name": "2x r27er"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_6x_r77",
+    "name": "2x r77 default; 4x r77"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_b8m1",
+    "name": "2x r73 default; 2x r77 default; 4x b8m1 s 8ko"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_c13",
+    "name": "2x r73 default; 2x r77 default; 4x s 13"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_s_24_b",
+    "name": "2x r73 default; 2x r77 default; 4x s 24 b"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_s_25_o",
+    "name": "2x r73 default; 2x r77 default; s 25 o slot3; s 25 o slot4; s 25 o slot8; s 25 o slot9"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_16x_fab_100_120",
+    "name": "2x r73 default; 2x r77 default; 4x fab 100 x4"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_8x_fab_250m_62",
+    "name": "2x r73 default; 2x r77 default; 4x fab 250m 62 x2"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_8x_fab_500m_62",
+    "name": "2x r73 default; 2x r77 default; 2x fab 500m 62t; 2x fab 500 m62 x2"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_8x_ofab_250sh",
+    "name": "2x r73 default; 2x r77 default; 4x ofab 250sh x2"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_8x_fab_500sh",
+    "name": "2x r73 default; 2x r77 default; 2x fab 500sh; 2x fab 500sh x2"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_s_25l",
+    "name": "s25l slot3; s25l slot4; s25l slot8; s25l slot9"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_s_25l_aam",
+    "name": "2x r73 default; 2x r77 default; s25l slot3; s25l slot4; s25l slot8; s25l slot9"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_kh_25ml",
+    "name": "4x kh 25ml"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_kh_25ml_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kh 25ml"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_kh_29l",
+    "name": "4x kh 29l"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_kh_29l_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kh 29l"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_kh_29td",
+    "name": "4x kh 29t"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_kh_29td_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kh 29t"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kh_31p_l_111",
+    "name": "4x kh 31p 111"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kh_31p_l_111_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kh 31p 111"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kh_31p_l_112",
+    "name": "4x kh 31p 112"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kh_31p_l_112_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kh 31p 112"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kh_31p_l_113",
+    "name": "4x kh 31p 113"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kh_31p_l_113_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kh 31p 113"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kh_31a",
+    "name": "4x kh 31a"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kh_31a_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kh 31a"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kh_35u",
+    "name": "4x kh 35"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kh_35u_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kh 35"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kab500kr_e",
+    "name": "4x kab 500kr"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kab500kr_e_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kab 500kr"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kab500l",
+    "name": "4x kab 500l; t220"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kab500l_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kab 500l; t220"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kab500l_k",
+    "name": "4x kab 500l k; t220"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kab500l_k_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kab 500l k; t220"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kab500s",
+    "name": "4x kab 500s"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_kab500s_aam",
+    "name": "2x r73 default; 2x r77 default; 4x kab 500s"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_rbk_500_ao_2_5rtm",
+    "name": "2x r73 default; 2x r77 default; 2x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_rbk_500_ptab",
+    "name": "2x r73 default; 2x r77 default; 2x rbk 500 ptab; 2x rbk 500 ptab x2"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "presetId": "mig_29m2_egypt_4x_zb500",
+    "name": "2x r73 default; 2x r77 default; 4x zb 500"
   },
   {
     "aircraftId": "mig_29n",
@@ -37756,6 +39931,11 @@
   },
   {
     "aircraftId": "mig_35",
+    "presetId": "mig_35_8x_r74m",
+    "name": "8x r74m"
+  },
+  {
+    "aircraftId": "mig_35",
     "presetId": "mig_35_4x_r27t",
     "name": "4x r27t"
   },
@@ -37891,6 +40071,11 @@
   },
   {
     "aircraftId": "mig_35",
+    "presetId": "mig_35_kab500l_k",
+    "name": "4x kab 500l k; t220"
+  },
+  {
+    "aircraftId": "mig_35",
     "presetId": "mig_35_kab500s",
     "name": "4x kab 500s"
   },
@@ -37908,6 +40093,26 @@
     "aircraftId": "mig_35",
     "presetId": "mig_35_grom2",
     "name": "4x grom2"
+  },
+  {
+    "aircraftId": "mig_35",
+    "presetId": "mig_35_kh_69",
+    "name": "4x kh 69"
+  },
+  {
+    "aircraftId": "mig_35",
+    "presetId": "mig_35_kh_69_cluster",
+    "name": "4x kh 69 cluster"
+  },
+  {
+    "aircraftId": "mig_35",
+    "presetId": "mig_35_kh_59mk2",
+    "name": "4x kh 59mk2"
+  },
+  {
+    "aircraftId": "mig_35",
+    "presetId": "mig_35_kh_59mk2_cluster",
+    "name": "4x kh 59mk2 cluster"
   },
   {
     "aircraftId": "mig_35",
@@ -39280,6 +41485,106 @@
     "name": "2x r550 magic 2 default; 2x mica em default; 2x mica em"
   },
   {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_default",
+    "name": "4x mica em; 2x r550 magic 2; 2x mica em default; ptb"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_r_550_magic_2",
+    "name": "2x r550 magic 2 default; 2x r550 magic 2"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_matra_super_530d",
+    "name": "2x matra super 530d"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_6x_mica_em",
+    "name": "4x mica em; 2x mica em default"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_mk82",
+    "name": "8x us 500lb mk 82 ldgp; us 500lb mk 82 ldgp x2"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_mk82_snakeye",
+    "name": "8x us 500lb mk 82 ldgp snakeye; us 500lb mk 82 ldgp x2 snakeye"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_gbu_12",
+    "name": "3x us gbu 12; us gbu 12 x2; sniper atp"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_gbu_16",
+    "name": "us gbu 16; sniper atp"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_gbu_24",
+    "name": "us gbu 24; sniper atp"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_pgm_500_laser",
+    "name": "3x pgm 500 laser; sniper atp"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_pgm_2000_laser",
+    "name": "pgm 2000 laser; sniper atp"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_pgm_500",
+    "name": "4x pgm 500"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_pgm_2000",
+    "name": "pgm 2000"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_gbu_12_aam",
+    "name": "2x r550 magic 2 default; 3x us gbu 12; 2x mica em default; us gbu 12 x2; sniper atp"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_gbu_16_aam",
+    "name": "2x r550 magic 2 default; 2x r550 magic 2; 2x mica em default; mica em; us gbu 16; sniper atp"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_gbu_24_aam",
+    "name": "2x r550 magic 2 default; 2x r550 magic 2; 2x mica em default; mica em; us gbu 24; sniper atp"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_pgm_500_laser_aam",
+    "name": "2x r550 magic 2 default; 3x pgm 500 laser; 2x mica em default; sniper atp"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_pgm_2000_laser_aam",
+    "name": "2x r550 magic 2 default; 2x r550 magic 2; 2x mica em default; mica em; pgm 2000 laser; sniper atp"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_pgm_500_aam",
+    "name": "2x r550 magic 2 default; 4x pgm 500; 2x mica em default"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "presetId": "mirage_2000_9ead_uae_pgm_2000_aam",
+    "name": "2x r550 magic 2 default; 2x r550 magic 2; 2x mica em default; 2x mica em; pgm 2000"
+  },
+  {
     "aircraftId": "mirage_2000c_s4",
     "presetId": "mirage_2000c_s4_default",
     "name": "ptb"
@@ -39886,6 +42191,11 @@
   },
   {
     "aircraftId": "mirage_5ba",
+    "presetId": "mirage_5ba_bl755",
+    "name": "bl755"
+  },
+  {
+    "aircraftId": "mirage_5ba",
     "presetId": "mirage_5ba_2xaim9b",
     "name": "2x aim 9b"
   },
@@ -40028,6 +42338,11 @@
     "aircraftId": "mirage_f1c",
     "presetId": "mirage_f1c_3x_1000kg_mk84",
     "name": "wing left rocket r550 magic 2; wing left middle bomb 1000kg samp mk84; wing right middle bomb 1000kg samp mk84; fuse bomb 1000kg samp mk84; wing right rocket r550 magic 2"
+  },
+  {
+    "aircraftId": "mirage_f1c",
+    "presetId": "mirage_f1c_blg66",
+    "name": "wing left rocket r550 magic 1; blg66 slot3; blg66 slot4; blg66 slot5; wing right rocket r550 magic 1"
   },
   {
     "aircraftId": "mirage_f1c",
@@ -40183,6 +42498,11 @@
     "aircraftId": "mirage_f1c_200",
     "presetId": "mirage_f1c_3x_1000kg_mk84",
     "name": "wing left rocket r550 magic 2; wing left middle bomb 1000kg samp mk84; wing right middle bomb 1000kg samp mk84; fuse bomb 1000kg samp mk84; wing right rocket r550 magic 2"
+  },
+  {
+    "aircraftId": "mirage_f1c_200",
+    "presetId": "mirage_f1c_blg66",
+    "name": "wing left rocket r550 magic 1; blg66 slot3; blg66 slot4; blg66 slot5; wing right rocket r550 magic 1"
   },
   {
     "aircraftId": "mirage_f1c_200",
@@ -40388,6 +42708,11 @@
     "aircraftId": "mirage_f1ct",
     "presetId": "mirage_f1ct_3x_1000kg_mk84",
     "name": "wing left middle bomb 1000kg samp mk84; fuse bomb 1000kg samp mk84; wing right middle bomb 1000kg samp mk84"
+  },
+  {
+    "aircraftId": "mirage_f1ct",
+    "presetId": "mirage_f1ct_blg66",
+    "name": "blg66 x2 slot3; blg66 x2 slot4; blg66 x2 slot5"
   },
   {
     "aircraftId": "mirage_f1ct",
@@ -40911,6 +43236,11 @@
   },
   {
     "aircraftId": "nf_5a_netherlands",
+    "presetId": "nf_5a_netherlands_bl755",
+    "name": "2x aim 9n; 5x bl755"
+  },
+  {
+    "aircraftId": "nf_5a_netherlands",
     "presetId": "nf_5a_netherlands_blu_1_aim9n",
     "name": "2x aim 9n; 5x blu1"
   },
@@ -41200,6 +43530,16 @@
     "name": "2x fab 500m 62t; r 60m x2 l; ptb; r 60m x2 r"
   },
   {
+    "aircraftId": "nt_mig_23mld",
+    "presetId": "nt_mig_23mld_bomb_rbk_500_ao_2_5rtm",
+    "name": "2x rbk 500 ao 2 5rtm; r 60m x2 l; ptb; r 60m x2 r"
+  },
+  {
+    "aircraftId": "nt_mig_23mld",
+    "presetId": "nt_mig_23mld_bomb_rbk_500_ptab",
+    "name": "2x rbk 500 ptab; r 60m x2 l; ptb; r 60m x2 r"
+  },
+  {
     "aircraftId": "nt_su_24m",
     "presetId": "nt_su_24m_default",
     "name": "wing middle left rocket r 60 x2; ptb left; ptb fuse; ptb right; wing middle right rocket r 60 x2"
@@ -41228,6 +43568,11 @@
     "aircraftId": "nt_su_24m",
     "presetId": "nt_su_24m_bomb_kab500l",
     "name": "wing middle left rocket r 60 x2; left wing kab 500l; fuse left kab 500l; fuse kab 500l; fuse right kab 500l; right wing kab 500l; wing middle right rocket r 60 x2"
+  },
+  {
+    "aircraftId": "nt_su_24m",
+    "presetId": "nt_su_24m_bomb_kab500l_k",
+    "name": "wing middle left rocket r 60 x2; left wing kab 500l k; fuse left kab 500l k; fuse kab 500l k; fuse right kab 500l k; right wing kab 500l k; wing middle right rocket r 60 x2"
   },
   {
     "aircraftId": "nt_su_24m",
@@ -41502,6 +43847,11 @@
   {
     "aircraftId": "p_108b_serie2",
     "presetId": "p_108b_7x500kg_gp",
+    "name": "no suspended armament"
+  },
+  {
+    "aircraftId": "p_35a",
+    "presetId": "p_35a_default",
     "name": "no suspended armament"
   },
   {
@@ -43305,6 +45655,11 @@
     "name": "2x us mk13 torpedo"
   },
   {
+    "aircraftId": "pby-5a",
+    "presetId": "pby_5_4x_350lb_depth_charge",
+    "name": "2x 350lb dp; 350lb dp left; 350lb dp right"
+  },
+  {
     "aircraftId": "pby-5a_late_france",
     "presetId": "pby_5a_late_france_16x100lbs",
     "name": "2x us 100lb; us 100lb left; us 100lb x6 left; us 100lb x6 right; us 100lb right"
@@ -43365,6 +45720,11 @@
     "name": "2x us mk13 torpedo"
   },
   {
+    "aircraftId": "pby-5a_raf",
+    "presetId": "pby_5_4x_350lb_depth_charge",
+    "name": "2x 350lb dp; 350lb dp left; 350lb dp right"
+  },
+  {
     "aircraftId": "pby-5a_ussr",
     "presetId": "pby_5_16x100lbs",
     "name": "2x us 100lb; us 100lb left; us 100lb x6 left; us 100lb x6 right; us 100lb right"
@@ -43393,6 +45753,11 @@
     "aircraftId": "pby-5a_ussr",
     "presetId": "pby_5_2xmk13_case",
     "name": "2x us mk13 torpedo"
+  },
+  {
+    "aircraftId": "pby-5a_ussr",
+    "presetId": "pby_5_4x_350lb_depth_charge",
+    "name": "2x 350lb dp; 350lb dp left; 350lb dp right"
   },
   {
     "aircraftId": "pe-2-1",
@@ -44165,6 +46530,11 @@
     "name": "2x 45 36m"
   },
   {
+    "aircraftId": "r_38_belgium",
+    "presetId": "r_38_belgium_default",
+    "name": "no suspended armament"
+  },
+  {
     "aircraftId": "r2y2_kai",
     "presetId": "r2y2_default",
     "name": "no suspended armament"
@@ -44212,7 +46582,7 @@
   {
     "aircraftId": "rafale_c_f3",
     "presetId": "rafale_c_f3_default",
-    "name": "r550 magic 2 slot1 default; mica em slot2 default; ptb 1; ptb 2; ptb 3; mica em slot11 default; r550 magic 2 slot12 default"
+    "name": "mica ir slot1; mica em slot2 default; ptb 1; ptb 2; ptb 3; mica em slot11 default; mica ir slot12"
   },
   {
     "aircraftId": "rafale_c_f3",
@@ -44223,6 +46593,11 @@
     "aircraftId": "rafale_c_f3",
     "presetId": "rafale_c_f3_r550",
     "name": "r550 magic 2 slot1 default; r550 magic 2 slot12 default"
+  },
+  {
+    "aircraftId": "rafale_c_f3",
+    "presetId": "rafale_c_f3_mica_ir",
+    "name": "mica ir slot1; mica ir slot2; mica ir slot3; mica ir slot5; mica ir slot8; mica ir slot10; mica ir slot11; mica ir slot12"
   },
   {
     "aircraftId": "rafale_c_f3",
@@ -44277,7 +46652,7 @@
   {
     "aircraftId": "rafale_eg_greece",
     "presetId": "rafale_c_f3_default",
-    "name": "r550 magic 2 slot1 default; mica em slot2 default; ptb 1; ptb 2; ptb 3; mica em slot11 default; r550 magic 2 slot12 default"
+    "name": "mica ir slot1; mica em slot2 default; ptb 1; ptb 2; ptb 3; mica em slot11 default; mica ir slot12"
   },
   {
     "aircraftId": "rafale_eg_greece",
@@ -44288,6 +46663,11 @@
     "aircraftId": "rafale_eg_greece",
     "presetId": "rafale_c_f3_r550",
     "name": "r550 magic 2 slot1 default; r550 magic 2 slot12 default"
+  },
+  {
+    "aircraftId": "rafale_eg_greece",
+    "presetId": "rafale_c_f3_mica_ir",
+    "name": "mica ir slot1; mica ir slot2; mica ir slot3; mica ir slot5; mica ir slot8; mica ir slot10; mica ir slot11; mica ir slot12"
   },
   {
     "aircraftId": "rafale_eg_greece",
@@ -44342,7 +46722,7 @@
   {
     "aircraftId": "rafale_m_f3r",
     "presetId": "rafale_c_f3_default",
-    "name": "r550 magic 2 slot1 default; mica em slot2 default; ptb 1; ptb 2; ptb 3; mica em slot11 default; r550 magic 2 slot12 default"
+    "name": "mica ir slot1; mica em slot2 default; ptb 1; ptb 2; ptb 3; mica em slot11 default; mica ir slot12"
   },
   {
     "aircraftId": "rafale_m_f3r",
@@ -44353,6 +46733,11 @@
     "aircraftId": "rafale_m_f3r",
     "presetId": "rafale_c_f3_r550",
     "name": "r550 magic 2 slot1 default; r550 magic 2 slot12 default"
+  },
+  {
+    "aircraftId": "rafale_m_f3r",
+    "presetId": "rafale_c_f3_mica_ir",
+    "name": "mica ir slot1; mica ir slot2; mica ir slot3; mica ir slot5; mica ir slot8; mica ir slot10; mica ir slot11; mica ir slot12"
   },
   {
     "aircraftId": "rafale_m_f3r",
@@ -46666,8 +49051,8 @@
   },
   {
     "aircraftId": "saab_jas39e",
-    "presetId": "saab_jas39e_rockets_rb_74m_default",
-    "name": "2x rb74m default; aim120c default slot4; aim120c default slot6"
+    "presetId": "saab_jas39e_rockets_rb_98_default",
+    "name": "2x rb98 default; aim120c default slot4; aim120c default slot6"
   },
   {
     "aircraftId": "saab_jas39e",
@@ -46678,6 +49063,16 @@
     "aircraftId": "saab_jas39e",
     "presetId": "saab_jas39e_rockets_rb_74m_bol",
     "name": "2x rb74m default; 4x rb74m bol"
+  },
+  {
+    "aircraftId": "saab_jas39e",
+    "presetId": "saab_jas39e_rockets_rb_98",
+    "name": "2x rb98 default; 4x rb98"
+  },
+  {
+    "aircraftId": "saab_jas39e",
+    "presetId": "saab_jas39e_rockets_rb_98_bol",
+    "name": "2x rb98 default; 4x rb98 bol"
   },
   {
     "aircraftId": "saab_jas39e",
@@ -48760,6 +51155,11 @@
     "name": "no suspended armament"
   },
   {
+    "aircraftId": "spad_13_event",
+    "presetId": "spad_13_default",
+    "name": "no suspended armament"
+  },
+  {
     "aircraftId": "spitfire_f22",
     "presetId": "default",
     "name": "no suspended armament"
@@ -49817,7 +52217,7 @@
   {
     "aircraftId": "su_17m2",
     "presetId": "su_17m2_bomb_ofab250sh",
-    "name": "2x wing left fab 250sh; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1"
+    "name": "wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh"
   },
   {
     "aircraftId": "su_17m2",
@@ -49912,7 +52312,7 @@
   {
     "aircraftId": "su_17m4",
     "presetId": "su_17m4_bomb_ofab250sh",
-    "name": "2x wing left fab 250sh; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1"
+    "name": "wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh"
   },
   {
     "aircraftId": "su_17m4",
@@ -50107,7 +52507,7 @@
   {
     "aircraftId": "su_22m3",
     "presetId": "su_22m3_bomb_ofab250sh",
-    "name": "2x wing left fab 250sh; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1"
+    "name": "wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh"
   },
   {
     "aircraftId": "su_22m3",
@@ -50222,7 +52622,7 @@
   {
     "aircraftId": "su_22m3_hungary",
     "presetId": "su_22m3_bomb_ofab250sh",
-    "name": "2x wing left fab 250sh; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1"
+    "name": "wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh"
   },
   {
     "aircraftId": "su_22m3_hungary",
@@ -50312,7 +52712,7 @@
   {
     "aircraftId": "su_22m4",
     "presetId": "su_22m4_bomb_ofab250sh",
-    "name": "2x wing left fab 250sh; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1"
+    "name": "wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh"
   },
   {
     "aircraftId": "su_22m4",
@@ -50437,7 +52837,7 @@
   {
     "aircraftId": "su_22m4_de_wtd61",
     "presetId": "su_22m4_de_wtd61_bomb_ofab250sh",
-    "name": "2x wing left fab 250sh; wing left single r 60mk; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1; wing right single r 60mk"
+    "name": "wing left fab 250sh; wing left single r 60mk; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right single r 60mk; wing right fab 250sh"
   },
   {
     "aircraftId": "su_22m4_de_wtd61",
@@ -50545,6 +52945,151 @@
     "name": "4x sppu 22; wing left single r 60mk; wing right single r 60mk"
   },
   {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_default",
+    "name": "ptb left1; ptb left; ptb right; ptb right1"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_rocket_r60mk_default",
+    "name": "wing left single r 60mk; wing right single r 60mk"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_rocket_r60mk",
+    "name": "wing left single r 60mk; wing middle left rocket r 60mk x2; wing middle right rocket r 60mk x2; wing right single r 60mk"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_targeting_pod_oghab_11",
+    "name": "oghab 11"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_rocket_ub32",
+    "name": "6x container ub 32"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_rocket_s24",
+    "name": "wing left rocket s24; wing middle left rocket s 24; fuse left rocket s 24; fuse right rocket s 24; wing middle right rocket s 24; wing right rocket s24"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_rocket_b8m",
+    "name": "4x container s8ko"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_rocket_b13l",
+    "name": "4x container s13of"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_rocket_s25o",
+    "name": "wing left rocket s25o; wing right rocket s25o"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_bomb_ofab100_120",
+    "name": "wing left containers ofab 100 120; wing left middle ofab 100 120 x1; fuse containers left ofab 100 120 x4; fuse containers right ofab 100 120 x4; wing right middle ofab 100 120 x1; wing right containers ofab 100 120"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_bomb_ofab250",
+    "name": "wing left fab 250; wing left middle fab 250 x1; fuse containers left fab 250 x3; fuse containers right fab 250 x3; wing right middle fab 250 x1; wing right fab 250"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_bomb_fab500m_62",
+    "name": "wing left fab 500; wing left middle fab 500 x1; fuse left fab 500 x2; fuse right fab 500 x2; wing right middle fab 500 x1; wing right fab 500"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_bomb_ofab250sh",
+    "name": "wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_bomb_fab500sh",
+    "name": "2x wing left fab 500sh; fuse left fab 500sh x2; fuse right fab 500sh x2; 2x wing right middle fab 500sh x1"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_ir_yasin",
+    "name": "wing left ir yasin; wing left middle ir yasin; wing right middle ir yasin; wing right ir yasin"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_bomb_rbk_500_ao_2_5rtm",
+    "name": "4x rbk 500 ao 2 5rtm; 2x rbk 500 ao 2 5rtm x2"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_bomb_rbk_500_ptab",
+    "name": "4x rbk 500 ptab; 2x rbk 500 ptab x2"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_bl755",
+    "name": "4x bl755; 2x bl755 x2"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_zb500",
+    "name": "4x zb500"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_rocket_s25l",
+    "name": "wing left rocket s25l; oghab 11; wing right rocket s25l"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_rocket_kh25",
+    "name": "wing left rocket kh25 ml; oghab 11; fuse left rocket kh25 ml; fuse right rocket kh25 ml; wing right rocket kh25 ml"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_ir_bina",
+    "name": "wing left ir bina; oghab 11; fuse left ir bina; fuse right ir bina; wing right ir bina"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_rocket_kh29l",
+    "name": "oghab 11; fuse left rocket kh29 l; fuse right rocket kh29 l"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_rocket_kh29t",
+    "name": "fuse left rocket kh29 t; fuse right rocket kh29 t"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_kh_27ps",
+    "name": "kh 27ps slot4; l 086 viuga 17 slot5; kh 27ps slot6"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_kh_58u_a",
+    "name": "kh 58u a slot4; l 086 viuga 17 slot5; kh 58u a slot6"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_kh_58u_b",
+    "name": "kh 58u b slot4; l 086 viuga 17 slot5; kh 58u b slot6"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_kh_58u_c",
+    "name": "kh 58u c slot4; l 086 viuga 17 slot5; kh 58u c slot6"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "presetId": "su_22m4_iriaf_sppu_22",
+    "name": "4x sppu 22"
+  },
+  {
     "aircraftId": "su_22um3k",
     "presetId": "su_22um3k_default",
     "name": "ptb left1; ptb left; ptb right; ptb right1"
@@ -50572,27 +53117,27 @@
   {
     "aircraftId": "su_22um3k",
     "presetId": "su_22um3k_bomb_fab500m_62",
-    "name": "wing left fab 500; fuse left fab 500 x2; fuse right fab 500 x2; wing right fab 500"
+    "name": "wing left fab 500; wing left middle fab 500 x1; fuse left fab 500 x2; fuse right fab 500 x2; wing right middle fab 500 x1; wing right fab 500"
   },
   {
     "aircraftId": "su_22um3k",
     "presetId": "su_22um3k_bomb_ofab250sh",
-    "name": "2x wing left fab 250sh; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; 2x wing right middle fab 250sh x1"
+    "name": "wing left fab 250sh; wing left middle fab 250sh x1; fuse containers left fab 250sh x3; fuse containers right fab 250sh x3; wing right middle fab 250sh x1; wing right fab 250sh"
   },
   {
     "aircraftId": "su_22um3k",
     "presetId": "su_22um3k_bomb_fab500sh",
-    "name": "wing left fab 500sh; fuse left fab 500sh x2; fuse right fab 500sh x2; wing right middle fab 500sh x1"
+    "name": "wing left fab 500sh; wing left middle fab 500sh x1; fuse left fab 500sh x2; fuse right fab 500sh x2; wing right middle fab 500sh x1; wing right fab 500sh"
   },
   {
     "aircraftId": "su_22um3k",
     "presetId": "su_22um3k_bomb_rbk_500_ao_2_5rtm",
-    "name": "4x rbk 500 ao 2 5rtm"
+    "name": "6x rbk 500 ao 2 5rtm"
   },
   {
     "aircraftId": "su_22um3k",
     "presetId": "su_22um3k_bomb_rbk_500_ptab",
-    "name": "4x rbk 500 ptab"
+    "name": "6x rbk 500 ptab"
   },
   {
     "aircraftId": "su_22um3k",
@@ -50721,6 +53266,11 @@
   },
   {
     "aircraftId": "su_24m",
+    "presetId": "su_24m_bomb_kab500l_k",
+    "name": "wing left kab 500l k; left wing kab 500l k; fuse left kab 500l k; fuse kab 500l k; fuse right kab 500l k; right wing kab 500l k; wing right kab 500l k"
+  },
+  {
+    "aircraftId": "su_24m",
     "presetId": "su_24m_bomb_kab500s",
     "name": "wing left kab 500s; left wing kab 500s; fuse left kab 500s; fuse kab 500s; fuse right kab 500s; right wing kab 500s; wing right kab 500s"
   },
@@ -50728,6 +53278,11 @@
     "aircraftId": "su_24m",
     "presetId": "su_24m_bomb_umpk500",
     "name": "wing left umpk 500; left wing umpk 500; right wing umpk 500; wing right umpk 500"
+  },
+  {
+    "aircraftId": "su_24m",
+    "presetId": "su_24m_bomb_umpk_rbk_500_shoab",
+    "name": "wing left umpk rbk 500 shoab; left wing umpk rbk 500 shoab; right wing umpk rbk 500 shoab; wing right umpk rbk 500 shoab"
   },
   {
     "aircraftId": "su_24m",
@@ -52206,6 +54761,16 @@
   },
   {
     "aircraftId": "su_30mkm",
+    "presetId": "su_30mkm_rvv_md",
+    "name": "rvv md slot1; rvv md slot2; rvv md slot3; rvv md slot10; rvv md slot11; rvv md slot12"
+  },
+  {
+    "aircraftId": "su_30mkm",
+    "presetId": "su_30mkm_rvv_md2",
+    "name": "rvv md2 slot1; rvv md2 slot2; rvv md2 slot3; rvv md2 slot10; rvv md2 slot11; rvv md2 slot12"
+  },
+  {
+    "aircraftId": "su_30mkm",
     "presetId": "su_30mkm_r27et",
     "name": "r27et slot3; r27et slot10"
   },
@@ -52263,6 +54828,26 @@
     "aircraftId": "su_30mkm",
     "presetId": "su_30mkm_grom_2",
     "name": "grom2 slot3; grom2 slot4; grom2 slot5; grom2 slot7; grom2 slot8; grom2 slot9; grom2 slot10"
+  },
+  {
+    "aircraftId": "su_30mkm",
+    "presetId": "su_30mkm_kh_69",
+    "name": "kh 69 slot3; kh 69 slot4; kh 69 slot5; kh 69 slot8; kh 69 slot9; kh 69 slot10"
+  },
+  {
+    "aircraftId": "su_30mkm",
+    "presetId": "su_30mkm_kh_69_cluster",
+    "name": "kh 69 cluster slot3; kh 69 cluster slot4; kh 69 cluster slot5; kh 69 cluster slot8; kh 69 cluster slot9; kh 69 cluster slot10"
+  },
+  {
+    "aircraftId": "su_30mkm",
+    "presetId": "su_30mkm_kh_59mk2",
+    "name": "kh 59mk2 slot3; kh 59mk2 slot4; kh 59mk2 slot5; kh 59mk2 slot8; kh 59mk2 slot9; kh 59mk2 slot10"
+  },
+  {
+    "aircraftId": "su_30mkm",
+    "presetId": "su_30mkm_kh_59mk2_cluster",
+    "name": "kh 59mk2 cluster slot3; kh 59mk2 cluster slot4; kh 59mk2 cluster slot5; kh 59mk2 cluster slot8; kh 59mk2 cluster slot9; kh 59mk2 cluster slot10"
   },
   {
     "aircraftId": "su_30mkm",
@@ -52341,6 +54926,11 @@
   },
   {
     "aircraftId": "su_30mkm",
+    "presetId": "su_30mkm_kab_500l_k",
+    "name": "kab 500l k slot3; kab 500l k slot4; kab 500l k slot5; damocles; kab 500l k slot9; kab 500l k slot10"
+  },
+  {
+    "aircraftId": "su_30mkm",
     "presetId": "su_30mkm_gbu_12",
     "name": "gbu 12 slot3; gbu 12 slot4; damocles; gbu 12 slot9; gbu 12 slot10"
   },
@@ -52388,6 +54978,16 @@
     "aircraftId": "su_30sm",
     "presetId": "su_30sm_r73",
     "name": "r73 slot1 default; r73 slot2; r73 slot3; r73 slot10; r73 slot11; r73 slot12 default"
+  },
+  {
+    "aircraftId": "su_30sm",
+    "presetId": "su_30sm_r74m",
+    "name": "r74m slot1; r74m slot2; r74m slot3; r74m slot10; r74m slot11; r74m slot12"
+  },
+  {
+    "aircraftId": "su_30sm",
+    "presetId": "su_30sm_r74m2",
+    "name": "r74m2 slot1; r74m2 slot2; r74m2 slot3; r74m2 slot10; r74m2 slot11; r74m2 slot12"
   },
   {
     "aircraftId": "su_30sm",
@@ -52448,6 +55048,26 @@
     "aircraftId": "su_30sm",
     "presetId": "su_30sm_grom_2",
     "name": "grom2 slot3; grom2 slot4; grom2 slot5; grom2 slot7; grom2 slot8; grom2 slot9; grom2 slot10"
+  },
+  {
+    "aircraftId": "su_30sm",
+    "presetId": "su_30sm_kh_69",
+    "name": "kh 69 slot3; kh 69 slot4; kh 69 slot5; kh 69 slot8; kh 69 slot9; kh 69 slot10"
+  },
+  {
+    "aircraftId": "su_30sm",
+    "presetId": "su_30sm_kh_69_cluster",
+    "name": "kh 69 cluster slot3; kh 69 cluster slot4; kh 69 cluster slot5; kh 69 cluster slot8; kh 69 cluster slot9; kh 69 cluster slot10"
+  },
+  {
+    "aircraftId": "su_30sm",
+    "presetId": "su_30sm_kh_59mk2",
+    "name": "kh 59mk2 slot3; kh 59mk2 slot4; kh 59mk2 slot5; kh 59mk2 slot8; kh 59mk2 slot9; kh 59mk2 slot10"
+  },
+  {
+    "aircraftId": "su_30sm",
+    "presetId": "su_30sm_kh_59mk2_cluster",
+    "name": "kh 59mk2 cluster slot3; kh 59mk2 cluster slot4; kh 59mk2 cluster slot5; kh 59mk2 cluster slot8; kh 59mk2 cluster slot9; kh 59mk2 cluster slot10"
   },
   {
     "aircraftId": "su_30sm",
@@ -52526,6 +55146,11 @@
   },
   {
     "aircraftId": "su_30sm",
+    "presetId": "su_30sm_kab_500l_k",
+    "name": "kab 500l k slot3; kab 500l k slot4; kab 500l k slot5; t220; kab 500l k slot9; kab 500l k slot10"
+  },
+  {
+    "aircraftId": "su_30sm",
     "presetId": "su_30sm_upab_500",
     "name": "upab 500b slot3 x2; upab 500b slot5; upab 500b slot6; upab 500b slot7; upab 500b slot8; upab 500b slot10 x2"
   },
@@ -52562,12 +55187,17 @@
   {
     "aircraftId": "su_30sm2",
     "presetId": "su_30sm2_default",
-    "name": "r73 slot1 default; r77 slot4 default; r77 slot9 default; r73 slot12 default"
+    "name": "r74m2 slot1; r77 slot4 default; r77 slot9 default; r74m2 slot12"
   },
   {
     "aircraftId": "su_30sm2",
     "presetId": "su_30sm2_r73",
     "name": "r73 slot1 default; r73 slot2; r73 slot3; r73 slot10; r73 slot11; r73 slot12 default"
+  },
+  {
+    "aircraftId": "su_30sm2",
+    "presetId": "su_30sm2_r74m2",
+    "name": "r74m2 slot1; r74m2 slot2; r74m2 slot3; r74m2 slot10; r74m2 slot11; r74m2 slot12"
   },
   {
     "aircraftId": "su_30sm2",
@@ -52628,6 +55258,26 @@
     "aircraftId": "su_30sm2",
     "presetId": "su_30sm2_grom_2",
     "name": "grom2 slot3; grom2 slot4; grom2 slot5; grom2 slot7; grom2 slot8; grom2 slot9; grom2 slot10"
+  },
+  {
+    "aircraftId": "su_30sm2",
+    "presetId": "su_30sm2_kh_69",
+    "name": "kh 69 slot3; kh 69 slot4; kh 69 slot5; kh 69 slot8; kh 69 slot9; kh 69 slot10"
+  },
+  {
+    "aircraftId": "su_30sm2",
+    "presetId": "su_30sm2_kh_69_cluster",
+    "name": "kh 69 cluster slot3; kh 69 cluster slot4; kh 69 cluster slot5; kh 69 cluster slot8; kh 69 cluster slot9; kh 69 cluster slot10"
+  },
+  {
+    "aircraftId": "su_30sm2",
+    "presetId": "su_30sm2_kh_59mk2",
+    "name": "kh 59mk2 slot3; kh 59mk2 slot4; kh 59mk2 slot5; kh 59mk2 slot8; kh 59mk2 slot9; kh 59mk2 slot10"
+  },
+  {
+    "aircraftId": "su_30sm2",
+    "presetId": "su_30sm2_kh_59mk2_cluster",
+    "name": "kh 59mk2 cluster slot3; kh 59mk2 cluster slot4; kh 59mk2 cluster slot5; kh 59mk2 cluster slot8; kh 59mk2 cluster slot9; kh 59mk2 cluster slot10"
   },
   {
     "aircraftId": "su_30sm2",
@@ -52703,6 +55353,11 @@
     "aircraftId": "su_30sm2",
     "presetId": "su_30sm2_kab_500lg",
     "name": "kab 500lg slot3; kab 500lg slot4; kab 500lg slot5; t220; kab 500lg slot9; kab 500lg slot10"
+  },
+  {
+    "aircraftId": "su_30sm2",
+    "presetId": "su_30sm2_kab_500l_k",
+    "name": "kab 500l k slot3; kab 500l k slot4; kab 500l k slot5; t220; kab 500l k slot9; kab 500l k slot10"
   },
   {
     "aircraftId": "su_30sm2",
@@ -52901,6 +55556,26 @@
   },
   {
     "aircraftId": "su_34",
+    "presetId": "su_34_kh_69",
+    "name": "kh 69 slot3; kh 69 slot4; kh 69 slot5; kh 69 slot8; kh 69 slot9; kh 69 slot10"
+  },
+  {
+    "aircraftId": "su_34",
+    "presetId": "su_34_kh_69_cluster",
+    "name": "kh 69 cluster slot3; kh 69 cluster slot4; kh 69 cluster slot5; kh 69 cluster slot8; kh 69 cluster slot9; kh 69 cluster slot10"
+  },
+  {
+    "aircraftId": "su_34",
+    "presetId": "su_34_kh_59mk2",
+    "name": "kh 59mk2 slot3; kh 59mk2 slot4; kh 59mk2 slot5; kh 59mk2 slot8; kh 59mk2 slot9; kh 59mk2 slot10"
+  },
+  {
+    "aircraftId": "su_34",
+    "presetId": "su_34_kh_59mk2_cluster",
+    "name": "kh 59mk2 cluster slot3; kh 59mk2 cluster slot4; kh 59mk2 cluster slot5; kh 59mk2 cluster slot8; kh 59mk2 cluster slot9; kh 59mk2 cluster slot10"
+  },
+  {
+    "aircraftId": "su_34",
     "presetId": "su_34_rocket_kh_38",
     "name": "kh 38 slot3; kh 38 slot4; kh 38 slot5; kh 38 slot8; kh 38 slot9; kh 38 slot10"
   },
@@ -53006,6 +55681,11 @@
   },
   {
     "aircraftId": "su_34",
+    "presetId": "su_34_bomb_kab_500l_k",
+    "name": "kab 500l k slot3; kab 500l k slot4; kab 500l k slot5; kab 500l k slot7; kab 500l k slot8; kab 500l k slot9; kab 500l k slot10"
+  },
+  {
+    "aircraftId": "su_34",
     "presetId": "su_34_bomb_upab_500b",
     "name": "upab 500b slot3; upab 500b slot4; upab 500b slot5; upab 500b slot7; upab 500b slot8; upab 500b slot9; upab 500b slot10"
   },
@@ -53028,6 +55708,226 @@
     "aircraftId": "su_34",
     "presetId": "su_34_bomb_umpk_3000",
     "name": "umpk 3000 slot7"
+  },
+  {
+    "aircraftId": "su_34",
+    "presetId": "su_34_bomb_umpk_500m62",
+    "name": "umpk 500m62 slot3; umpk 500m62 slot4; umpk 500m62 slot9; umpk 500m62 slot10"
+  },
+  {
+    "aircraftId": "su_34",
+    "presetId": "su_34_bomb_umpk_rbk_500_shoab",
+    "name": "umpk rbk 500 shoab slot3; umpk rbk 500 shoab slot4; umpk rbk 500 shoab slot9; umpk rbk 500 shoab slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_default",
+    "name": "r74m2 slot1; r77 slot4 default; r77 slot9 default; r74m2 slot12"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_r73",
+    "name": "r73 slot1 default; r73 slot2; r73 slot3; r73 slot10; r73 slot11; r73 slot12 default"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_r74m2",
+    "name": "r74m2 slot1; r74m2 slot2; r74m2 slot3; r74m2 slot10; r74m2 slot11; r74m2 slot12"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_r27et",
+    "name": "r27et slot3; r27et slot4; r27et slot9; r27et slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_r27er",
+    "name": "r27er slot2; r27er slot3; r27er slot4; r27er slot5; r27er slot6; r27er slot7; r27er slot8; r27er slot9; r27er slot10; r27er slot11"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_r77",
+    "name": "r77 slot2; r77 slot3; r77 slot4 default; r77 slot5; r77 fuse x2 slot6; r77 fuse x2 slot7; r77 slot8; r77 slot9 default; r77 slot10; r77 slot11"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_b8m1",
+    "name": "s 8ko slot3 x2; s 8ko slot4; s 8ko slot9; s 8ko slot10 x2"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_c13",
+    "name": "s13 slot3 x2; s13 slot4; s13 slot9; s13 slot10 x2"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_s_25o",
+    "name": "s 25o 1 slot3 x2; s 25o 1 slot4; s 25o 1 slot9; s 25o 2 slot10 x2"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_29l",
+    "name": "kh 29l slot3; kh 29l slot4; kh 29l slot5; t220; kh 29l slot9; kh 29l slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_29t",
+    "name": "kh 29te slot3; kh 29te slot4; kh 29te slot5; kh 29te slot8; kh 29te slot9; kh 29te slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_59m",
+    "name": "kh 59m slot4; apk 9; kh 59m slot9"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_38l",
+    "name": "kh 38 slot3; kh 38 slot4; kh 38 slot5; t220; kh 38 slot9; kh 38 slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_38mt",
+    "name": "kh 38mt slot3; kh 38mt slot4; kh 38mt slot5; kh 38mt slot8; kh 38mt slot9; kh 38mt slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_grom_2",
+    "name": "grom2 slot3; grom2 slot4; grom2 slot5; grom2 slot7; grom2 slot8; grom2 slot9; grom2 slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_69",
+    "name": "kh 69 slot3; kh 69 slot4; kh 69 slot5; kh 69 slot8; kh 69 slot9; kh 69 slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_69_cluster",
+    "name": "kh 69 cluster slot3; kh 69 cluster slot4; kh 69 cluster slot5; kh 69 cluster slot8; kh 69 cluster slot9; kh 69 cluster slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_59mk2",
+    "name": "kh 59mk2 slot3; kh 59mk2 slot4; kh 59mk2 slot5; kh 59mk2 slot8; kh 59mk2 slot9; kh 59mk2 slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_59mk2_cluster",
+    "name": "kh 59mk2 cluster slot3; kh 59mk2 cluster slot4; kh 59mk2 cluster slot5; kh 59mk2 cluster slot8; kh 59mk2 cluster slot9; kh 59mk2 cluster slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_31pd",
+    "name": "kh 31pd slot3; kh 31pd slot4; kh 31pd slot5; kh 31pd slot8; kh 31pd slot9; kh 31pd slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_58",
+    "name": "kh 58 slot3; kh 58 slot4; kh 58 slot5; kh 58 slot8; kh 58 slot9; kh 58 slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_59mk",
+    "name": "kh 59mk slot3; kh 59mk slot4; kh 59mk slot7; kh 59mk slot9; kh 59mk slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_31a",
+    "name": "kh 31a slot3; kh 31a slot4; kh 31a slot5; kh 31a slot8; kh 31a slot9; kh 31a slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kh_35",
+    "name": "kh 35 slot3; kh 35 slot4; kh 35 slot5; kh 35 slot8; kh 35 slot9; kh 35 slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_ofab_100_120",
+    "name": "ofab 100 x6 slot3; ofab 100 x6 slot4; ofab 100 x6 slot5; ofab 100 x6 slot6; ofab 100 x6 slot7; ofab 100 x6 slot8; ofab 100 x6 slot9; ofab 100 x5 slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_fab_250_270",
+    "name": "ofab 250 270 x6 slot3; ofab 250 270 x4 slot4; ofab 250 270 x3 slot5; ofab 250 270 x3 slot6; ofab 250 270 x3 slot7; ofab 250 270 x3 slot8; ofab 250 270 x4 slot9; ofab 250 270 x6 slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_fab_250m_62",
+    "name": "fab 250m 62 x6 slot3; fab 250m 62 x4 slot4; fab 250m 62 x3 slot5; fab 250m 62 x3 slot6; fab 250m 62 x3 slot7; fab 250m 62 x3 slot8; fab 250m 62 x4 slot9; fab 250m 62 x6 slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_fab_250sh",
+    "name": "fab 250sh x6 slot3; fab 250sh x4 slot4; fab 250sh x3 slot5; fab 250sh x3 slot6; fab 250sh x3 slot7; fab 250sh x3 slot8; fab 250sh x4 slot9; fab 250sh x6 slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_fab_500m_62",
+    "name": "fab 500m 62 slot3 x2; fab 500m 62 slot4; fab 500m 62 slot5; fab 500m 62 slot6; fab 500m 62 slot7; fab 500m 62 slot8; fab 500m 62 slot9; fab 500m 62 slot10 x2"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_fab_500sh",
+    "name": "fab 500sh slot3 x2; fab 500sh slot4; fab 500sh slot5; fab 500sh slot6; fab 500sh slot7; fab 500sh slot8; fab 500sh slot9; fab 500sh slot10 x2"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_fab_1500",
+    "name": "fab 1500 slot4; fab 1500 slot7; fab 1500 slot9"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kab_250lg",
+    "name": "kab 250lg slot3; kab 250lg slot4; kab 250lg slot5; kab 250lg slot6; kab 250lg slot7; t220; kab 250lg slot9; kab 250lg slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kab_500kr",
+    "name": "kab 500kr slot3; kab 500kr slot4; kab 500kr slot5; kab 500kr slot6; kab 500kr slot7; kab 500kr slot8; kab 500kr slot9; kab 500kr slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kab_500lg",
+    "name": "kab 500lg slot3; kab 500lg slot4; kab 500lg slot5; kab 500lg slot6; kab 500lg slot7; t220; kab 500lg slot9; kab 500lg slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kab_500l_k",
+    "name": "kab 500l k slot3; kab 500l k slot4; kab 500l k slot5; kab 500l k slot6; kab 500l k slot7; t220; kab 500l k slot9; kab 500l k slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_upab_500",
+    "name": "upab 500b slot3; upab 500b slot4; upab 500b slot5; upab 500b slot6; upab 500b slot7; upab 500b slot8; upab 500b slot9; upab 500b slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kab_1500kr",
+    "name": "kab 1500kr slot4; kab 1500kr slot7; kab 1500kr slot9"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_kab_1500lg",
+    "name": "kab 1500lg slot4; kab 1500lg slot7; t220; kab 1500lg slot9"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_upab_1500",
+    "name": "upab 1500 slot4; upab 1500 slot7; upab 1500 slot9"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_rbk_500_ao_2_5rtm",
+    "name": "rbk 500 ao 2 5rtm slot3 x2; rbk 500 ao 2 5rtm slot4; rbk 500 ao 2 5rtm slot5; rbk 500 ao 2 5rtm slot6; rbk 500 ao 2 5rtm slot7; rbk 500 ao 2 5rtm slot8; rbk 500 ao 2 5rtm slot9; rbk 500 ao 2 5rtm slot10 x2"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_rbk_500_ptab",
+    "name": "rbk 500 ptab slot3 x2; rbk 500 ptab slot4; rbk 500 ptab slot5; rbk 500 ptab slot6; rbk 500 ptab slot7; rbk 500 ptab slot8; rbk 500 ptab slot9; rbk 500 ptab slot10 x2"
+  },
+  {
+    "aircraftId": "su_35s",
+    "presetId": "su_35s_zb_500",
+    "name": "zb 500 slot3 x2; zb 500 slot4; zb 500 slot5; zb 500 slot6; zb 500 slot7; zb 500 slot8; zb 500 slot9; zb 500 slot10 x2"
   },
   {
     "aircraftId": "su_6_single",
@@ -53366,6 +56266,16 @@
   },
   {
     "aircraftId": "su-7b",
+    "presetId": "su_7b_rbk_500_ao_2_5rtm",
+    "name": "4x rbk 500 ao 2 5rtm"
+  },
+  {
+    "aircraftId": "su-7b",
+    "presetId": "su_7b_rbk_500_ptab",
+    "name": "4x rbk 500 ptab"
+  },
+  {
+    "aircraftId": "su-7b",
     "presetId": "su_7b_zb360",
     "name": "4x zb360"
   },
@@ -53403,6 +56313,16 @@
     "aircraftId": "su-7bkl",
     "presetId": "su_7bkl_fab500",
     "name": "4x fab500"
+  },
+  {
+    "aircraftId": "su-7bkl",
+    "presetId": "su_7bkl_rbk_500_ao_2_5rtm",
+    "name": "4x rbk 500 ao 2 5rtm"
+  },
+  {
+    "aircraftId": "su-7bkl",
+    "presetId": "su_7bkl_rbk_500_ptab",
+    "name": "4x rbk 500 ptab"
   },
   {
     "aircraftId": "su-7bkl",
@@ -53478,6 +56398,16 @@
     "aircraftId": "su-7bmk",
     "presetId": "su_7bmk_fab500",
     "name": "4x fab500"
+  },
+  {
+    "aircraftId": "su-7bmk",
+    "presetId": "su_7bmk_rbk_500_ao_2_5rtm",
+    "name": "4x rbk 500 ao 2 5rtm"
+  },
+  {
+    "aircraftId": "su-7bmk",
+    "presetId": "su_7bmk_rbk_500_ptab",
+    "name": "4x rbk 500 ptab"
   },
   {
     "aircraftId": "su-7bmk",

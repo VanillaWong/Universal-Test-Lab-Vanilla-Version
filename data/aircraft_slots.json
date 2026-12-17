@@ -8845,7 +8845,7 @@
     "order": 7,
     "tier": 8,
     "maxLoad": 0,
-    "anchorMount": "aim_7m_default"
+    "anchorMount": "aim_7m_slot4_default"
   },
   {
     "aircraftId": "f_15a",
@@ -8853,7 +8853,7 @@
     "order": 9,
     "tier": 7,
     "maxLoad": 0,
-    "anchorMount": "aim_7m"
+    "anchorMount": "aim_7m_slot5"
   },
   {
     "aircraftId": "f_15a",
@@ -8869,7 +8869,7 @@
     "order": 10,
     "tier": 5,
     "maxLoad": 0,
-    "anchorMount": "aim_7m"
+    "anchorMount": "aim_7m_slot7"
   },
   {
     "aircraftId": "f_15a",
@@ -8877,7 +8877,7 @@
     "order": 8,
     "tier": 4,
     "maxLoad": 0,
-    "anchorMount": "aim_7m_default"
+    "anchorMount": "aim_7m_slot8_default"
   },
   {
     "aircraftId": "f_15a",
@@ -8933,7 +8933,7 @@
     "order": 7,
     "tier": 8,
     "maxLoad": 0,
-    "anchorMount": "aim_7m_default"
+    "anchorMount": "aim_7m_slot4_default"
   },
   {
     "aircraftId": "f_15a_iaf",
@@ -8941,7 +8941,7 @@
     "order": 9,
     "tier": 7,
     "maxLoad": 0,
-    "anchorMount": "aim_7m"
+    "anchorMount": "aim_7m_slot5"
   },
   {
     "aircraftId": "f_15a_iaf",
@@ -8957,7 +8957,7 @@
     "order": 10,
     "tier": 5,
     "maxLoad": 0,
-    "anchorMount": "aim_7m"
+    "anchorMount": "aim_7m_slot7"
   },
   {
     "aircraftId": "f_15a_iaf",
@@ -8965,7 +8965,7 @@
     "order": 8,
     "tier": 4,
     "maxLoad": 0,
-    "anchorMount": "aim_7m_default"
+    "anchorMount": "aim_7m_slot8_default"
   },
   {
     "aircraftId": "f_15a_iaf",
@@ -9749,7 +9749,7 @@
     "order": 7,
     "tier": 8,
     "maxLoad": 0,
-    "anchorMount": "aim_7m_default"
+    "anchorMount": "aim_7m_slot4_default"
   },
   {
     "aircraftId": "f_15j",
@@ -9757,7 +9757,7 @@
     "order": 9,
     "tier": 7,
     "maxLoad": 0,
-    "anchorMount": "aim_7m"
+    "anchorMount": "aim_7m_slot5"
   },
   {
     "aircraftId": "f_15j",
@@ -9773,7 +9773,7 @@
     "order": 10,
     "tier": 5,
     "maxLoad": 0,
-    "anchorMount": "aim_7m"
+    "anchorMount": "aim_7m_slot7"
   },
   {
     "aircraftId": "f_15j",
@@ -9781,7 +9781,7 @@
     "order": 8,
     "tier": 4,
     "maxLoad": 0,
-    "anchorMount": "aim_7m_default"
+    "anchorMount": "aim_7m_slot8_default"
   },
   {
     "aircraftId": "f_15j",
@@ -11504,6 +11504,86 @@
     "anchorMount": "aim_9l_wingtip_default"
   },
   {
+    "aircraftId": "f_16bm_indonesia",
+    "slot": 1,
+    "order": 1,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "aim_9p5_wingtip_default"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "slot": 2,
+    "order": 3,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "aim_9p5"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "slot": 3,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "aim_9p5"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "slot": 4,
+    "order": 7,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "us_gbu_38"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "slot": 5,
+    "order": 9,
+    "tier": 6,
+    "maxLoad": 0,
+    "anchorMount": "ptb"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "slot": 6,
+    "order": 10,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "sniper_pod"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "slot": 7,
+    "order": 8,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "us_gbu_38"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "slot": 8,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "aim_9p5"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "slot": 9,
+    "order": 4,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "aim_9p5"
+  },
+  {
+    "aircraftId": "f_16bm_indonesia",
+    "slot": 10,
+    "order": 2,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "aim_9p5_wingtip_default"
+  },
+  {
     "aircraftId": "f_16c_block_40_barak_2",
     "slot": 1,
     "order": 1,
@@ -12552,6 +12632,646 @@
     "anchorMount": "jp_aam3_default"
   },
   {
+    "aircraftId": "f_35a",
+    "slot": 1,
+    "order": 1,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_1_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a",
+    "slot": 2,
+    "order": 3,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot2"
+  },
+  {
+    "aircraftId": "f_35a",
+    "slot": 3,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot3"
+  },
+  {
+    "aircraftId": "f_35a",
+    "slot": 4,
+    "order": 7,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot4"
+  },
+  {
+    "aircraftId": "f_35a",
+    "slot": 5,
+    "order": 9,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot5"
+  },
+  {
+    "aircraftId": "f_35a",
+    "slot": 6,
+    "order": 10,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot6"
+  },
+  {
+    "aircraftId": "f_35a",
+    "slot": 7,
+    "order": 8,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot7"
+  },
+  {
+    "aircraftId": "f_35a",
+    "slot": 8,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot8"
+  },
+  {
+    "aircraftId": "f_35a",
+    "slot": 9,
+    "order": 4,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot9"
+  },
+  {
+    "aircraftId": "f_35a",
+    "slot": 10,
+    "order": 2,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_10_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "slot": 1,
+    "order": 1,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_1_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "slot": 2,
+    "order": 3,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot2"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "slot": 3,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot3"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "slot": 4,
+    "order": 7,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot4"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "slot": 5,
+    "order": 9,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot5"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "slot": 6,
+    "order": 10,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot6"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "slot": 7,
+    "order": 8,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot7"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "slot": 8,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot8"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "slot": 9,
+    "order": 4,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot9"
+  },
+  {
+    "aircraftId": "f_35a_finland",
+    "slot": 10,
+    "order": 2,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_10_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "slot": 1,
+    "order": 1,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_1_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "slot": 2,
+    "order": 3,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot2"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "slot": 3,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot3"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "slot": 4,
+    "order": 7,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot4"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "slot": 5,
+    "order": 9,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot5"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "slot": 6,
+    "order": 10,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot6"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "slot": 7,
+    "order": 8,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot7"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "slot": 8,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot8"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "slot": 9,
+    "order": 4,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot9"
+  },
+  {
+    "aircraftId": "f_35a_germany",
+    "slot": 10,
+    "order": 2,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_10_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "slot": 1,
+    "order": 1,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_1_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "slot": 2,
+    "order": 3,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot2"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "slot": 3,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot3"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "slot": 4,
+    "order": 7,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot4"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "slot": 5,
+    "order": 9,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot5"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "slot": 6,
+    "order": 10,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot6"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "slot": 7,
+    "order": 8,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot7"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "slot": 8,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot8"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "slot": 9,
+    "order": 4,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot9"
+  },
+  {
+    "aircraftId": "f_35a_italy",
+    "slot": 10,
+    "order": 2,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_10_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "slot": 1,
+    "order": 1,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_1_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "slot": 2,
+    "order": 3,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot2"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "slot": 3,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot3"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "slot": 4,
+    "order": 7,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot4"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "slot": 5,
+    "order": 9,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot5"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "slot": 6,
+    "order": 10,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot6"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "slot": 7,
+    "order": 8,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot7"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "slot": 8,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot8"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "slot": 9,
+    "order": 4,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot9"
+  },
+  {
+    "aircraftId": "f_35a_japan",
+    "slot": 10,
+    "order": 2,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_10_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "slot": 1,
+    "order": 1,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_1_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "slot": 2,
+    "order": 3,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot2"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "slot": 3,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot3"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "slot": 4,
+    "order": 7,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot4"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "slot": 5,
+    "order": 9,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot5"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "slot": 6,
+    "order": 10,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot6"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "slot": 7,
+    "order": 8,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot7"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "slot": 8,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot8"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "slot": 9,
+    "order": 4,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot9"
+  },
+  {
+    "aircraftId": "f_35a_netherlands",
+    "slot": 10,
+    "order": 2,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_10_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "slot": 1,
+    "order": 1,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_1_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "slot": 2,
+    "order": 3,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot2"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "slot": 3,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot3"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "slot": 4,
+    "order": 7,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot4"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "slot": 5,
+    "order": 9,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot5"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "slot": 6,
+    "order": 10,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot6"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "slot": 7,
+    "order": 8,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot7"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "slot": 8,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot8"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "slot": 9,
+    "order": 4,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot9"
+  },
+  {
+    "aircraftId": "f_35a_raaf",
+    "slot": 10,
+    "order": 2,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_10_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "slot": 1,
+    "order": 1,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_1_wingtip_default"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "slot": 2,
+    "order": 3,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot2"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "slot": 3,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot3"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "slot": 4,
+    "order": 7,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot4"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "slot": 5,
+    "order": 9,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot5"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "slot": 6,
+    "order": 10,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot6"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "slot": 7,
+    "order": 8,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_slot7"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "slot": 8,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot8"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "slot": 9,
+    "order": 4,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "aim_120d_x2_slot9"
+  },
+  {
+    "aircraftId": "f_35i_adir",
+    "slot": 10,
+    "order": 2,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "aim_9x_slot_10_wingtip_default"
+  },
+  {
     "aircraftId": "f_47n_25_re_china",
     "slot": 1,
     "order": 1,
@@ -12830,6 +13550,94 @@
     "tier": 1,
     "maxLoad": 0,
     "anchorMount": "mer_lau_3a"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "slot": 1,
+    "order": 1,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "mer_lau_3a_slot1"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "slot": 2,
+    "order": 3,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "ter_lau_3a_slot2"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "slot": 3,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "aim_9l_i_default_slot3"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "slot": 4,
+    "order": 7,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "aim_120a_slot4_default"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "slot": 5,
+    "order": 9,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "aim_120a_slot5"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "slot": 6,
+    "order": 11,
+    "tier": 6,
+    "maxLoad": 0,
+    "anchorMount": "mer_lau_3a_slot6"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "slot": 7,
+    "order": 10,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "aim_120a_slot7"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "slot": 8,
+    "order": 8,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "aim_120a_slot8_default"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "slot": 9,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "aim_9l_i_default_slot9"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "slot": 10,
+    "order": 4,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "ter_lau_3a_slot10"
+  },
+  {
+    "aircraftId": "f_4f_kws_lv_wtd61",
+    "slot": 11,
+    "order": 2,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "mer_lau_3a_slot11"
   },
   {
     "aircraftId": "f_6c_pakistan",
@@ -23624,6 +24432,102 @@
     "anchorMount": "pl8_slot10_default"
   },
   {
+    "aircraftId": "j_15",
+    "slot": 1,
+    "order": 13,
+    "tier": 12,
+    "maxLoad": 0,
+    "anchorMount": "pl8b_default_slot1"
+  },
+  {
+    "aircraftId": "j_15",
+    "slot": 2,
+    "order": 11,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "pl8b_slot2"
+  },
+  {
+    "aircraftId": "j_15",
+    "slot": 3,
+    "order": 7,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "pl8b_slot3"
+  },
+  {
+    "aircraftId": "j_15",
+    "slot": 4,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "yj91a_slot4"
+  },
+  {
+    "aircraftId": "j_15",
+    "slot": 5,
+    "order": 15,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "ch_kd88_datalink_pod"
+  },
+  {
+    "aircraftId": "j_15",
+    "slot": 6,
+    "order": 1,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "pl12_slot6"
+  },
+  {
+    "aircraftId": "j_15",
+    "slot": 7,
+    "order": 2,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "pl12_slot7"
+  },
+  {
+    "aircraftId": "j_15",
+    "slot": 8,
+    "order": 16,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "pl12_slot8"
+  },
+  {
+    "aircraftId": "j_15",
+    "slot": 9,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "yj91a_slot9"
+  },
+  {
+    "aircraftId": "j_15",
+    "slot": 10,
+    "order": 8,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "pl8b_slot10"
+  },
+  {
+    "aircraftId": "j_15",
+    "slot": 11,
+    "order": 12,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "pl8b_slot11"
+  },
+  {
+    "aircraftId": "j_15",
+    "slot": 12,
+    "order": 14,
+    "tier": 0,
+    "maxLoad": 0,
+    "anchorMount": "pl8b_default_slot12"
+  },
+  {
     "aircraftId": "j_15t",
     "slot": 1,
     "order": 13,
@@ -23837,7 +24741,7 @@
     "order": 5,
     "tier": 6,
     "maxLoad": 0,
-    "anchorMount": "plab_350m_73_slot3"
+    "anchorMount": "asvl_500_datalink_pod"
   },
   {
     "aircraftId": "j_22m1a",
@@ -23854,6 +24758,86 @@
     "tier": 4,
     "maxLoad": 0,
     "anchorMount": "plab_350m_73_slot5"
+  },
+  {
+    "aircraftId": "j_35",
+    "slot": 1,
+    "order": 1,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "pl10_default_slot1"
+  },
+  {
+    "aircraftId": "j_35",
+    "slot": 2,
+    "order": 3,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "pl10_slot2"
+  },
+  {
+    "aircraftId": "j_35",
+    "slot": 3,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "pl10_slot3"
+  },
+  {
+    "aircraftId": "j_35",
+    "slot": 4,
+    "order": 7,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "ld10_slot4"
+  },
+  {
+    "aircraftId": "j_35",
+    "slot": 5,
+    "order": 9,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "ld10_slot5"
+  },
+  {
+    "aircraftId": "j_35",
+    "slot": 6,
+    "order": 10,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "ld10_slot6"
+  },
+  {
+    "aircraftId": "j_35",
+    "slot": 7,
+    "order": 8,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "ld10_slot7"
+  },
+  {
+    "aircraftId": "j_35",
+    "slot": 8,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "pl10_slot8"
+  },
+  {
+    "aircraftId": "j_35",
+    "slot": 9,
+    "order": 4,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "pl10_slot9"
+  },
+  {
+    "aircraftId": "j_35",
+    "slot": 10,
+    "order": 2,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "pl10_default_slot10"
   },
   {
     "aircraftId": "j_7_mk2",
@@ -29656,6 +30640,78 @@
     "anchorMount": "r73_default"
   },
   {
+    "aircraftId": "mig_29k_india",
+    "slot": 1,
+    "order": 1,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "r73_default"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "slot": 2,
+    "order": 3,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "r77_default"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "slot": 3,
+    "order": 5,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "r73"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "slot": 4,
+    "order": 7,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "r73"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "slot": 5,
+    "order": 9,
+    "tier": 6,
+    "maxLoad": 0,
+    "anchorMount": "ptb_slot5"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "slot": 6,
+    "order": 8,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "r73"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "slot": 7,
+    "order": 6,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "litening_pod"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "slot": 8,
+    "order": 4,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "r77_default"
+  },
+  {
+    "aircraftId": "mig_29k_india",
+    "slot": 9,
+    "order": 2,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "r73_default"
+  },
+  {
     "aircraftId": "mig_29kr_9_41r",
     "slot": 1,
     "order": 1,
@@ -29796,6 +30852,86 @@
     "slot": 9,
     "order": 2,
     "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "r73_default"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "slot": 1,
+    "order": 1,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "r73_default"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "slot": 2,
+    "order": 3,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "r77_default"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "slot": 3,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "r73"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "slot": 4,
+    "order": 7,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "r73"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "slot": 6,
+    "order": 9,
+    "tier": 6,
+    "maxLoad": 0,
+    "anchorMount": "ptb_slot6"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "slot": 7,
+    "order": 7,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "t220"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "slot": 8,
+    "order": 8,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "r73"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "slot": 9,
+    "order": 6,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "r73"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "slot": 10,
+    "order": 4,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "r77_default"
+  },
+  {
+    "aircraftId": "mig_29m2_egypt",
+    "slot": 11,
+    "order": 2,
+    "tier": 1,
     "maxLoad": 0,
     "anchorMount": "r73_default"
   },
@@ -31049,6 +32185,78 @@
   },
   {
     "aircraftId": "mirage_2000_5f_missile_test",
+    "slot": 9,
+    "order": 2,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "r550_magic_2_default"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "slot": 1,
+    "order": 1,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "r550_magic_2_default"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "slot": 2,
+    "order": 3,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "r550_magic_2"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "slot": 3,
+    "order": 5,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "mica_em_default"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "slot": 4,
+    "order": 7,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "mica_em"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "slot": 5,
+    "order": 9,
+    "tier": 6,
+    "maxLoad": 0,
+    "anchorMount": "us_500lb_mk_82_ldgp"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "slot": 6,
+    "order": 8,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "mica_em"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "slot": 7,
+    "order": 6,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "mica_em_default"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
+    "slot": 8,
+    "order": 4,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "r550_magic_2"
+  },
+  {
+    "aircraftId": "mirage_2000_9ead_uae",
     "slot": 9,
     "order": 2,
     "tier": 2,
@@ -41232,6 +42440,78 @@
     "anchorMount": "wing_right_containers_ofab_100_120"
   },
   {
+    "aircraftId": "su_22m4_iriaf",
+    "slot": 1,
+    "order": 1,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "wing_left_containers_ofab_100_120"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "slot": 2,
+    "order": 2,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "wing_left_single_r_60mk"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "slot": 3,
+    "order": 3,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "oghab_11"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "slot": 4,
+    "order": 5,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "fuse_containers_left_ofab_100_120_x4"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "slot": 5,
+    "order": 9,
+    "tier": 6,
+    "maxLoad": 0,
+    "anchorMount": "l_086_viuga_17_slot5"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "slot": 6,
+    "order": 6,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "fuse_containers_right_ofab_100_120_x4"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "slot": 7,
+    "order": 4,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "wing_right_middle_ofab_100_120_x1"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "slot": 8,
+    "order": 8,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "wing_right_single_r_60mk"
+  },
+  {
+    "aircraftId": "su_22m4_iriaf",
+    "slot": 9,
+    "order": 2,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "wing_right_containers_ofab_100_120"
+  },
+  {
     "aircraftId": "su_22um3k",
     "slot": 1,
     "order": 1,
@@ -42750,6 +44030,102 @@
     "tier": 0,
     "maxLoad": 0,
     "anchorMount": "r73_default"
+  },
+  {
+    "aircraftId": "su_35s",
+    "slot": 1,
+    "order": 13,
+    "tier": 12,
+    "maxLoad": 0,
+    "anchorMount": "r73_slot1_default"
+  },
+  {
+    "aircraftId": "su_35s",
+    "slot": 2,
+    "order": 11,
+    "tier": 11,
+    "maxLoad": 0,
+    "anchorMount": "r73_slot2"
+  },
+  {
+    "aircraftId": "su_35s",
+    "slot": 3,
+    "order": 7,
+    "tier": 10,
+    "maxLoad": 0,
+    "anchorMount": "r73_slot3"
+  },
+  {
+    "aircraftId": "su_35s",
+    "slot": 4,
+    "order": 5,
+    "tier": 9,
+    "maxLoad": 0,
+    "anchorMount": "r27er_slot4"
+  },
+  {
+    "aircraftId": "su_35s",
+    "slot": 5,
+    "order": 15,
+    "tier": 8,
+    "maxLoad": 0,
+    "anchorMount": "r27er_slot5"
+  },
+  {
+    "aircraftId": "su_35s",
+    "slot": 6,
+    "order": 1,
+    "tier": 7,
+    "maxLoad": 0,
+    "anchorMount": "r27er_slot6"
+  },
+  {
+    "aircraftId": "su_35s",
+    "slot": 7,
+    "order": 2,
+    "tier": 5,
+    "maxLoad": 0,
+    "anchorMount": "r27er_slot7"
+  },
+  {
+    "aircraftId": "su_35s",
+    "slot": 8,
+    "order": 16,
+    "tier": 4,
+    "maxLoad": 0,
+    "anchorMount": "r27er_slot8"
+  },
+  {
+    "aircraftId": "su_35s",
+    "slot": 9,
+    "order": 5,
+    "tier": 3,
+    "maxLoad": 0,
+    "anchorMount": "r27er_slot9"
+  },
+  {
+    "aircraftId": "su_35s",
+    "slot": 10,
+    "order": 8,
+    "tier": 2,
+    "maxLoad": 0,
+    "anchorMount": "r73_slot10"
+  },
+  {
+    "aircraftId": "su_35s",
+    "slot": 11,
+    "order": 12,
+    "tier": 1,
+    "maxLoad": 0,
+    "anchorMount": "r73_slot11"
+  },
+  {
+    "aircraftId": "su_35s",
+    "slot": 12,
+    "order": 14,
+    "tier": 0,
+    "maxLoad": 0,
+    "anchorMount": "r73_slot12_default"
   },
   {
     "aircraftId": "su_6_single",

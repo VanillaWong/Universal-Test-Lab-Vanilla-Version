@@ -1,15 +1,17 @@
-ir_tracker_tgp	Auto tracker		track	15000	radar	lock,track			1					95	0	0	amx,amx_a_1a_brazil,a_6e_tram
+ir_tracker_tgp	Auto tracker		track	15000	radar	lock,track			1					106	0	0	amx,amx_a_1a_brazil,a_6e_tram
 ir_tracker	Auto tracker		track	15000	radar	lock,track			1					59	0	0	ahs,ah_1w,ah_1w_china
 us_an_apg_30	AN/APG-30	8	track	2750	radar	lock,track								44	0	0	f-100a_china,f-100d,f-100d_france
-su_spo_150_esm	SPO-150 ESM	2	track	250000	radar	tws,lock,track				1		1		17	0	0	mig_29kr_9_41r,mig_29m_9_15,mig_29smt_9_19
+su_spo_150_esm	SPO-150 ESM	2	track	250000	radar	tws,lock,track				1		1		20	0	0	mig_29kr_9_41r,mig_29k_india,mig_29m2_egypt
 uk_ari_23274_ids	ARI 23274	9	search+track	150000	radar	search,lock,track							1	15	0	0	tornado_gr1,tornado_gr4,tornado_ids_de_assta1
+cn_rwr_esm	ESM	2	track	250000	radar	tws,lock,track				1		1		13	0	0	jf_17,jh_7a,jh_7a2
 us_harm_a_esm	AGM-88 HAS	4	track	250000	radar	tws,lock,track				1		1		12	0	0	fa_18a,fa_18a_hug_2_raaf,fa_18a_raaf
 su_sapphire_21	Sapphire-21	9	search+track	30000	radar	search,lock,track								12	0	0	mig-21_bis,mig-21_bis_event,mig-21_bis_lazur
-cn_rwr_esm	ESM	2	track	250000	radar	tws,lock,track				1		1		11	0	0	jf_17,jh_7a,jh_7a2
 us_an_apg_66_v_3	AN/APG-66	8	search+track	150000	radar	searchModes,search,bvrLock,track,illumination,acmLock,tws,gtmTrack,main	6				1	1	1	11	0	0	f_16a_block_15_adf,f_16a_block_15_adf_britain_killstreak,f_16a_block_15_adf_france_killstreak
 tv_tracker_tgp	Auto tracker		track	15000	radar	lock,track			1					11	0	0	buccaneer_s2b,f-4e_kurnass_2000,mig_27k
 us_harm_c_esm	AGM-88 HAS	4	track	250000	radar	tws,lock,track				1		1		10	0	0	ef_2000a,ef_2000a_aesa,ef_2000_aesa
 ir_tracker_360	Auto tracker	-1	track	15000	radar	lock,track			1					9	0	0	ah_6m,dji_mavic_2,oh_58d
+us_an_apg_81	AN/APG-81	8	search+track	300000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,gtmTrack,helmetDesignation,main	8	1			1	1	1	8	0	0	f_35a,f_35a_finland,f_35a_germany
+us_an_apg_81_esm	AN/APG-81 ESM	2	track	250000	radar	tws,lock,track				1		1		8	0	0	f_35a,f_35a_finland,f_35a_germany
 sw_ps_05a	PS-05	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,helmetDesignation,gtmTrack,main	4				1	1	1	8	0	0	saab_jas39a,saab_jas39c,saab_jas39c_hungary
 us_an_apq_120	AN/APQ-120	8	search+track	120000	radar	search,lock,track,illumination					1		1	8	0	0	f-4e,f-4ej,f-4ej_adtw
 us_nasarr	NASARR	8	search+track	40000	radar	search,lock,track,illumination					1		1	7	0	0	f-104g,f-104g_belgium,f-104g_china
@@ -19,14 +21,14 @@ il_el_m_2001b	ELTA EL/M-2001B	8	track	10000	radar	lock,track								6	0	0	amx,am
 us_an_apg_501	AN/APG-501	8	track	2750	radar	lock,track								6	0	0	ca_27_mk32_malaysia,ca_27_mk32_raaf,f-86_canadair_german
 fr_as37_armat_esm	AS-37 ARMAT ESM	2	track	250000	radar	tws,lock,track				1		1		5	0	0	mirage_2000c_s4,mirage_2000c_s5,mirage_2000d_r1
 us_an_asq_213_esm	AN/ASQ-213	2	track	250000	radar	tws,lock,track				1		1		5	0	0	f_16a_block_72v_china,f_16c_block_40_barak_2,f_16c_block_50
+fr_thales_rdy	Thales RDY	8	search+track	180000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,helmetDesignation,main,acmLockModes	4				1	1	1	5	0	0	mirage_2000_5eg_mk2_greece,mirage_2000_5ei,mirage_2000_5f
 us_an_apg_66	AN/APG-66	8	search+track	130000	radar	searchModes,search,bvrLock,track,acmLock,main							1	5	0	0	f_16a_block_10,f_16a_block_10_iaf,f_16a_block_10_netz_mod
 su_n_019e	N019	8	search+track	85000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,main	1	1			1	1	1	5	0	0	mig_29_9_12,mig_29_9_12b_hungary,mig_29_9_12g
 us_an_apq_169	AN/APQ-159	8	search+track	75000	radar	search,lock,track							1	5	0	0	f_111c_raaf,f_111f,f_111f_iaf_killstreak
 us_an_aps_21	AN/APS-21	8	search	45000	radar	search								5	0	0	f-86k_late,f-86k_late_german,f-86k_late_italy
 us_an_apg_78	AN/APG-78	10	search	10000	radar	mode,search								5	0	0	ah_64d,ah_64d_i_saraph,ah_64d_japan
-fr_thales_rdy	Thales RDY	8	search+track	180000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,helmetDesignation,main,acmLockModes	4				1	1	1	4	0	0	mirage_2000_5eg_mk2_greece,mirage_2000_5ei,mirage_2000_5f
+su_n_010m	N010	8	search+track	200000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,velocityLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,gtmTrack,main	4	1			1	1	1	4	0	0	mig_29m_9_15,mig_29smt_9_19,mig_29smt_9_19_killstreak
 cn_jl_10a	JL-10A	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,main	4				1	1	1	4	0	0	jh_7,jh_7a,jh_7a_killstreak
-su_n_010m	N010	8	search+track	150000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,gtmTrack,main	4	1			1	1	1	4	0	0	mig_29m_9_15,mig_29smt_9_19,mig_29smt_9_19_killstreak
 sw_ps-46a	PS-37	8	search+track	150000	radar	searchModes,search,bvrLock,track,illumination,acmLock,tws,gtmTrack,main	4				1	1	1	4	0	0	saab_ja37,saab_ja37d,saab_ja37di
 us_an_apg_65	AN/APG-65	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,main	4				1	1	1	4	0	0	cf_188a_canada,fa_18a,fa_18a_raaf
 us_an_apg_68_v_5	AN/APG-68	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,helmetDesignation,main	6				1	1	1	4	0	0	f_16c_block_40_barak_2,f_16d_block_40_barak_2,f_16d_block_40_barak_2_killstreak
@@ -41,6 +43,7 @@ uk_ari_5390	ARI.5390	8	search+track	330000	radar	search,lock,track								3	0	0	
 fr_thales_rbe2	Thales RBE2 AESA	8	search+track	300000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,gtmTrack,helmetDesignation,main	8	1			1	1	1	3	0	0	rafale_c_f3,rafale_eg_greece,rafale_m_f3r
 jp_j_apg_2	J/APG-2	8	search+track	210000	radar	searchModes,search,bvrLock,track,illumination,acmLock,tws,gtmTrack,main	4				1	1	1	3	0	0	f_2a,f_2a_adtw,f_2a_killstreak
 sw_ps-37a	PS-37	8	search+track	150000	radar	searchModes,search,bvrLock,track,illumination,acmLock,tws,gtmTrack,main					1	1	1	3	0	0	saab_aj37,saab_ajs37,saab_ajs37_early
+us_an_apg_65gy	AN/APG-65	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,main	4				1	1	1	3	0	0	f-4f_kws_lv,f_4e_aup_greece,f_4f_kws_lv_wtd61
 su_n_001	N001	8	search+track	100000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,main	1	1			1	1	1	3	0	0	j_11,j_11a,su_27
 sw_ps-42_search	PS-42 TA	8	search	90000	radar	search					1			3	0	0	saab_a32a,saab_a32a_red_adam,saab_j32b
 us_an_apq_159	AN/APQ-159	8	search+track	75000	radar	search,lock,track							1	3	0	0	f-5e,f-5e_aidc,f-5e_fcu_thailand
@@ -62,18 +65,20 @@ su_kh_31p_113_esm	Kh-31 L-113 ESM	6	track	250000	radar	tws,lock,track				1		1		2
 uk_captor_m_pirate	CAPTOR-M	8	search+track	250000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,velocityLock,gtmTrack,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,main	6	1			1	1	1	2	0	0	ef_2000a,ef_2000_fgr4
 us_an_awg_9	AN/AWG-9	8	search+track	250000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,main,acmLockModes	6				1	1	1	2	0	0	f_14a_early,f_14a_iriaf
 us_an_apg_73	AN/APG-65	8	search+track	210000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,main	4				1	1	1	2	0	0	fa_18c_finland,fa_18c_switzerland
+su_n_010me_ols_ue	N010	8	search+track	200000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,velocityLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,gtmTrack,main	4	1			1	1	1	2	0	0	mig_29k_india,mig_29m2_egypt
 uk_marconi_ai_mk24_stage_2g	AI.24 Foxhunter	8	search+track	200000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,main,acmLockModes	2				1	1	1	2	0	0	tornado_adv,tornado_f3
 fr_thomson-csf_rdi	Thomson-CSF RDI	8	search+track	180000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,main,acmLockModes					1	1	1	2	0	0	mirage_2000c_s4,mirage_2000c_s5
 il_el_m_2032	ELTA EL/M-2032	8	search+track	160000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,helmetDesignation,main	4				1	1	1	2	0	0	f-5th_thailand,mig_21_2000_iaf
 cn_type_1492	Type 1492	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,helmetDesignation,main	6				1	1	1	2	0	0	j_8f,j_8f_missile_test
+cn_type_1493_pd	Type 1493	8	search+track	150000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,gtmTrack,helmetDesignation,main	6	1			1	1	1	2	0	0	j_11b,j_15
 jp_awg_11	AN/APG-59	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,main,acmLockModes					1		1	2	0	0	t2,t2_early
 su_n_001vep	N001	8	search+track	150000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,gtmTrack,main	2	1			1	1	1	2	0	0	su_27sm,su_30mk2v_venezuela
 us_an_apg_59_f_4j	AN/APG-59	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,main,helmetDesignation,acmLockModes					1		1	2	0	0	f-4j,f-4s
-us_an_apg_65gy	AN/APG-65	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,main	4				1	1	1	2	0	0	f-4f_kws_lv,f_4e_aup_greece
 us_an_apg_65q	AN/APG-65	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,main	4				1	1	1	2	0	0	av_8b_plus,av_8b_plus_italy
 us_an_apg_66_v_2_hms	AN/APG-66	8	search+track	150000	radar	searchModes,search,bvrLock,track,illumination,acmLock,tws,gtmTrack,helmetDesignation,main	6				1	1	1	2	0	0	f_16am_block_20_mlu_netherlands,f_16am_block_20_mlu_norway
 us_an_apg_66h	AN/APG-66	8	search+track	150000	radar	searchModes,search,bvrLock,track,illumination,acmLock,gtmTrack,main					1		1	2	0	0	hawk_200_rda,hawk_209_indonesia
 us_an_apg_68_v_7	AN/APG-68	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,helmetDesignation,main	6				1	1	1	2	0	0	f_16c_block_50,f_16c_block_50_missile_test
+us_an_apg_68_v_9	AN/APG-68	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,helmetDesignation,main	6				1	1	1	2	0	0	f_16bm_indonesia,f_16i_sufa
 us_an_apg_63_psp	AN/APG-63	8	search+track	140000	radar	searchModes,search,bvrLock,velocityLock,trackRamSwitch,acmLock,main,track,illumination,ram					1		1	2	0	0	f_15a,f_15j
 us_an_apg_63_v_1	AN/APG-63	8	search+track	140000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,helmetDesignation,main	8				1	1	1	2	0	0	f_15c_msip2,f_15j_kai
 us_an_apg_66_v_1	AN/APG-66	8	search+track	130000	radar	searchModes,search,bvrLock,track,illumination,acmLock,main					1		1	2	0	0	f_16aj,f_16a_block_15_belgium
@@ -93,8 +98,10 @@ us_an_aps_6	AN/APS-6	8	search+track	60000	radar	search,lock,track								2	0	0	f
 tv_tracker	Auto tracker		track	15000	radar	lock,track			1					2	0	0	ka_50,mi_28a_sweden
 us_an_apg_26	AN/APG-26	8	track	4000	radar	lock,track								2	0	0	f3d_1,javelin_fmk9
 su_n_035e	N035	8	search+track	400000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,velocityLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,track,gtmTrack,main	8	1			1	1	1	1	0	0	su_30sm2
+su_n_035e_ols_35	N035	8	search+track	400000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,velocityLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,track,gtmTrack,main	8	1			1	1	1	1	0	0	su_35s
 uk_seaspray_7400e	Seaspray 7400E	8		370000	radar	mode,tws						1		1	0	0	aw_159
 cn_klj_j16	KLJ-16	8	search+track	300000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,velocityLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,track,gtmTrack,main	8	1			1	1	1	1	0	0	j_16
+cn_klj_j35	KLJ-35	8	search+track	300000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,gtmTrack,helmetDesignation,main	8	1			1	1	1	1	0	0	j_35
 su_n_010a	N010A	8	search+track	300000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,velocityLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,track,gtmTrack,main	6	1			1	1	1	1	0	0	mig_35
 sw_es_05	ES-05	8	search+track	300000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,velocityLock,gtmTrack,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,main	9	1			1	1	1	1	0	0	saab_jas39e
 uk_captor_ecrs_1_pirate	CAPTOR-E	8	search+track	300000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,velocityLock,gtmTrack,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,main	8	1			1	1	1	1	0	0	ef_2000_aesa
@@ -104,19 +111,18 @@ uk_captor_m	CAPTOR-M	8	search+track	250000	radar	searchModes,search,bvrLock,velo
 us_an_awg_9_tiseo	AN/AWG-9	8	search+track	250000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,main,acmLockModes	6				1	1	1	1	0	0	f_14b
 su_n_011m	N011M	8	search+track	240000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,velocityLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,track,gtmTrack,main	4	1			1	1	1	1	0	0	su_30mkm
 su_n_011r	N011R	8	search+track	240000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,velocityLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,track,gtmTrack,main	8	1			1	1	1	1	0	0	su_30sm
+su_n_010m_ols_ue	N010	8	search+track	200000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,velocityLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,gtmTrack,main	4	1			1	1	1	1	0	0	mig_29kr_9_41r
 uk_marconi_ai_mk24_stage_3g	AI.24 Foxhunter	8	search+track	200000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,main,acmLockModes	4				1	1	1	1	0	0	tornado_f3_late
 fr_thomson-csf_rdm	Thomson-CSF RDI	8	search+track	180000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,main,acmLockModes					1	1	1	1	0	0	mirage_4000
 il_el_m_2052	ELTA EL/M-2052	8	search+track	170000	radar	searchModes,search,bvrLock,track,illumination,acmLock,helmetDesignation,tws,gtmTrack,main	4				1	1	1	1	0	0	kfir_c10_colombia
 su_v_004	V004	8	search+track	170000	radar	searchModes,search,bvrLock,track,illumination,acmLock,tws,gtmTrack,main	4				1	1	1	1	0	0	su_34
 cn_jl_10ag	JL-10A	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,helmetDesignation,main	4				1	1	1	1	0	0	jh_7a2
 cn_klj_7	KLJ-7	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,main	2				1	1	1	1	0	0	jf_17
-cn_type_1493_pd	Type 1493	8	search+track	150000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,gtmTrack,helmetDesignation,main	6	1			1	1	1	1	0	0	j_11b
 fr_anemone	Anemone	9	search+track	150000	radar	search,lock,track							1	1	0	0	super_etendard_97
 it_grifo_346	GRIFO 346	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,helmetDesignation,main	4				1	1	1	1	0	0	m_346fa
 jp_an_apg_66j	AN/APG-66	8	search+track	150000	radar	searchModes,search,bvrLock,track,illumination,acmLock,gtmTrack,main					1		1	1	0	0	f-4ej_kai
 jp_awg_12	AN/APG-59	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,main,acmLockModes					1		1	1	0	0	f1
 su_n_001ve	N001	8	search+track	150000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,gtmTrack,main	2	1			1	1	1	1	0	0	su_30mkk
-su_n_010m_ols_ue	N010	8	search+track	150000	radar	sensorTypes,search,illumination,lock,radarSearchModes,irstSearchModes,tws,radarBvrLock,radarBvrTrack,irstTrack,radarAcmHmdTrack,helmetDesignation,gtmTrack,main	4	1			1	1	1	1	0	0	mig_29kr_9_41r
 uk_ferranti_blue_vixen	Ferranti Blue Vixen	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,main	4				1	1	1	1	0	0	sea_harrier_fa2
 us_an_apg_59u	AN/APG-59	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,main,acmLockModes					1		1	1	0	0	f-4jk
 us_an_apg_60	AN/APG-59	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,main,acmLockModes					1		1	1	0	0	f-4k
@@ -125,7 +131,6 @@ us_an_apg_66_v_3_hms	AN/APG-66	8	search+track	150000	radar	searchModes,search,bv
 us_an_apg_66s	AN/APG-66S	8	search+track	150000	radar	searchModes,search,bvrLock,track,illumination,acmLock,tws,main	6				1	1	1	1	0	0	f_16a_block_15_ocu_thailand
 us_an_apg_67	AN/APG-67	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,main					1	1	1	1	0	0	f_20a
 us_an_apg_68	AN/APG-68	8	search+track	150000	radar	searchModes,search,bvrLock,track,illumination,acmLock,tws,main	6				1	1	1	1	0	0	f_16xl
-us_an_apg_68_v_9	AN/APG-68	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,helmetDesignation,main	6				1	1	1	1	0	0	f_16i_sufa
 us_an_apg_70	AN/APG-63	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,helmetDesignation,main	8				1	1	1	1	0	0	f_15e
 us_an_apg_70i	AN/APG-63	8	search+track	150000	radar	searchModes,search,bvrLock,velocityLock,track,illumination,acmLock,tws,gtmTrack,helmetDesignation,main	8				1	1	1	1	0	0	f_15i_raam
 us_an_apg_76_an_asx_1	AN/APG-76 / AN/ASX-1	9	search+track	150000	radar	search,lock,track					1		1	1	0	0	f-4e_kurnass_2000
@@ -227,11 +232,12 @@ it_3st_7_250	3ST-7/250	8	search	150000	radar	search								0	0	2
 it_mln_1a	MLN 1A	8	search	150000	radar	search								0	0	2	
 it_mm_sps_702	MM/SPS-702	0	search	150000	radar	search			1					0	0	2	
 it_spq_701	SPQ-701	8	search	150000	radar	search								0	0	1	
-jp_ops_1_radar	OPS-2	0	search	150000	radar	search			1					0	0	2	
+jp_ops_1_radar	OPS-2	0	search	150000	radar	search			1					0	0	3	
 jp_ops_14_radar	OPS-14	0	search	150000	radar	search			1					0	0	1	
 jp_ops_16_radar	OPS-16	0	search	150000	radar	search			1					0	0	3	
 jp_ops_2_radar	OPS-2	0	search	150000	radar	search			1					0	0	5	
 naval_search_radar	standby	4	search	150000	radar	search								0	0	0	
+su_3ts51_garpun_rubezh_search_and_track_ai	3Ts25 Garpun	0	search+track	150000	radar	lock,track,standbyOrSearch,search			1					0	0	0	
 su_foot_n	Foot-N	4	search	150000	radar	search								0	0	11	
 su_foot_n_search	Foot-N	4	search	150000	radar	search								0	0	2	
 su_mr_220_reyd	MR-220-Reyd	0	search	150000	radar	search			1					0	0	3	
@@ -255,13 +261,13 @@ us_an_sps_4	AN-SPS-4	0	search	150000	radar	search			1					0	0	2
 us_an_sps_40	AN-SPS-40	5	search	150000	radar	search								0	0	1	
 us_an_sps_48	AN-SPS-48	5	search	150000	radar	search								0	0	7	
 us_an_sps_49	AN-SPS-49	6	search	150000	radar	search								0	0	3	
-us_an_sps_5	AN-SPS-5	0	search	150000	radar	search			1					0	0	1	
+us_an_sps_5	AN-SPS-5	0	search	150000	radar	search			1					0	0	2	
 us_an_sps_52	AN-SPS-52	0	search	150000	radar	search			1					0	0	2	
 us_an_sps_6	AN-SPS-6	0	search	150000	radar	search			1					0	0	10	
 us_an_sps_72	AN-SPS-72	0	search	150000	radar	search			1					0	0	0	
 us_an_sps_8a	AN-SPS-8A	0	search	150000	radar	search			1					0	0	4	
 us_sk	SK	0	search	150000	radar	search			1					0	0	8	
-us_sk2_radar	SK-2	0	search	150000	radar	search			1					0	0	4	
+us_sk2_radar	SK-2	0	search	150000	radar	search			1					0	0	5	
 us_sp2_radar	SP-2-radar	0	search	150000	radar	search			1					0	0	1	
 us_sr6_radar	SR-6-radar	0	search	150000	radar	search			1					0	0	1	
 su_1rs1_4	1RS1-4	8	search	140000	radar	search						1		0	1	0	
@@ -315,6 +321,7 @@ de_fumo_33	FuMo-33	0	search	40000	radar	search			1					0	0	2
 de_fumo_61	FuMo-61	0	search	40000	radar	search			1					0	0	1	
 de_fumo_63	FuMo-63	0	search	40000	radar	search			1					0	0	10	
 de_sgr_103_02	SGR-103/02	0	search	40000	radar	search			1					0	0	2	
+de_trs_3000_search	Thomson-CSF TRS 3030 Triton	0	search	40000	radar	search			1					0	0	1	
 de_wm_27_search	WM-27	0	search	40000	radar	search			1					0	0	2	
 fr_me140_mr126	ME-140/MR-126	0	search	40000	radar	search			1					0	0	3	
 il_spyder_search_ai	SPYDER AIO TA	5		40000	radar	tws	8					1		0	1	0	
@@ -329,21 +336,22 @@ su_rif	Rif	0	search	40000	radar	search			1					0	0	1
 uk_lws_type6	LWS Type 6	0	search	40000	radar	search			1					0	0	1	
 uk_type_1006	Type-1006	0	search	40000	radar	search			1					0	0	2	
 uk_type_278	Type-278	5	search	40000	radar	search								0	0	3	
-uk_type_279	Type-279	0	search	40000	radar	search			1					0	0	2	
+uk_type_279	Type-279	0	search	40000	radar	search			1					0	0	3	
 uk_type_281	Type-281	0	search	40000	radar	search			1					0	0	3	
 uk_type_282	Type-282	0	search	40000	radar	search			1					0	0	1	
 uk_type_284b	Type-284b	0	search	40000	radar	search			1					0	0	1	
 uk_type_286	Type-286	0	search	40000	radar	search			1					0	0	1	
 uk_type_291	Type-291	0	search	40000	radar	search			1					0	0	3	
-uk_type_293	Type-293	0	search	40000	radar	search			1					0	0	1	
+uk_type_293	Type-293	0	search	40000	radar	search			1					0	0	2	
 uk_type_293q	Type 293q	5	search	40000	radar	search								0	0	7	
 uk_type_79y	Type-79Y	0	search	40000	radar	search			1					0	0	5	
 us_an_sc2_radar	AN-SC-2	0	search	40000	radar	search			1					0	0	2	
 us_sc2_radar	SC-2 radar	0	search	40000	radar	search			1					0	0	1	
 us_sg_radar	SG-radar	0	search	40000	radar	search			1					0	0	5	
-us_sp_radar	SP-radar	0	search	40000	radar	search			1					0	0	3	
+us_sp_radar	SP-radar	0	search	40000	radar	search			1					0	0	4	
 su_9k_330_search	9K330 TA	6	search	35000	radar	search								0	3	0	
 cn_hq_17_track	HQ-17 TT	9	track	30000	radar	lock,radarTrack,track	2	1				1		0	1	0	
+de_polux_track	Thomson-CSF Pollux	8	track	30000	radar	lock,track								0	0	1	
 de_sgr_108	SGR-108	8	track	30000	radar	lock,track								0	0	2	
 de_wm_27_track	WM-27	8	track	30000	radar	lock,track								0	0	2	
 it_rtn_10x	RTN 10X	8	track	30000	radar	lock,track								0	0	2	
@@ -368,7 +376,7 @@ us_an_spg_50	AN-SPG-50	2	track	30000	radar	lock,track								0	0	2
 us_an_spg_51	AN-SPG-51	2	track	30000	radar	lock,track,illumination					1			0	0	7	
 us_an_spg_70	AN-SPG-70	2	track	30000	radar	lock,track								0	0	1	
 us_mk12_radar	MK12-radar	2	track	30000	radar	lock,track								0	0	4	
-us_mk25_radar	MK25-radar	8	track	30000	radar	lock,track								0	0	11	
+us_mk25_radar	MK25-radar	8	track	30000	radar	lock,track								0	0	12	
 us_mk3_radar	MK3-radar	2	track	30000	radar	lock,track								0	0	0	
 us_mk34_radar	MK34-radar	8	track	30000	radar	lock,track								0	0	1	
 us_rascar_3400c	Rascar 3400c	1	track	30000	radar	lock,track								0	0	1	
@@ -426,12 +434,12 @@ us_fc_radar	FC-radar	1	track	15000	radar	lock,track								0	0	0
 us_mk8_radar	MK8-radar	4	track	15000	radar	lock,track								0	0	5	
 sw_utaas_track	UTAAS	-1	track	14000	radar	lock,track			1					0	1	0	
 us_adats_track	ADATS	-1	track	14000	radar	lock,track			1					0	2	0	
-fr_leclerc_auto_target_tracker	Auto tracker	-1	track	12000	radar	lock,track			1					0	43	0	
+fr_leclerc_auto_target_tracker	Auto tracker	-1	track	12000	radar	lock,track			1					0	44	0	
 rooikat_aa_eot_track	AA-EOT	-1	track	12000	radar	lock,track			1					0	1	0	
 sam_tv_ir_track	TV/IR tracker	-1	track	12000	radar	lock,track			1					0	3	0	
 sam_tv_ir_track_rc	Roland TT	9	track	12000	radar	lock,track								0	1	0	
 su_9s86	9S86	8	track	12000	radar	lock,track								0	4	0	
-su_bmp_auto_target_tracker	Auto tracker	-1	track	12000	radar	lock,track			1					0	36	0	
+su_bmp_auto_target_tracker	Auto tracker	-1	track	12000	radar	lock,track			1					0	41	0	
 su_khrizantema	1L32-1	10	search+track	12000	radar	searchModes,lock,track,standbyOrSearch,search								0	1	0	
 sw_asrad_search	ASRAD TA	8	search	12000	radar	search								0	1	0	
 uk_esd_ra_20_s_search	ESD RA-20 S	4	search	12000	radar	search								0	1	0	
@@ -441,6 +449,7 @@ cn_clc_1_search	CLC-1	4	search	10000	radar	search								0	1	0
 il_machbet_optics	Machbet TV/FLIR	-1	track	10000	radar	lock,track			1					0	1	0	
 it_sma_vps-a06	SMA VPS-A06	10	track	10000	radar	lock,track		1						0	1	0	
 it_tv_tracker_3jb10	3JB10	-1	track	10000	radar	lock,track			1					0	2	0	
+jp_mmpm_track	MMPM TA	10	search+track	10000	radar	searchModes,search,lock,track								0	1	0	
 uk_thales_adad_track	ADAD	1	track	10000	radar	lock,track								0	2	0	
 us_chaparral_track	Chapparal	-1	track	10000	radar	lock,track			1					0	2	0	
 us_lav_ad_track	LAV-AD	-1	track	10000	radar	lock,track			1					0	6	0	

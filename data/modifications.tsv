@@ -2175,7 +2175,7 @@ av_8b_na	us_aim_9l	AIM-9L	3	weapon		gau_12_new_gun
 av_8b_na	us_apkws	APKWS II	3	weapon		us_gbu_laser
 av_8b_na	new_cover	Cover	3	lth		
 av_8b_na	cd_98	Wings repair	3			hydravlic_power
-av_8b_na	us_agm154_jsow	AGM-154	4	weapon		anti_radiation_missile_agm_122
+av_8b_na	us_agm154c1_jsow	AGM-154C1	4	weapon		anti_radiation_missile_agm_122
 av_8b_na	us_agm_65e	AGM-65E	4	weapon		us_apkws
 av_8b_na	us_agm_65f	AGM-65F	4	weapon		us_aim_9l
 av_8b_na	hp_105_jet	Engine	4			cd_98
@@ -2202,7 +2202,7 @@ av_8b_plus	us_aim_9m	AIM-9M	3	weapon		us_aim_9l
 av_8b_plus	us_apkws	APKWS II	3	weapon		us_gbu_laser
 av_8b_plus	new_cover	Cover	3	lth		
 av_8b_plus	cd_98	Wings repair	3			hydravlic_power
-av_8b_plus	us_agm154_jsow	AGM-154	4	weapon		anti_radiation_missile_agm_122
+av_8b_plus	us_agm154c1_jsow	AGM-154C1	4	weapon		anti_radiation_missile_agm_122
 av_8b_plus	us_agm_65e	AGM-65E	4	weapon		us_apkws
 av_8b_plus	us_agm_65f	AGM-65F	4	weapon		us_agm_65d
 av_8b_plus	us_aim_120a	AIM-120A	4	weapon		us_aim_9m
@@ -2230,7 +2230,7 @@ av_8b_plus_italy	us_aim_9m	AIM-9M	3	weapon		us_aim_9l
 av_8b_plus_italy	us_apkws	APKWS II	3	weapon		us_gbu_laser
 av_8b_plus_italy	new_cover	Cover	3	lth		
 av_8b_plus_italy	cd_98	Wings repair	3			hydravlic_power
-av_8b_plus_italy	us_agm154_jsow	AGM-154	4	weapon		anti_radiation_missile_agm_122
+av_8b_plus_italy	us_agm154c1_jsow	AGM-154C1	4	weapon		anti_radiation_missile_agm_122
 av_8b_plus_italy	us_agm_65e	AGM-65E	4	weapon		us_apkws
 av_8b_plus_italy	us_agm_65g	AGM-65G	4	weapon		us_agm_65d
 av_8b_plus_italy	us_aim_120a	AIM-120A	4	weapon		us_aim_9m
@@ -4173,8 +4173,8 @@ bf-110c-6	mk103_belt_pack	Mk103 Belt Pack	2
 bf-110c-6	mg_turret_belt_pack	Mg Turret Belt Pack	3			
 bf-110c-6	mg15_turret_new_gun	Mg15 Turret New Gun	4			mg_turret_belt_pack
 bf-110c-6	mk103_new_gun	Mk103 New Gun	4			mk103_belt_pack
-bf-110f-2	mg151_air_targets	20 mm cannon ammunition belt for air targets	0			
 bf-110f-2	mgff_air_targets	20 mm cannon ammunition belt for air targets	0			
+bf-110f-2	mg151_air_targets	20 mm cannon ammunition belt for air targets	0			
 bf-110f-2	mg151_armor_targets	20 mm cannon ammunition belt for armored targets	0			
 bf-110f-2	mgff_stealth	20 mm cannon ammunition belt for stealth attack	0			
 bf-110f-2	mg151_stealth	20 mm cannon ammunition belt for stealth attack	0			
@@ -5775,6 +5775,21 @@ cn_t_34_85_d_5t	art_support	Artillery Support	4
 cn_t_34_85_d_5t	new_tank_engine	Engine	4			
 cn_t_34_85_d_5t	new_tank_transmission	Transmission	4			
 cn_t_34_85_d_5t	tank_additional_armor	Add-on Armor	5	protection		
+cn_t_34_85_tpo_50	85mm_APCR_ammo_pack	85 mm APCR Ammo Pack	1			
+cn_t_34_85_tpo_50	85mm_APHE_ammo_pack	85 mm APHE Ammo Pack	1			
+cn_t_34_85_tpo_50	new_tank_horizontal_aiming	Horizontal Drive	1			
+cn_t_34_85_tpo_50	tank_tool_kit	Improved Parts	1			
+cn_t_34_85_tpo_50	new_tank_tracks	Tracks	1			
+cn_t_34_85_tpo_50	tank_new_gun	Adjustment of Fire	2			
+cn_t_34_85_tpo_50	new_tank_brakes	Brake System	2			
+cn_t_34_85_tpo_50	manual_extinguisher	Improved FPE	2			
+cn_t_34_85_tpo_50	new_tank_suspension	Suspension	2			
+cn_t_34_85_tpo_50	tank_medical_kit	Crew Replenishment	3			
+cn_t_34_85_tpo_50	new_tank_vertical_aiming	Elevation Mechanism	3			
+cn_t_34_85_tpo_50	new_tank_filter	Filters	3			
+cn_t_34_85_tpo_50	art_support	Artillery Support	4			
+cn_t_34_85_tpo_50	new_tank_engine	Engine	4			
+cn_t_34_85_tpo_50	new_tank_transmission	Transmission	4			
 cn_t_34_85_zis_53_no215	85mm_APCR_ammo_pack	85 mm APCR Ammo Pack	1			
 cn_t_34_85_zis_53_no215	85mm_APHE_ammo_pack	85 mm APHE Ammo Pack	1			
 cn_t_34_85_zis_53_no215	new_tank_horizontal_aiming	Horizontal Drive	1			
@@ -6074,6 +6089,26 @@ cn_type_97_kai	new_tank_filter	Filters	3
 cn_type_97_kai	art_support	Artillery Support	4			
 cn_type_97_kai	new_tank_engine	Engine	4			
 cn_type_97_kai	new_tank_transmission	Transmission	4			
+cn_vn_20	tank_support_ucav	Scout UAV	0			
+cn_vn_20	30mm_2a42_APDS_ammo_pack	30 mm 2A42 APDS Ammo Pack	1			
+cn_vn_20	30mm_2a42_APDS_FS_ammo_pack	30 mm 2A42 APFSDS Ammo Pack	1			
+cn_vn_20	new_tank_horizontal_aiming	Horizontal Drive	1			
+cn_vn_20	tank_tool_kit	Improved Parts	1			
+cn_vn_20	new_tank_tracks	Tracks	1			
+cn_vn_20	tank_new_gun	Adjustment of Fire	2			
+cn_vn_20	new_tank_brakes	Brake System	2			
+cn_vn_20	manual_extinguisher	Improved FPE	2			
+cn_vn_20	new_tank_suspension	Suspension	2			
+cn_vn_20	tank_medical_kit	Crew Replenishment	3			
+cn_vn_20	new_tank_vertical_aiming	Elevation Mechanism	3			
+cn_vn_20	tank_engine_smoke_screen_system	ESS	3			
+cn_vn_20	new_tank_filter	Filters	3			
+cn_vn_20	art_support	Artillery Support	4			
+cn_vn_20	new_tank_engine	Engine	4			
+cn_vn_20	laser_rangefinder_lws	LWS/LR	4			
+cn_vn_20	night_vision_system	NVD	4			
+cn_vn_20	tank_smoke_screen_system_mod	Smoke grenade	4	firepower		
+cn_vn_20	new_tank_transmission	Transmission	4			
 cn_vt_4	125mm_china_ATGM_ammo_pack	125 mm China ATGM Ammo Pack	1			
 cn_vt_4	125mm_china_DTW_APDS_FS_ammo_pack	125 mm China DTW APFSDS Ammo Pack	1			
 cn_vt_4	125mm_china_HE_VT_ammo_pack	125 mm China HE VT Ammo Pack	1			
@@ -7037,8 +7072,8 @@ do_217e_2	mg15120_belt_pack	Mg15120 Belt Pack	3
 do_217e_2	mg15120_new_gun	Mg15120 New Gun	4			mg15120_belt_pack
 do_217e_2	do217_etc2000	SC 2000	4	weapon		do217_2x1000kg_pylon
 do_217e_4	mg131_turret_apt	13 mm machine gun ammunition belt with API-T bullets	0			
-do_217e_4	mg151_air_targets	20 mm cannon ammunition belt for air targets	0			
 do_217e_4	mgff_turret_ap_he	20 mm cannon ammunition belt for air targets	0			
+do_217e_4	mg151_air_targets	20 mm cannon ammunition belt for air targets	0			
 do_217e_4	mg151_armor_targets	20 mm cannon ammunition belt for armored targets	0			
 do_217e_4	mg151_stealth	20 mm cannon ammunition belt for stealth attack	0			
 do_217e_4	mgff_turret_ap	20 mm cannon ammunition belt with AP shells	0			
@@ -7429,27 +7464,28 @@ ef_2000_aesa	bk_27_ground_targets	Bk 27 Ground Targets	0
 ef_2000_aesa	bk_27_stealth	Bk 27 Stealth	0			
 ef_2000_aesa	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
 ef_2000_aesa	maw_countermeasures_launcher_chaff_large	Maw Countermeasures Launcher Chaff Large	0			
+ef_2000_aesa	us_aim_9m	AIM-9M	1	weapon		
 ef_2000_aesa	bk_27_belt_pack	Bk 27 Belt Pack	1			
 ef_2000_aesa	new_compressor_jet	Compressor	1			
 ef_2000_aesa	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
 ef_2000_aesa	gr_litening_iii_pod	LITENING III	1	weapon		
 ef_2000_aesa	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
-ef_2000_aesa	us_aim_9m	AIM-9M	2	weapon		
+ef_2000_aesa	us_aim_120b	AIM-120B	2	weapon		us_aim_9m
 ef_2000_aesa	structure_str	Airframe	2	lth		
 ef_2000_aesa	bk_27_new_gun	Bk 27 New Gun	2			bk_27_belt_pack
 ef_2000_aesa	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
 ef_2000_aesa	us_gbu_laser	LGBU	2	weapon		gr_litening_iii_pod
 ef_2000_aesa	hydravlic_power	New boosters	2			new_compressor_jet
-ef_2000_aesa	us_aim_120b	AIM-120B	3	weapon		us_aim_9m
+ef_2000_aesa	us_aim_120c	AIM-120C	3	weapon		us_aim_120b
 ef_2000_aesa	us_arm	ARM	3	weapon		
 ef_2000_aesa	new_cover	Cover	3	lth		
 ef_2000_aesa	de_hosbo_glide_bomb	HOSBO	3	weapon		bk_27_new_gun
 ef_2000_aesa	us_gbu54b	LJDAM	3	weapon		us_gbu_laser
 ef_2000_aesa	cd_98	Wings repair	3			hydravlic_power
-ef_2000_aesa	us_aim_120c	AIM-120C	4	weapon		us_aim_120b
 ef_2000_aesa	uk_brimstone_dm	Brimstone (SAL)	4	weapon		us_gbu54b
 ef_2000_aesa	air_extinguisher	EFS	4	armor		f_4c_g_suit
 ef_2000_aesa	hp_105_jet	Engine	4			cd_98
+ef_2000_aesa	de_aim2000	IRIS-T	4	weapon		us_aim_120c
 ef_2000_aesa	il_spice_250	SPICE 250	4	weapon		de_hosbo_glide_bomb
 ef_2000_block_10	bk_27_air_targets	Bk 27 Air Targets	0			
 ef_2000_block_10	bk_27_armor_targets	Bk 27 Armor Targets	0			
@@ -7457,50 +7493,52 @@ ef_2000_block_10	bk_27_ground_targets	Bk 27 Ground Targets	0
 ef_2000_block_10	bk_27_stealth	Bk 27 Stealth	0			
 ef_2000_block_10	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
 ef_2000_block_10	maw_countermeasures_launcher_chaff_large	Maw Countermeasures Launcher Chaff Large	0			
+ef_2000_block_10	us_aim_9m	AIM-9M	1	weapon		
 ef_2000_block_10	bk_27_belt_pack	Bk 27 Belt Pack	1			
 ef_2000_block_10	new_compressor_jet	Compressor	1			
 ef_2000_block_10	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
 ef_2000_block_10	gr_litening_iii_pod	LITENING III	1	weapon		
 ef_2000_block_10	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
-ef_2000_block_10	us_aim_9m	AIM-9M	2	weapon		
+ef_2000_block_10	us_aim_120b	AIM-120B	2	weapon		us_aim_9m
 ef_2000_block_10	structure_str	Airframe	2	lth		
 ef_2000_block_10	bk_27_new_gun	Bk 27 New Gun	2			bk_27_belt_pack
 ef_2000_block_10	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
 ef_2000_block_10	us_gbu_laser	LGBU	2	weapon		gr_litening_iii_pod
 ef_2000_block_10	hydravlic_power	New boosters	2			new_compressor_jet
-ef_2000_block_10	us_aim_120b	AIM-120B	3	weapon		us_aim_9m
+ef_2000_block_10	us_aim_120c	AIM-120C	3	weapon		us_aim_120b
 ef_2000_block_10	us_arm	ARM	3	weapon		bk_27_new_gun
 ef_2000_block_10	new_cover	Cover	3	lth		
 ef_2000_block_10	us_gbu54b	LJDAM	3	weapon		us_gbu_laser
 ef_2000_block_10	cd_98	Wings repair	3			hydravlic_power
-ef_2000_block_10	us_aim_120c	AIM-120C	4	weapon		us_aim_120b
 ef_2000_block_10	uk_brimstone_dm	Brimstone (SAL)	4	weapon		us_gbu54b
 ef_2000_block_10	air_extinguisher	EFS	4	armor		f_4c_g_suit
 ef_2000_block_10	hp_105_jet	Engine	4			cd_98
 ef_2000_block_10	de_hosbo_glide_bomb	HOSBO	4	weapon		us_arm
+ef_2000_block_10	de_aim2000	IRIS-T	4	weapon		us_aim_120c
 ef_2000_fgr4	bk_27_air_targets	Bk 27 Air Targets	0			
 ef_2000_fgr4	bk_27_armor_targets	Bk 27 Armor Targets	0			
 ef_2000_fgr4	bk_27_ground_targets	Bk 27 Ground Targets	0			
 ef_2000_fgr4	bk_27_stealth	Bk 27 Stealth	0			
 ef_2000_fgr4	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
 ef_2000_fgr4	maw_countermeasures_launcher_chaff_large	Maw Countermeasures Launcher Chaff Large	0			
+ef_2000_fgr4	us_aim_9m	AIM-9M	1	weapon		
 ef_2000_fgr4	bk_27_belt_pack	Bk 27 Belt Pack	1			
 ef_2000_fgr4	new_compressor_jet	Compressor	1			
 ef_2000_fgr4	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
 ef_2000_fgr4	gr_litening_iii_pod	LITENING III	1	weapon		
 ef_2000_fgr4	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
-ef_2000_fgr4	us_aim_9m	AIM-9M	2	weapon		
+ef_2000_fgr4	us_aim_120b	AIM-120B	2	weapon		us_aim_9m
 ef_2000_fgr4	structure_str	Airframe	2	lth		
 ef_2000_fgr4	bk_27_new_gun	Bk 27 New Gun	2			bk_27_belt_pack
 ef_2000_fgr4	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
 ef_2000_fgr4	us_gbu_laser	LGBU	2	weapon		gr_litening_iii_pod
 ef_2000_fgr4	hydravlic_power	New boosters	2			new_compressor_jet
-ef_2000_fgr4	us_aim_120b	AIM-120B	3	weapon		us_aim_9m
+ef_2000_fgr4	us_aim_120c	AIM-120C	3	weapon		us_aim_120b
 ef_2000_fgr4	us_arm	ARM	3	weapon		bk_27_new_gun
 ef_2000_fgr4	new_cover	Cover	3	lth		
 ef_2000_fgr4	us_gbu54b	LJDAM	3	weapon		us_gbu_laser
 ef_2000_fgr4	cd_98	Wings repair	3			hydravlic_power
-ef_2000_fgr4	us_aim_120c	AIM-120C	4	weapon		us_aim_120b
+ef_2000_fgr4	uk_aim132	ASRAAM	4	weapon		us_aim_120c
 ef_2000_fgr4	uk_brimstone_dm	Brimstone (SAL)	4	weapon		us_gbu54b
 ef_2000_fgr4	air_extinguisher	EFS	4	armor		f_4c_g_suit
 ef_2000_fgr4	hp_105_jet	Engine	4			cd_98
@@ -7510,23 +7548,24 @@ ef_2000_typhoon_aesa	bk_27_ground_targets	Bk 27 Ground Targets	0
 ef_2000_typhoon_aesa	bk_27_stealth	Bk 27 Stealth	0			
 ef_2000_typhoon_aesa	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
 ef_2000_typhoon_aesa	maw_countermeasures_launcher_chaff_large	Maw Countermeasures Launcher Chaff Large	0			
+ef_2000_typhoon_aesa	us_aim_9m	AIM-9M	1	weapon		
 ef_2000_typhoon_aesa	bk_27_belt_pack	Bk 27 Belt Pack	1			
 ef_2000_typhoon_aesa	new_compressor_jet	Compressor	1			
 ef_2000_typhoon_aesa	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
 ef_2000_typhoon_aesa	gr_litening_iii_pod	LITENING III	1	weapon		
 ef_2000_typhoon_aesa	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
-ef_2000_typhoon_aesa	us_aim_9m	AIM-9M	2	weapon		
+ef_2000_typhoon_aesa	us_aim_120b	AIM-120B	2	weapon		us_aim_9m
 ef_2000_typhoon_aesa	structure_str	Airframe	2	lth		
 ef_2000_typhoon_aesa	bk_27_new_gun	Bk 27 New Gun	2			bk_27_belt_pack
 ef_2000_typhoon_aesa	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
 ef_2000_typhoon_aesa	us_gbu_laser	LGBU	2	weapon		gr_litening_iii_pod
 ef_2000_typhoon_aesa	hydravlic_power	New boosters	2			new_compressor_jet
-ef_2000_typhoon_aesa	us_aim_120b	AIM-120B	3	weapon		us_aim_9m
+ef_2000_typhoon_aesa	us_aim_120c	AIM-120C	3	weapon		us_aim_120b
 ef_2000_typhoon_aesa	us_arm	ARM	3	weapon		bk_27_new_gun
 ef_2000_typhoon_aesa	new_cover	Cover	3	lth		
 ef_2000_typhoon_aesa	us_gbu54b	LJDAM	3	weapon		us_gbu_laser
 ef_2000_typhoon_aesa	cd_98	Wings repair	3			hydravlic_power
-ef_2000_typhoon_aesa	us_aim_120c	AIM-120C	4	weapon		us_aim_120b
+ef_2000_typhoon_aesa	uk_aim132	ASRAAM	4	weapon		us_aim_120c
 ef_2000_typhoon_aesa	uk_brimstone_dm	Brimstone (SAL)	4	weapon		us_gbu54b
 ef_2000_typhoon_aesa	air_extinguisher	EFS	4	armor		f_4c_g_suit
 ef_2000_typhoon_aesa	hp_105_jet	Engine	4			cd_98
@@ -7537,52 +7576,54 @@ ef_2000a	bk_27_ground_targets	Bk 27 Ground Targets	0
 ef_2000a	bk_27_stealth	Bk 27 Stealth	0			
 ef_2000a	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
 ef_2000a	maw_countermeasures_launcher_chaff_large	Maw Countermeasures Launcher Chaff Large	0			
+ef_2000a	us_aim_9m	AIM-9M	1	weapon		
 ef_2000a	bk_27_belt_pack	Bk 27 Belt Pack	1			
 ef_2000a	new_compressor_jet	Compressor	1			
 ef_2000a	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
 ef_2000a	gr_litening_iii_pod	LITENING III	1	weapon		
 ef_2000a	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
-ef_2000a	us_aim_9m	AIM-9M	2	weapon		
+ef_2000a	us_aim_120b	AIM-120B	2	weapon		us_aim_9m
 ef_2000a	structure_str	Airframe	2	lth		
 ef_2000a	bk_27_new_gun	Bk 27 New Gun	2			bk_27_belt_pack
 ef_2000a	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
 ef_2000a	us_gbu_laser	LGBU	2	weapon		gr_litening_iii_pod
 ef_2000a	hydravlic_power	New boosters	2			new_compressor_jet
-ef_2000a	us_aim_120b	AIM-120B	3	weapon		us_aim_9m
+ef_2000a	us_aim_120c	AIM-120C	3	weapon		us_aim_120b
 ef_2000a	us_arm	ARM	3	weapon		bk_27_new_gun
 ef_2000a	new_cover	Cover	3	lth		
 ef_2000a	us_gbu54b	LJDAM	3	weapon		us_gbu_laser
 ef_2000a	cd_98	Wings repair	3			hydravlic_power
-ef_2000a	us_aim_120c	AIM-120C	4	weapon		us_aim_120b
 ef_2000a	uk_brimstone_dm	Brimstone (SAL)	4	weapon		us_gbu54b
 ef_2000a	air_extinguisher	EFS	4	armor		f_4c_g_suit
 ef_2000a	hp_105_jet	Engine	4			cd_98
+ef_2000a	de_aim2000	IRIS-T	4	weapon		us_aim_120c
 ef_2000a_aesa	bk_27_air_targets	Bk 27 Air Targets	0			
 ef_2000a_aesa	bk_27_armor_targets	Bk 27 Armor Targets	0			
 ef_2000a_aesa	bk_27_ground_targets	Bk 27 Ground Targets	0			
 ef_2000a_aesa	bk_27_stealth	Bk 27 Stealth	0			
 ef_2000a_aesa	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
 ef_2000a_aesa	maw_countermeasures_launcher_chaff_large	Maw Countermeasures Launcher Chaff Large	0			
+ef_2000a_aesa	us_aim_9m	AIM-9M	1	weapon		
 ef_2000a_aesa	bk_27_belt_pack	Bk 27 Belt Pack	1			
 ef_2000a_aesa	new_compressor_jet	Compressor	1			
 ef_2000a_aesa	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
 ef_2000a_aesa	gr_litening_iii_pod	LITENING III	1	weapon		
 ef_2000a_aesa	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
-ef_2000a_aesa	us_aim_9m	AIM-9M	2	weapon		
+ef_2000a_aesa	us_aim_120b	AIM-120B	2	weapon		us_aim_9m
 ef_2000a_aesa	structure_str	Airframe	2	lth		
 ef_2000a_aesa	bk_27_new_gun	Bk 27 New Gun	2			bk_27_belt_pack
 ef_2000a_aesa	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
 ef_2000a_aesa	us_gbu_laser	LGBU	2	weapon		gr_litening_iii_pod
 ef_2000a_aesa	hydravlic_power	New boosters	2			new_compressor_jet
-ef_2000a_aesa	us_aim_120b	AIM-120B	3	weapon		us_aim_9m
+ef_2000a_aesa	us_aim_120c	AIM-120C	3	weapon		us_aim_120b
 ef_2000a_aesa	us_arm	ARM	3	weapon		bk_27_new_gun
 ef_2000a_aesa	new_cover	Cover	3	lth		
 ef_2000a_aesa	us_gbu54b	LJDAM	3	weapon		us_gbu_laser
 ef_2000a_aesa	cd_98	Wings repair	3			hydravlic_power
-ef_2000a_aesa	us_aim_120c	AIM-120C	4	weapon		us_aim_120b
 ef_2000a_aesa	uk_brimstone_dm	Brimstone (SAL)	4	weapon		us_gbu54b
 ef_2000a_aesa	air_extinguisher	EFS	4	armor		f_4c_g_suit
 ef_2000a_aesa	hp_105_jet	Engine	4			cd_98
+ef_2000a_aesa	de_aim2000	IRIS-T	4	weapon		us_aim_120c
 ef_2000a_aesa	il_spice_250	SPICE 250	4	weapon		us_arm
 er-2_ach30b_early	ub_turret_ap	12.7 mm machine gun ammunition belt with AP bullets	0			
 er-2_ach30b_early	ub_turret_api	12.7 mm machine gun ammunition belt with API bullets	0			
@@ -7823,6 +7864,7 @@ f_111a	hp_105_jet	Engine	4			cd_98
 f_111a	us_3000lb_mk118	Mk118	4			us_2000lb_mk84
 f_111a	us_suu_16a	SUU-16/A. gun pod	4	weapon		M60_new_gun
 f_111c_raaf	countermeasures_launcher_chaff	Countermeasures Launcher Chaff	0			
+f_111c_raaf	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
 f_111c_raaf	M60_air_targets	M60 Air Targets	0			
 f_111c_raaf	M60_armor_targets	M60 Armor Targets	0			
 f_111c_raaf	M60_stealth	M60 Stealth	0			
@@ -8110,18 +8152,19 @@ f_15c_golden_eagle	f_4c_CdMin_Fuse	Fuselage repair	1	lth
 f_15c_golden_eagle	us_jdam	JDAM	1	weapon		
 f_15c_golden_eagle	M60_belt_pack	M60 Belt Pack	1			
 f_15c_golden_eagle	us_sniper_pod	SNIPER ATP	1	weapon		
+f_15c_golden_eagle	us_aim_120c	AIM-120C	2	weapon		us_aim_9m
 f_15c_golden_eagle	structure_str	Airframe	2	lth		
 f_15c_golden_eagle	uk_ltc_bol	Flares/Chaff BOL	2	armor		countermeasures_belt_pack
 f_15c_golden_eagle	us_gbu_laser	LGBU	2	weapon		us_sniper_pod
 f_15c_golden_eagle	M60_new_gun	M60 New Gun	2			M60_belt_pack
 f_15c_golden_eagle	hydravlic_power	New boosters	2			new_compressor_jet
-f_15c_golden_eagle	us_aim_120c	AIM-120C	3	weapon		us_aim_9m
+f_15c_golden_eagle	us_aim_120d	AIM-120D	3	weapon		us_aim_120c
 f_15c_golden_eagle	us_apkws	APKWS II	3	weapon		us_gbu_laser
 f_15c_golden_eagle	new_cover	Cover	3	lth		
 f_15c_golden_eagle	us_gbu_8	GBU-8	3	weapon		us_jdam
 f_15c_golden_eagle	f_4c_g_suit	G-suit	3	armor		uk_ltc_bol
 f_15c_golden_eagle	cd_98	Wings repair	3			hydravlic_power
-f_15c_golden_eagle	us_aim_120d	AIM-120D	4	weapon		us_aim_120c
+f_15c_golden_eagle	us_aim_9x_block_2	AIM-9X-2	4	weapon		us_aim_120d
 f_15c_golden_eagle	air_extinguisher	EFS	4	armor		f_4c_g_suit
 f_15c_golden_eagle	hp_105_jet	Engine	4			cd_98
 f_15c_golden_eagle	us_gbu39	GBU-39	4	weapon		M60_new_gun
@@ -8177,7 +8220,7 @@ f_15e	new_cover	Cover	3	lth
 f_15e	us_gbu_15v1	GBU-15	3	weapon		us_ljdam
 f_15e	cd_98	Wings repair	3			hydravlic_power
 f_15e	us_agm_130	AGM-130	4	weapon		us_agm_65
-f_15e	us_agm154_jsow	AGM-154	4	weapon		us_apkws
+f_15e	us_agm154c1_jsow	AGM-154C1	4	weapon		us_apkws
 f_15e	us_aim_120b_c	AIM-120B/C	4	weapon		us_aim_9m
 f_15e	air_extinguisher	EFS	4	armor		f_4c_g_suit
 f_15e	hp_105_jet	Engine	4			cd_98
@@ -8194,6 +8237,7 @@ f_15ex	f_4c_CdMin_Fuse	Fuselage repair	1	lth
 f_15ex	us_jdam	JDAM	1	weapon		
 f_15ex	M60_belt_pack	M60 Belt Pack	1			
 f_15ex	us_sniper_pod	SNIPER ATP	1	weapon		
+f_15ex	us_aim_120b_c	AIM-120B/C	2	weapon		us_aim_9m
 f_15ex	structure_str	Airframe	2	lth		
 f_15ex	asm	ASM	2	weapon		countermeasures_belt_pack
 f_15ex	f_4c_g_suit	G-suit	2	lth		new_compressor_jet
@@ -8201,15 +8245,15 @@ f_15ex	us_gbu_laser	LGBU	2	weapon		us_sniper_pod
 f_15ex	us_ljdam	LJDAM	2	weapon		us_gbu_laser
 f_15ex	M60_new_gun	M60 New Gun	2			M60_belt_pack
 f_15ex	us_agm_65	AGM-65	3	weapon		M60_new_gun
-f_15ex	us_aim_120b_c	AIM-120B/C	3	weapon		us_aim_9m
+f_15ex	us_aim_120d	AIM-120D	3	weapon		us_aim_120b_c
 f_15ex	us_apkws	APKWS II	3	weapon		us_gbu_laser
 f_15ex	new_cover	Cover	3	lth		
 f_15ex	us_gbu_15v1	GBU-15	3	weapon		us_ljdam
 f_15ex	us_agm_84h	SLAM-ER	3	weapon		asm
 f_15ex	cd_98	Wings repair	3			f_4c_g_suit
 f_15ex	us_agm_130	AGM-130	4	weapon		us_agm_65
-f_15ex	us_agm154_jsow	AGM-154	4	weapon		us_apkws
-f_15ex	us_aim_120d	AIM-120D	4	weapon		us_aim_120b_c
+f_15ex	us_agm154c1_jsow	AGM-154C1	4	weapon		us_apkws
+f_15ex	us_aim_9x_block_2	AIM-9X-2	4	weapon		us_aim_120d
 f_15ex	us_arm	ARM	4	weapon		us_agm_84h
 f_15ex	air_extinguisher	EFS	4	lth		new_cover
 f_15ex	hp_105_jet	Engine	4			cd_98
@@ -8234,14 +8278,15 @@ f_15i_raam	us_ljdam	LJDAM	2	weapon		us_gbu_laser
 f_15i_raam	M60_new_gun	M60 New Gun	2			M60_belt_pack
 f_15i_raam	hydravlic_power	New boosters	2			new_compressor_jet
 f_15i_raam	us_agm_65d	AGM-65D	3	weapon		M60_new_gun
+f_15i_raam	us_aim_120b	AIM-120B	3	weapon		us_gbu_laser|us_aim_9m
 f_15i_raam	us_aim_9m	AIM-9M	3	weapon		us_aim_7m
 f_15i_raam	new_cover	Cover	3	lth		
 f_15i_raam	us_gbu_15v1	GBU-15	3	weapon		us_ljdam
 f_15i_raam	cd_98	Wings repair	3			hydravlic_power
-f_15i_raam	us_aim_120b	AIM-120B	4	weapon		us_aim_9m
-f_15i_raam	us_aim_120c	AIM-120C	4	weapon		us_gbu_laser|us_aim_120b
+f_15i_raam	us_aim_120c	AIM-120C	4	weapon		us_aim_120b
 f_15i_raam	air_extinguisher	EFS	4	armor		f_4c_g_suit
 f_15i_raam	hp_105_jet	Engine	4			cd_98
+f_15i_raam	il_python_4	Python 4	4	weapon		us_aim_9m
 f_15i_raam	il_spice_1000_2000	SPICE 1000/2000	4	weapon		us_gbu_15v1
 f_15i_raam	il_spice_250	SPICE 250	4	weapon		us_agm_65d
 f_15ia	countermeasures_launcher_chaff	Countermeasures Launcher Chaff	0			
@@ -8250,33 +8295,33 @@ f_15ia	M60_air_targets	M60 Air Targets	0
 f_15ia	M60_armor_targets	M60 Armor Targets	0			
 f_15ia	M60_stealth	M60 Stealth	0			
 f_15ia	us_aim_9m	AIM-9M	1	weapon		
+f_15ia	asm	ASM	1	weapon		
 f_15ia	new_compressor_jet	Compressor	1			
-f_15ia	countermeasures_belt_pack	Flares/Chaff	1	armor	countermeasures	
-f_15ia	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+f_15ia	countermeasures_belt_pack	Flares/Chaff	1	lth	countermeasures	
 f_15ia	us_jdam	JDAM	1	weapon		
 f_15ia	gr_litening_iii_pod	LITENING III	1	weapon		
 f_15ia	M60_belt_pack	M60 Belt Pack	1			
 f_15ia	structure_str	Airframe	2	lth		
-f_15ia	asm	ASM	2	weapon		countermeasures_belt_pack
 f_15ia	il_derby	Derby	2	weapon		us_aim_9m
+f_15ia	us_gbu_15v1	GBU-15	2	weapon		asm
 f_15ia	f_4c_g_suit	G-suit	2	lth		new_compressor_jet
 f_15ia	us_gbu_laser	LGBU	2	weapon		gr_litening_iii_pod
 f_15ia	us_ljdam	LJDAM	2	weapon		us_gbu_laser
 f_15ia	M60_new_gun	M60 New Gun	2			M60_belt_pack
+f_15ia	us_agm_130	AGM-130	3	weapon		us_gbu_15v1
+f_15ia	us_agm154c1_jsow	AGM-154C1	3	weapon		us_ljdam
 f_15ia	us_agm_65	AGM-65	3	weapon		M60_new_gun
 f_15ia	us_aim_120b_c	AIM-120B/C	3	weapon		il_derby
 f_15ia	us_apkws	APKWS II	3	weapon		us_gbu_laser
 f_15ia	new_cover	Cover	3	lth		
-f_15ia	us_gbu_15v1	GBU-15	3	weapon		us_ljdam
-f_15ia	us_agm_84h	SLAM-ER	3	weapon		asm
 f_15ia	cd_98	Wings repair	3			f_4c_g_suit
-f_15ia	us_agm_130	AGM-130	4	weapon		us_agm_65
-f_15ia	us_agm154_jsow	AGM-154	4	weapon		us_apkws
 f_15ia	us_aim_120d	AIM-120D	4	weapon		us_aim_120b_c
-f_15ia	us_arm	ARM	4	weapon		us_agm_84h
+f_15ia	us_arm	ARM	4	weapon		us_agm_130
 f_15ia	air_extinguisher	EFS	4	lth		new_cover
 f_15ia	hp_105_jet	Engine	4			cd_98
-f_15ia	il_spice	SPICE	4	weapon		us_gbu_15v1
+f_15ia	il_python_5	Python 5	4	weapon		us_apkws|us_aim_120d
+f_15ia	us_agm_84h	SLAM-ER	4	weapon		us_agm_65
+f_15ia	il_spice	SPICE	4	weapon		us_agm154c1_jsow
 f_15j	countermeasures_launcher_chaff	Countermeasures Launcher Chaff	0			
 f_15j	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
 f_15j	M60_air_targets	M60 Air Targets	0			
@@ -8617,7 +8662,7 @@ f_16a_block_72v_china	new_cover	Cover	3	lth
 f_16a_block_72v_china	us_jdam	JDAM	3	weapon		M60_new_gun
 f_16a_block_72v_china	us_ljdam	LJDAM	3	weapon		us_gbu_laser
 f_16a_block_72v_china	cd_98	Wings repair	3			f_4c_g_suit
-f_16a_block_72v_china	us_agm154_jsow	AGM-154	4	weapon		us_arm
+f_16a_block_72v_china	us_agm154c1_jsow	AGM-154C1	4	weapon		us_arm
 f_16a_block_72v_china	us_aim_120d	AIM-120D	4	weapon		us_aim_120b_c
 f_16a_block_72v_china	hp_105_jet	Engine	4			cd_98
 f_16a_block_72v_china	us_gbu39	GBU-39	4	weapon		us_ljdam
@@ -8730,6 +8775,30 @@ f_16am_block_20_mlu_norway	us_agm_65g	AGM-65G	4	weapon		us_agm_65d
 f_16am_block_20_mlu_norway	us_aim_120b	AIM-120B	4	weapon		us_aim_9m
 f_16am_block_20_mlu_norway	hp_105_jet	Engine	4			cd_98
 f_16am_block_20_mlu_norway	us_gbu39	GBU-39	4	weapon		us_jdam
+f_16bm_indonesia	countermeasures_launcher_chaff	Countermeasures Launcher Chaff	0			
+f_16bm_indonesia	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
+f_16bm_indonesia	M60_air_targets	M60 Air Targets	0			
+f_16bm_indonesia	M60_armor_targets	M60 Armor Targets	0			
+f_16bm_indonesia	M60_stealth	M60 Stealth	0			
+f_16bm_indonesia	new_compressor_jet	Compressor	1			
+f_16bm_indonesia	countermeasures_belt_pack	Flares/Chaff	1	armor	countermeasures	
+f_16bm_indonesia	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+f_16bm_indonesia	M60_belt_pack	M60 Belt Pack	1			
+f_16bm_indonesia	us_sniper_pod	SNIPER ATP	1	weapon		
+f_16bm_indonesia	us_agm_65d	AGM-65D	2	weapon		
+f_16bm_indonesia	structure_str	Airframe	2	lth		
+f_16bm_indonesia	us_gbu_laser	LGBU	2	weapon		us_sniper_pod
+f_16bm_indonesia	M60_new_gun	M60 New Gun	2			M60_belt_pack
+f_16bm_indonesia	hydravlic_power	New boosters	2			new_compressor_jet
+f_16bm_indonesia	us_aim_9p5	AIM-9P-5	3	weapon		
+f_16bm_indonesia	new_cover	Cover	3	lth		
+f_16bm_indonesia	f_4c_g_suit	G-suit	3	armor		countermeasures_belt_pack
+f_16bm_indonesia	us_ljdam	LJDAM	3	weapon		us_gbu_laser
+f_16bm_indonesia	cd_98	Wings repair	3			hydravlic_power
+f_16bm_indonesia	us_agm_65g	AGM-65G	4	weapon		us_agm_65d
+f_16bm_indonesia	us_aim_120b	AIM-120B	4	weapon		us_aim_9p5
+f_16bm_indonesia	hp_105_jet	Engine	4			cd_98
+f_16bm_indonesia	us_jdam	JDAM	4	weapon		us_ljdam
 f_16c_block_40_barak_2	countermeasures_launcher_chaff	Countermeasures Launcher Chaff	0			
 f_16c_block_40_barak_2	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
 f_16c_block_40_barak_2	M60_air_targets	M60 Air Targets	0			
@@ -8843,7 +8912,7 @@ f_16c_block_52_aesa	new_cover	Cover	3	lth
 f_16c_block_52_aesa	us_jdam	JDAM	3	weapon		M60_new_gun
 f_16c_block_52_aesa	us_ljdam	LJDAM	3	weapon		us_gbu_laser
 f_16c_block_52_aesa	cd_98	Wings repair	3			f_4c_g_suit
-f_16c_block_52_aesa	us_agm154_jsow	AGM-154	4	weapon		us_arm
+f_16c_block_52_aesa	us_agm154c1_jsow	AGM-154C1	4	weapon		us_arm
 f_16c_block_52_aesa	us_aim_120d	AIM-120D	4	weapon		us_aim_120b_c
 f_16c_block_52_aesa	hp_105_jet	Engine	4			cd_98
 f_16c_block_52_aesa	us_gbu39	GBU-39	4	weapon		us_ljdam
@@ -8874,7 +8943,7 @@ f_16d_block_40_barak_2	is_delilah	Delilah	3	weapon		M60_new_gun|us_gbu_15v1
 f_16d_block_40_barak_2	us_gbu_15v1	GBU-15	3	weapon		us_gbu_laser
 f_16d_block_40_barak_2	il_spice_1000	SPICE 1000	3	weapon		us_gbu39
 f_16d_block_40_barak_2	cd_98	Wings repair	3			hydravlic_power
-f_16d_block_40_barak_2	is_delilah_ir	Delilah	4	weapon		is_delilah
+f_16d_block_40_barak_2	is_delilah_ir	Delilah IR	4	weapon		is_delilah
 f_16d_block_40_barak_2	il_derby	Derby	4	weapon		us_aim_9m
 f_16d_block_40_barak_2	hp_105_jet	Engine	4			cd_98
 f_16d_block_40_barak_2	il_spice_2000	SPICE 2000	4	weapon		il_spice_1000
@@ -8906,7 +8975,7 @@ f_16d_block_40_barak_2_missile_test	is_delilah	Delilah	3	weapon		M60_new_gun|us_
 f_16d_block_40_barak_2_missile_test	us_gbu_15v1	GBU-15	3	weapon		us_gbu_laser
 f_16d_block_40_barak_2_missile_test	il_spice_1000	SPICE 1000	3	weapon		us_gbu39
 f_16d_block_40_barak_2_missile_test	cd_98	Wings repair	3			hydravlic_power
-f_16d_block_40_barak_2_missile_test	is_delilah_ir	Delilah	4	weapon		is_delilah
+f_16d_block_40_barak_2_missile_test	is_delilah_ir	Delilah IR	4	weapon		is_delilah
 f_16d_block_40_barak_2_missile_test	il_derby	Derby	4	weapon		us_aim_9m
 f_16d_block_40_barak_2_missile_test	hp_105_jet	Engine	4			cd_98
 f_16d_block_40_barak_2_missile_test	il_spice_2000	SPICE 2000	4	weapon		il_spice_1000
@@ -8931,13 +9000,14 @@ f_16i_sufa	M60_new_gun	M60 New Gun	2			M60_belt_pack
 f_16i_sufa	hydravlic_power	New boosters	2			new_compressor_jet
 f_16i_sufa	us_aim_120b	AIM-120B	3	weapon		us_aim_9m
 f_16i_sufa	new_cover	Cover	3	lth		
-f_16i_sufa	is_delilah	Delilah	3	weapon		M60_new_gun|us_gbu_15v1
+f_16i_sufa	is_delilah	Delilah	3	weapon		M60_new_gun
 f_16i_sufa	us_gbu_15v1	GBU-15	3	weapon		us_gbu_laser
 f_16i_sufa	il_spice_250_1000	SPICE 250/1000	3	weapon		us_gbu39
 f_16i_sufa	cd_98	Wings repair	3			hydravlic_power
 f_16i_sufa	us_aim_120c	AIM-120C	4	weapon		us_aim_120b
-f_16i_sufa	is_delilah_ir	Delilah	4	weapon		is_delilah
+f_16i_sufa	is_delilah_ir	Delilah IR	4	weapon		is_delilah
 f_16i_sufa	hp_105_jet	Engine	4			cd_98
+f_16i_sufa	il_python_4	Python 4	4	weapon		us_aim_120c|us_gbu_15v1
 f_16i_sufa	il_spice_2000	SPICE 2000	4	weapon		il_spice_250_1000
 f_16xl	countermeasures_launcher_chaff	Countermeasures Launcher Chaff	0			
 f_16xl	M60_air_targets	M60 Air Targets	0			
@@ -9055,6 +9125,199 @@ f_2a_adtw	jp_aam4	AAM-4	4	weapon		asm|jp_aam3
 f_2a_adtw	hp_105_jet	Engine	4			cd_98
 f_2a_killstreak	us_500lb_mk82	Mk82	1			
 f_2a_killstreak	us_2000lb_mk84	Mk84	1			
+f_35a	gau_22_air_targets	Gau 22 Air Targets	0			
+f_35a	gau_22_ground_targets	Gau 22 Ground Targets	0			
+f_35a	gau_22_stealth	Gau 22 Stealth	0			
+f_35a	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
+f_35a	new_compressor_jet	Compressor	1			
+f_35a	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+f_35a	gau_22_belt_pack	Gau 22 Belt Pack	1			
+f_35a	us_gbu_laser	LGBU	1	weapon		
+f_35a	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
+f_35a	structure_str	Airframe	2	lth		
+f_35a	gau_22_new_gun	Gau 22 New Gun	2			gau_22_belt_pack
+f_35a	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
+f_35a	us_jdam	JDAM	2	weapon		us_gbu_laser
+f_35a	hydravlic_power	New boosters	2			new_compressor_jet
+f_35a	us_aim_120c	AIM-120C	3	weapon		gau_22_new_gun
+f_35a	new_cover	Cover	3	lth		
+f_35a	us_gbu_53	GBU-53	3	weapon		us_ljdam
+f_35a	us_ljdam	LJDAM	3	weapon		us_jdam
+f_35a	cd_98	Wings repair	3			hydravlic_power
+f_35a	us_agm154c1_jsow	AGM-154C1	4	weapon		us_ljdam
+f_35a	us_aim_120d	AIM-120D	4	weapon		us_aim_120c
+f_35a	us_arm	ARM	4	weapon		us_gbu_53
+f_35a	air_extinguisher	EFS	4	armor		f_4c_g_suit
+f_35a	hp_105_jet	Engine	4			cd_98
+f_35a_finland	gau_22_air_targets	Gau 22 Air Targets	0			
+f_35a_finland	gau_22_ground_targets	Gau 22 Ground Targets	0			
+f_35a_finland	gau_22_stealth	Gau 22 Stealth	0			
+f_35a_finland	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
+f_35a_finland	new_compressor_jet	Compressor	1			
+f_35a_finland	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+f_35a_finland	gau_22_belt_pack	Gau 22 Belt Pack	1			
+f_35a_finland	us_gbu_laser	LGBU	1	weapon		
+f_35a_finland	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
+f_35a_finland	structure_str	Airframe	2	lth		
+f_35a_finland	gau_22_new_gun	Gau 22 New Gun	2			gau_22_belt_pack
+f_35a_finland	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
+f_35a_finland	us_jdam	JDAM	2	weapon		us_gbu_laser
+f_35a_finland	hydravlic_power	New boosters	2			new_compressor_jet
+f_35a_finland	us_aim_120c	AIM-120C	3	weapon		gau_22_new_gun
+f_35a_finland	new_cover	Cover	3	lth		
+f_35a_finland	us_gbu_53	GBU-53	3	weapon		us_ljdam
+f_35a_finland	us_ljdam	LJDAM	3	weapon		us_jdam
+f_35a_finland	cd_98	Wings repair	3			hydravlic_power
+f_35a_finland	us_agm154c1_jsow	AGM-154C1	4	weapon		us_ljdam
+f_35a_finland	us_aim_120d	AIM-120D	4	weapon		us_aim_120c
+f_35a_finland	us_arm	ARM	4	weapon		us_gbu_53
+f_35a_finland	air_extinguisher	EFS	4	armor		f_4c_g_suit
+f_35a_finland	hp_105_jet	Engine	4			cd_98
+f_35a_germany	gau_22_air_targets	Gau 22 Air Targets	0			
+f_35a_germany	gau_22_ground_targets	Gau 22 Ground Targets	0			
+f_35a_germany	gau_22_stealth	Gau 22 Stealth	0			
+f_35a_germany	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
+f_35a_germany	new_compressor_jet	Compressor	1			
+f_35a_germany	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+f_35a_germany	gau_22_belt_pack	Gau 22 Belt Pack	1			
+f_35a_germany	us_gbu_laser	LGBU	1	weapon		
+f_35a_germany	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
+f_35a_germany	structure_str	Airframe	2	lth		
+f_35a_germany	gau_22_new_gun	Gau 22 New Gun	2			gau_22_belt_pack
+f_35a_germany	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
+f_35a_germany	us_jdam	JDAM	2	weapon		us_gbu_laser
+f_35a_germany	hydravlic_power	New boosters	2			new_compressor_jet
+f_35a_germany	us_aim_120c	AIM-120C	3	weapon		gau_22_new_gun
+f_35a_germany	new_cover	Cover	3	lth		
+f_35a_germany	us_gbu_53	GBU-53	3	weapon		us_ljdam
+f_35a_germany	us_ljdam	LJDAM	3	weapon		us_jdam
+f_35a_germany	cd_98	Wings repair	3			hydravlic_power
+f_35a_germany	us_agm154c1_jsow	AGM-154C1	4	weapon		us_ljdam
+f_35a_germany	us_aim_120d	AIM-120D	4	weapon		us_aim_120c
+f_35a_germany	us_arm	ARM	4	weapon		us_gbu_53
+f_35a_germany	air_extinguisher	EFS	4	armor		f_4c_g_suit
+f_35a_germany	hp_105_jet	Engine	4			cd_98
+f_35a_italy	gau_22_air_targets	Gau 22 Air Targets	0			
+f_35a_italy	gau_22_ground_targets	Gau 22 Ground Targets	0			
+f_35a_italy	gau_22_stealth	Gau 22 Stealth	0			
+f_35a_italy	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
+f_35a_italy	new_compressor_jet	Compressor	1			
+f_35a_italy	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+f_35a_italy	gau_22_belt_pack	Gau 22 Belt Pack	1			
+f_35a_italy	us_gbu_laser	LGBU	1	weapon		
+f_35a_italy	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
+f_35a_italy	structure_str	Airframe	2	lth		
+f_35a_italy	gau_22_new_gun	Gau 22 New Gun	2			gau_22_belt_pack
+f_35a_italy	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
+f_35a_italy	us_jdam	JDAM	2	weapon		us_gbu_laser
+f_35a_italy	hydravlic_power	New boosters	2			new_compressor_jet
+f_35a_italy	us_aim_120c	AIM-120C	3	weapon		gau_22_new_gun
+f_35a_italy	new_cover	Cover	3	lth		
+f_35a_italy	us_gbu_53	GBU-53	3	weapon		us_ljdam
+f_35a_italy	us_ljdam	LJDAM	3	weapon		us_jdam
+f_35a_italy	cd_98	Wings repair	3			hydravlic_power
+f_35a_italy	us_agm154c1_jsow	AGM-154C1	4	weapon		us_ljdam
+f_35a_italy	us_aim_120d	AIM-120D	4	weapon		us_aim_120c
+f_35a_italy	us_arm	ARM	4	weapon		us_gbu_53
+f_35a_italy	air_extinguisher	EFS	4	armor		f_4c_g_suit
+f_35a_italy	hp_105_jet	Engine	4			cd_98
+f_35a_japan	gau_22_air_targets	Gau 22 Air Targets	0			
+f_35a_japan	gau_22_ground_targets	Gau 22 Ground Targets	0			
+f_35a_japan	gau_22_stealth	Gau 22 Stealth	0			
+f_35a_japan	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
+f_35a_japan	new_compressor_jet	Compressor	1			
+f_35a_japan	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+f_35a_japan	gau_22_belt_pack	Gau 22 Belt Pack	1			
+f_35a_japan	us_gbu_laser	LGBU	1	weapon		
+f_35a_japan	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
+f_35a_japan	structure_str	Airframe	2	lth		
+f_35a_japan	gau_22_new_gun	Gau 22 New Gun	2			gau_22_belt_pack
+f_35a_japan	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
+f_35a_japan	us_jdam	JDAM	2	weapon		us_gbu_laser
+f_35a_japan	hydravlic_power	New boosters	2			new_compressor_jet
+f_35a_japan	us_aim_120c	AIM-120C	3	weapon		gau_22_new_gun
+f_35a_japan	new_cover	Cover	3	lth		
+f_35a_japan	us_gbu_53	GBU-53	3	weapon		us_ljdam
+f_35a_japan	us_ljdam	LJDAM	3	weapon		us_jdam
+f_35a_japan	cd_98	Wings repair	3			hydravlic_power
+f_35a_japan	us_agm154c1_jsow	AGM-154C1	4	weapon		us_ljdam
+f_35a_japan	us_aim_120d	AIM-120D	4	weapon		us_aim_120c
+f_35a_japan	us_arm	ARM	4	weapon		us_gbu_53
+f_35a_japan	air_extinguisher	EFS	4	armor		f_4c_g_suit
+f_35a_japan	hp_105_jet	Engine	4			cd_98
+f_35a_netherlands	gau_22_air_targets	Gau 22 Air Targets	0			
+f_35a_netherlands	gau_22_ground_targets	Gau 22 Ground Targets	0			
+f_35a_netherlands	gau_22_stealth	Gau 22 Stealth	0			
+f_35a_netherlands	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
+f_35a_netherlands	new_compressor_jet	Compressor	1			
+f_35a_netherlands	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+f_35a_netherlands	gau_22_belt_pack	Gau 22 Belt Pack	1			
+f_35a_netherlands	us_gbu_laser	LGBU	1	weapon		
+f_35a_netherlands	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
+f_35a_netherlands	structure_str	Airframe	2	lth		
+f_35a_netherlands	gau_22_new_gun	Gau 22 New Gun	2			gau_22_belt_pack
+f_35a_netherlands	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
+f_35a_netherlands	us_jdam	JDAM	2	weapon		us_gbu_laser
+f_35a_netherlands	hydravlic_power	New boosters	2			new_compressor_jet
+f_35a_netherlands	us_aim_120c	AIM-120C	3	weapon		gau_22_new_gun
+f_35a_netherlands	new_cover	Cover	3	lth		
+f_35a_netherlands	us_gbu_53	GBU-53	3	weapon		us_ljdam
+f_35a_netherlands	us_ljdam	LJDAM	3	weapon		us_jdam
+f_35a_netherlands	cd_98	Wings repair	3			hydravlic_power
+f_35a_netherlands	us_agm154c1_jsow	AGM-154C1	4	weapon		us_ljdam
+f_35a_netherlands	us_aim_120d	AIM-120D	4	weapon		us_aim_120c
+f_35a_netherlands	us_arm	ARM	4	weapon		us_gbu_53
+f_35a_netherlands	air_extinguisher	EFS	4	armor		f_4c_g_suit
+f_35a_netherlands	hp_105_jet	Engine	4			cd_98
+f_35a_raaf	gau_22_air_targets	Gau 22 Air Targets	0			
+f_35a_raaf	gau_22_ground_targets	Gau 22 Ground Targets	0			
+f_35a_raaf	gau_22_stealth	Gau 22 Stealth	0			
+f_35a_raaf	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
+f_35a_raaf	new_compressor_jet	Compressor	1			
+f_35a_raaf	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+f_35a_raaf	gau_22_belt_pack	Gau 22 Belt Pack	1			
+f_35a_raaf	us_gbu_laser	LGBU	1	weapon		
+f_35a_raaf	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
+f_35a_raaf	structure_str	Airframe	2	lth		
+f_35a_raaf	gau_22_new_gun	Gau 22 New Gun	2			gau_22_belt_pack
+f_35a_raaf	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
+f_35a_raaf	us_jdam	JDAM	2	weapon		us_gbu_laser
+f_35a_raaf	hydravlic_power	New boosters	2			new_compressor_jet
+f_35a_raaf	us_aim_120c	AIM-120C	3	weapon		gau_22_new_gun
+f_35a_raaf	new_cover	Cover	3	lth		
+f_35a_raaf	us_gbu_53	GBU-53	3	weapon		us_ljdam
+f_35a_raaf	us_ljdam	LJDAM	3	weapon		us_jdam
+f_35a_raaf	cd_98	Wings repair	3			hydravlic_power
+f_35a_raaf	us_agm154c1_jsow	AGM-154C1	4	weapon		us_ljdam
+f_35a_raaf	us_aim_120d	AIM-120D	4	weapon		us_aim_120c
+f_35a_raaf	us_arm	ARM	4	weapon		us_gbu_53
+f_35a_raaf	air_extinguisher	EFS	4	armor		f_4c_g_suit
+f_35a_raaf	hp_105_jet	Engine	4			cd_98
+f_35i_adir	gau_22_air_targets	Gau 22 Air Targets	0			
+f_35i_adir	gau_22_ground_targets	Gau 22 Ground Targets	0			
+f_35i_adir	gau_22_stealth	Gau 22 Stealth	0			
+f_35i_adir	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
+f_35i_adir	new_compressor_jet	Compressor	1			
+f_35i_adir	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+f_35i_adir	gau_22_belt_pack	Gau 22 Belt Pack	1			
+f_35i_adir	us_gbu_laser	LGBU	1	weapon		
+f_35i_adir	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
+f_35i_adir	structure_str	Airframe	2	lth		
+f_35i_adir	gau_22_new_gun	Gau 22 New Gun	2			gau_22_belt_pack
+f_35i_adir	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
+f_35i_adir	us_jdam	JDAM	2	weapon		us_gbu_laser
+f_35i_adir	hydravlic_power	New boosters	2			new_compressor_jet
+f_35i_adir	il_spice_1000_2000	SPICE 1000/2000	2	weapon		us_jdam
+f_35i_adir	us_aim_120c	AIM-120C	3	weapon		gau_22_new_gun
+f_35i_adir	new_cover	Cover	3	lth		
+f_35i_adir	us_gbu_53	GBU-53	3	weapon		il_spice_1000_2000|us_ljdam
+f_35i_adir	us_ljdam	LJDAM	3	weapon		us_jdam
+f_35i_adir	cd_98	Wings repair	3			hydravlic_power
+f_35i_adir	us_agm154c1_jsow	AGM-154C1	4	weapon		us_ljdam
+f_35i_adir	us_aim_120d	AIM-120D	4	weapon		us_aim_120c
+f_35i_adir	us_arm	ARM	4	weapon		us_gbu_53
+f_35i_adir	air_extinguisher	EFS	4	armor		f_4c_g_suit
+f_35i_adir	hp_105_jet	Engine	4			cd_98
 f_47n_25_re_china	50cal_ground_targets	12.7 mm machine gun ammunition belt for ground targets	0			
 f_47n_25_re_china	50cal_stealth	12.7 mm machine gun ammunition belt for stealth attack	0			
 f_47n_25_re_china	50cal_tracers	12.7 mm machine gun ammunition belt with tracer bullets	0			
@@ -9114,6 +9377,34 @@ f_4e_event	f_4c_g_suit	G-suit	3
 f_4e_event	cd_98	Wings repair	3			hydravlic_power
 f_4e_event	new_cover	Cover	4			
 f_4e_event	hp_105_jet	Engine	4			cd_98
+f_4f_kws_lv_wtd61	countermeasures_launcher_chaff	Countermeasures Launcher Chaff	0			
+f_4f_kws_lv_wtd61	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
+f_4f_kws_lv_wtd61	M60_air_targets	M60 Air Targets	0			
+f_4f_kws_lv_wtd61	M60_armor_targets	M60 Armor Targets	0			
+f_4f_kws_lv_wtd61	M60_stealth	M60 Stealth	0			
+f_4f_kws_lv_wtd61	new_compressor_jet	Compressor	1			
+f_4f_kws_lv_wtd61	countermeasures_belt_pack	Flares/Chaff	1	armor	mi-24_EVU	
+f_4f_kws_lv_wtd61	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+f_4f_kws_lv_wtd61	us_2_75_in_ffar_lau_3a	LAU-3/A	1	weapon		
+f_4f_kws_lv_wtd61	M60_belt_pack	M60 Belt Pack	1			
+f_4f_kws_lv_wtd61	us_500lb_mk82	Mk82	1	weapon		
+f_4f_kws_lv_wtd61	us_aim_9l_i	AIM-9L/I	2	weapon		
+f_4f_kws_lv_wtd61	structure_str	Airframe	2	lth		f_4c_CdMin_Fuse
+f_4f_kws_lv_wtd61	f4c_zuni	LAU-10/A	2	weapon		us_2_75_in_ffar_lau_3a
+f_4f_kws_lv_wtd61	us_750lb_m117a1	M117	2	weapon		us_500lb_mk82
+f_4f_kws_lv_wtd61	M60_new_gun	M60 New Gun	2			M60_belt_pack
+f_4f_kws_lv_wtd61	hydravlic_power	New boosters	2			new_compressor_jet
+f_4f_kws_lv_wtd61	us_agm_65d	AGM-65D	3	weapon		f4c_zuni
+f_4f_kws_lv_wtd61	f_4c_g_suit	G-suit	3			countermeasures_belt_pack
+f_4f_kws_lv_wtd61	us_1000lb_mk83	Mk83	3	weapon		us_750lb_m117a1
+f_4f_kws_lv_wtd61	f4c_suu_23a	SUU-23/A. gun pod	3	weapon		M60_new_gun
+f_4f_kws_lv_wtd61	cd_98	Wings repair	3			hydravlic_power
+f_4f_kws_lv_wtd61	us_agm_65g	AGM-65G	4	weapon		us_agm_65d
+f_4f_kws_lv_wtd61	us_aim_120a	AIM-120A	4	weapon		us_aim_9l_i
+f_4f_kws_lv_wtd61	new_cover	Cover	4	lth		structure_str
+f_4f_kws_lv_wtd61	hp_105_jet	Engine	4			cd_98
+f_4f_kws_lv_wtd61	us_3000lb_mk118	Mk118	4	weapon		f4c_suu_23a|us_2000lb_mk84
+f_4f_kws_lv_wtd61	us_2000lb_mk84	Mk84	4	weapon		us_1000lb_mk83
 f_6c_pakistan	NR_30_air_targets	NR 30 Air Targets	0			
 f_6c_pakistan	NR_30_armor_targets	NR 30 Armor Targets	0			
 f_6c_pakistan	new_compressor_jet	Compressor	1	lth		
@@ -9864,8 +10155,8 @@ f-4e_kurnass_2000	cd_98	Wings repair	3			hydravlic_power
 f-4e_kurnass_2000	us_agm_65d	AGM-65D	4	weapon		us_agm_65b
 f-4e_kurnass_2000	us_arm	ARM	4	weapon		f4c_suu_23a
 f-4e_kurnass_2000	new_cover	Cover	4			
-f-4e_kurnass_2000	is_delilah_ir	Delilah	4	weapon		il_python_3|is_delilah
 f-4e_kurnass_2000	is_delilah	Delilah	4	weapon		us_gbu_15v1
+f-4e_kurnass_2000	is_delilah_ir	Delilah IR	4	weapon		il_python_3|is_delilah
 f-4e_kurnass_2000	hp_105_jet	Engine	4			cd_98
 f-4e_kurnass_2000	us_3000lb_mk118	Mk118	4	weapon		us_2000lb_mk84
 f-4ej	countermeasures_launcher_chaff	Countermeasures Launcher Chaff	0			
@@ -9980,7 +10271,7 @@ f-4f_kws_lv	f_4c_CdMin_Fuse	Fuselage repair	1	lth
 f-4f_kws_lv	us_2_75_in_ffar_lau_3a	LAU-3/A	1	weapon		
 f-4f_kws_lv	M60_belt_pack	M60 Belt Pack	1			
 f-4f_kws_lv	us_500lb_mk82	Mk82	1	weapon		
-f-4f_kws_lv	us_aim_9l_i	AIM-9L/I-1	2	weapon		
+f-4f_kws_lv	us_aim_9l_i	AIM-9L/I	2	weapon		
 f-4f_kws_lv	structure_str	Airframe	2	lth		f_4c_CdMin_Fuse
 f-4f_kws_lv	f4c_zuni	LAU-10/A	2	weapon		us_2_75_in_ffar_lau_3a
 f-4f_kws_lv	us_750lb_m117a1	M117	2	weapon		us_500lb_mk82
@@ -10604,8 +10895,8 @@ f-5e_switzerland	us_agm_65b	AGM-65B	3	weapon		f4c_zuni
 f-5e_switzerland	sws_flz_lwf_63_80	Flz Lwf 63/80	3	weapon		us_blu_1
 f-5e_switzerland	us_1000lb_mk83	Mk83	3	weapon		us_750lb_m117
 f-5e_switzerland	cd_98	Wings repair	3			hydravlic_power
-f-5e_switzerland	us_agm_65d	AGM-65D	4	weapon		f4c_zuni
-f-5e_switzerland	us_agm_65g	AGM-65G	4	weapon		us_agm_65d
+f-5e_switzerland	us_agm_65d	AGM-65D	4	weapon		us_agm_65b
+f-5e_switzerland	us_agm_65g	AGM-65G	4	weapon		us_agm_65d|t_160_new_gun
 f-5e_switzerland	new_cover	Cover	4	lth		
 f-5e_switzerland	hp_105_jet	Engine	4			cd_98
 f-5e_switzerland	sws_flz_lwf_63_90	Flz Lwf 63/90	4	weapon		sws_flz_lwf_63_80
@@ -11675,7 +11966,7 @@ fa_18a_hug_2_raaf	us_apkws	APKWS II	3	weapon		us_gbu_laser
 fa_18a_hug_2_raaf	new_cover	Cover	3	lth		
 fa_18a_hug_2_raaf	f_4c_g_suit	G-suit	3	armor		swd_ltc_bol
 fa_18a_hug_2_raaf	cd_98	Wings repair	3			hydravlic_power
-fa_18a_hug_2_raaf	us_agm154_jsow	AGM-154	4	weapon		us_agm_84d
+fa_18a_hug_2_raaf	us_agm154c1_jsow	AGM-154C1	4	weapon		us_agm_84d
 fa_18a_hug_2_raaf	us_agm_65e	AGM-65E	4	weapon		us_apkws
 fa_18a_hug_2_raaf	us_aim_120b_c	AIM-120B/C	4	weapon		us_aim_9m
 fa_18a_hug_2_raaf	us_arm	ARM	4	weapon		us_agm_65f
@@ -11771,7 +12062,7 @@ fa_18c_late	us_apkws	APKWS II	3	weapon		us_gbu_laser
 fa_18c_late	us_arm	ARM	3	weapon		countermeasures_belt_pack
 fa_18c_late	new_cover	Cover	3	lth		
 fa_18c_late	cd_98	Wings repair	3			f_4c_g_suit
-fa_18c_late	us_agm154_jsow	AGM-154	4	weapon		us_agm_62_2_erdl
+fa_18c_late	us_agm154c1_jsow	AGM-154C1	4	weapon		us_agm_62_2_erdl
 fa_18c_late	us_agm_65e	AGM-65E	4	weapon		us_apkws
 fa_18c_late	us_agm_84d	AGM-84	4	weapon		us_arm
 fa_18c_late	us_aim_120b_c	AIM-120B/C	4	weapon		us_aim_9m
@@ -11830,7 +12121,7 @@ fa_18c_mlu_2_finland	new_cover	Cover	3	lth
 fa_18c_mlu_2_finland	f_4c_g_suit	G-suit	3	armor		swd_ltc_bol
 fa_18c_mlu_2_finland	us_jdam	JDAM	3	weapon		us_ljdam
 fa_18c_mlu_2_finland	cd_98	Wings repair	3			hydravlic_power
-fa_18c_mlu_2_finland	us_agm154_jsow	AGM-154	4	weapon		us_jdam
+fa_18c_mlu_2_finland	us_agm154c1_jsow	AGM-154C1	4	weapon		us_jdam
 fa_18c_mlu_2_finland	us_agm_84d	AGM-84	4	weapon		us_arm
 fa_18c_mlu_2_finland	us_aim_120b_c	AIM-120B/C	4	weapon		us_aim_9m
 fa_18c_mlu_2_finland	air_extinguisher	EFS	4	armor		f_4c_g_suit
@@ -11880,7 +12171,7 @@ fa_18d_late	us_aim_9m	AIM-9M	3	weapon		us_aim_7p
 fa_18d_late	us_apkws	APKWS II	3	weapon		us_gbu_laser
 fa_18d_late	new_cover	Cover	3	lth		
 fa_18d_late	cd_98	Wings repair	3			f_4c_g_suit
-fa_18d_late	us_agm154_jsow	AGM-154	4	weapon		us_agm_62_2_erdl
+fa_18d_late	us_agm154c1_jsow	AGM-154C1	4	weapon		us_agm_62_2_erdl
 fa_18d_late	us_agm_65e	AGM-65E	4	weapon		us_apkws
 fa_18d_late	us_aim_120b	AIM-120B	4	weapon		us_aim_9m
 fa_18d_late	us_arm	ARM	4	weapon		asm
@@ -11927,6 +12218,8 @@ fa_18e_block_2	countermeasures_belt_pack	Flares/Chaff	1	weapon	countermeasures
 fa_18e_block_2	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
 fa_18e_block_2	us_jdam	JDAM	1	weapon		
 fa_18e_block_2	M60_belt_pack	M60 Belt Pack	1			
+fa_18e_block_2	us_agm_84d	AGM-84	2	weapon		countermeasures_belt_pack
+fa_18e_block_2	us_aim_120c	AIM-120C	2	weapon		us_aim_9m
 fa_18e_block_2	structure_str	Airframe	2	lth		
 fa_18e_block_2	f_4c_g_suit	G-suit	2	armor		new_compressor_jet
 fa_18e_block_2	us_gbu_laser	LGBU	2	weapon		us_an_asq_228_pod
@@ -11935,13 +12228,12 @@ fa_18e_block_2	M60_new_gun	M60 New Gun	2			M60_belt_pack
 fa_18e_block_2	us_agm_62_2_erdl	AGM-62 ER/DL	3	weapon		us_jdam
 fa_18e_block_2	us_agm_65e	AGM-65E	3	weapon		us_gbu_laser
 fa_18e_block_2	us_agm_65f	AGM-65F	3	weapon		M60_new_gun
-fa_18e_block_2	us_aim_120c	AIM-120C	3	weapon		us_aim_9m
-fa_18e_block_2	us_arm	ARM	3	weapon		countermeasures_belt_pack
+fa_18e_block_2	us_aim_120d	AIM-120D	3	weapon		us_aim_120c
 fa_18e_block_2	new_cover	Cover	3	lth		
 fa_18e_block_2	cd_98	Wings repair	3			f_4c_g_suit
-fa_18e_block_2	us_agm154_jsow	AGM-154	4	weapon		us_agm_62_2_erdl
-fa_18e_block_2	us_agm_84d	AGM-84	4	weapon		us_arm
-fa_18e_block_2	us_aim_120d	AIM-120D	4	weapon		us_aim_120c
+fa_18e_block_2	us_agm154c1_jsow	AGM-154C1	4	weapon		us_agm_62_2_erdl
+fa_18e_block_2	us_aim_9x_block_2	AIM-9X-2	4	weapon		us_aim_120d
+fa_18e_block_2	us_arm	ARM	4	weapon		us_agm_84d
 fa_18e_block_2	air_extinguisher	EFS	4	lth		new_cover
 fa_18e_block_2	hp_105_jet	Engine	4			cd_98
 fa_18e_block_2	us_gbu_53	GBU-53	4	weapon		us_agm_65e
@@ -11957,6 +12249,8 @@ fa_18f_block_2_raaf	countermeasures_belt_pack	Flares/Chaff	1	weapon	countermeasu
 fa_18f_block_2_raaf	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
 fa_18f_block_2_raaf	us_jdam	JDAM	1	weapon		
 fa_18f_block_2_raaf	M60_belt_pack	M60 Belt Pack	1			
+fa_18f_block_2_raaf	us_agm_84d	AGM-84	2	weapon		countermeasures_belt_pack
+fa_18f_block_2_raaf	us_aim_120c	AIM-120C	2	weapon		us_aim_9m
 fa_18f_block_2_raaf	structure_str	Airframe	2	lth		
 fa_18f_block_2_raaf	f_4c_g_suit	G-suit	2	armor		new_compressor_jet
 fa_18f_block_2_raaf	us_gbu_laser	LGBU	2	weapon		us_an_asq_228_pod
@@ -11965,13 +12259,12 @@ fa_18f_block_2_raaf	M60_new_gun	M60 New Gun	2			M60_belt_pack
 fa_18f_block_2_raaf	us_agm_62_2_erdl	AGM-62 ER/DL	3	weapon		us_jdam
 fa_18f_block_2_raaf	us_agm_65e	AGM-65E	3	weapon		us_gbu_laser
 fa_18f_block_2_raaf	us_agm_65f	AGM-65F	3	weapon		M60_new_gun
-fa_18f_block_2_raaf	us_aim_120c	AIM-120C	3	weapon		us_aim_9m
-fa_18f_block_2_raaf	us_arm	ARM	3	weapon		countermeasures_belt_pack
+fa_18f_block_2_raaf	us_aim_120d	AIM-120D	3	weapon		us_aim_120c
 fa_18f_block_2_raaf	new_cover	Cover	3	lth		
 fa_18f_block_2_raaf	cd_98	Wings repair	3			f_4c_g_suit
-fa_18f_block_2_raaf	us_agm154_jsow	AGM-154	4	weapon		us_agm_62_2_erdl
-fa_18f_block_2_raaf	us_agm_84d	AGM-84	4	weapon		us_arm
-fa_18f_block_2_raaf	us_aim_120d	AIM-120D	4	weapon		us_aim_120c
+fa_18f_block_2_raaf	us_agm154c1_jsow	AGM-154C1	4	weapon		us_agm_62_2_erdl
+fa_18f_block_2_raaf	us_aim_9x_block_2	AIM-9X-2	4	weapon		us_aim_120d
+fa_18f_block_2_raaf	us_arm	ARM	4	weapon		us_agm_84d
 fa_18f_block_2_raaf	air_extinguisher	EFS	4	lth		new_cover
 fa_18f_block_2_raaf	hp_105_jet	Engine	4			cd_98
 fa_18f_block_2_raaf	us_gbu_53	GBU-53	4	weapon		us_agm_65e
@@ -12327,6 +12620,7 @@ fiat_g91_y	us_1000lb_m83	M83	3	weapon		us_500lb_m82_2
 fiat_g91_y	nord_as_20	Nord AS.20	3	weapon		nord_aa_20
 fiat_g91_y	cd_98	Wings repair	3	lth		structure_str
 fiat_g91_y	new_cover	Cover	4	lth		cd_98
+fiat_g91_y	air_extinguisher	EFS	4	armor		g_suit
 fiat_g91_y	hp_105_jet	Engine	4	lth		hydravlic_power
 fiat_g91_y	us_1000lb_m83_2	M83-2	4	weapon		us_1000lb_m83
 fiat_g91_y	nord_as_30	Nord AS.30	4	weapon		nord_as_20
@@ -12349,6 +12643,7 @@ fiat_g91_ys	us_1000lb_m83	M83	3	weapon		us_500lb_m82_2
 fiat_g91_ys	cd_98	Wings repair	3	lth		structure_str
 fiat_g91_ys	us_aim_9b	AIM-9B	4	weapon		f4c_zuni
 fiat_g91_ys	new_cover	Cover	4	lth		cd_98
+fiat_g91_ys	air_extinguisher	EFS	4	armor		g_suit
 fiat_g91_ys	hp_105_jet	Engine	4	lth		hydravlic_power
 fiat_g91_ys	us_1000lb_m83_2	M83-2	4	weapon		us_1000lb_m83
 firebrand_tf4	hispano_ground_targets	20 mm cannon ammunition belt for ground targets	0			
@@ -14193,6 +14488,24 @@ fr_vbci	laser_rangefinder_lws	LWS/LR	4
 fr_vbci	night_vision_system	NVD	4			
 fr_vbci	new_tank_transmission	Transmission	4			
 fr_vbci	tank_smoke_screen_system_mod	Smoke grenade	5	protection		
+fr_vbci_philoctetes	tank_support_ucav	Scout UAV	0			
+fr_vbci_philoctetes	40mm_ctc_ahead_ammo_pack	40 mm Ctc Ahead Ammo Pack	1			
+fr_vbci_philoctetes	40mm_ctc_he_ab_ammo_pack	40 mm Ctc He Ab Ammo Pack	1			
+fr_vbci_philoctetes	new_tank_horizontal_aiming	Horizontal Drive	1			
+fr_vbci_philoctetes	tank_tool_kit	Improved Parts	1			
+fr_vbci_philoctetes	tank_new_gun	Adjustment of Fire	2			
+fr_vbci_philoctetes	new_tank_brakes	Brake System	2			
+fr_vbci_philoctetes	manual_extinguisher	Improved FPE	2			
+fr_vbci_philoctetes	modern_tank_laser_rangefinder	Laser rangefinder	2			
+fr_vbci_philoctetes	tank_medical_kit	Crew Replenishment	3			
+fr_vbci_philoctetes	new_tank_vertical_aiming	Elevation Mechanism	3			
+fr_vbci_philoctetes	new_tank_filter	Filters	3			
+fr_vbci_philoctetes	art_support	Artillery Support	4			
+fr_vbci_philoctetes	new_tank_engine	Engine	4			
+fr_vbci_philoctetes	improved_optics	Improved optics	4			
+fr_vbci_philoctetes	night_vision_system	NVD	4			
+fr_vbci_philoctetes	new_tank_transmission	Transmission	4			
+fr_vbci_philoctetes	tank_smoke_screen_system_mod	Smoke grenade	5	protection		
 fr_vbci2_mct30	tank_support_ucav	Scout UAV	0			
 fr_vbci2_mct30	30mm_173_APDS_FS_ammo_pack	30 mm 173 APFSDS Ammo Pack	1			
 fr_vbci2_mct30	30mm_173_HEI_ammo_pack	30 mm 173 HEI Ammo Pack	1			
@@ -14416,11 +14729,11 @@ fw-190a-1	mgff_universal	Omni-purpose ammunition belt for 20 mm cannon	0
 fw-190a-1	mg_universal	Omni-purpose ammunition belt for 7.92 mm machine gun	0			
 fw-190a-1	new_radiator	Radiator	0			
 fw-190a-1	cd_98	Wings repair	0			
-fw-190a-4	mgff_air_targets	20 mm cannon ammunition belt for air targets	0			
 fw-190a-4	mg151_air_targets	20 mm cannon ammunition belt for air targets	0			
+fw-190a-4	mgff_air_targets	20 mm cannon ammunition belt for air targets	0			
 fw-190a-4	mg151_armor_targets	20 mm cannon ammunition belt for armored targets	0			
-fw-190a-4	mg151_stealth	20 mm cannon ammunition belt for stealth attack	0			
 fw-190a-4	mgff_stealth	20 mm cannon ammunition belt for stealth attack	0			
+fw-190a-4	mg151_stealth	20 mm cannon ammunition belt for stealth attack	0			
 fw-190a-4	mg_stealth	7.92 mm machine gun ammunition belt for stealth attack	0			
 fw-190a-4	mg_all_tracers	7.92 mm machine gun ammunition belt with tracer bullets	0			
 fw-190a-4	structure_str	Airframe	0			
@@ -14437,8 +14750,8 @@ fw-190a-4	mg17_new_gun	Mg17 New Gun	0			mg_belt_pack
 fw-190a-4	mgff_all_tracers	Mgff All Tracers	0			
 fw-190a-4	mgff_belt_pack	Mgff Belt Pack	0			
 fw-190a-4	mgffm_new_gun	Mgffm New Gun	0			mgff_belt_pack
-fw-190a-4	mg151_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
 fw-190a-4	mgff_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
+fw-190a-4	mg151_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
 fw-190a-4	mg_universal	Omni-purpose ammunition belt for 7.92 mm machine gun	0			
 fw-190a-4	new_radiator	Radiator	0			
 fw-190a-4	cd_98	Wings repair	0			
@@ -14463,11 +14776,11 @@ fw-190a-5	mg_universal	Omni-purpose ammunition belt for 7.92 mm machine gun	0
 fw-190a-5	new_radiator	Radiator	0			
 fw-190a-5	cd_98	Wings repair	0			
 fw-190a-5	Fw-190A-5_R1	R1 modification	2	weapon		
-fw-190a-5_cannons	mgff_air_targets	20 mm cannon ammunition belt for air targets	0			
 fw-190a-5_cannons	mg151_air_targets	20 mm cannon ammunition belt for air targets	0			
+fw-190a-5_cannons	mgff_air_targets	20 mm cannon ammunition belt for air targets	0			
 fw-190a-5_cannons	mg151_armor_targets	20 mm cannon ammunition belt for armored targets	0			
-fw-190a-5_cannons	mg151_stealth	20 mm cannon ammunition belt for stealth attack	0			
 fw-190a-5_cannons	mgff_stealth	20 mm cannon ammunition belt for stealth attack	0			
+fw-190a-5_cannons	mg151_stealth	20 mm cannon ammunition belt for stealth attack	0			
 fw-190a-5_cannons	mg_stealth	7.92 mm machine gun ammunition belt for stealth attack	0			
 fw-190a-5_cannons	mg_all_tracers	7.92 mm machine gun ammunition belt with tracer bullets	0			
 fw-190a-5_cannons	structure_str	Airframe	0			
@@ -14484,8 +14797,8 @@ fw-190a-5_cannons	mg17_new_gun	Mg17 New Gun	0			mg_belt_pack
 fw-190a-5_cannons	mgff_all_tracers	Mgff All Tracers	0			
 fw-190a-5_cannons	mgff_belt_pack	Mgff Belt Pack	0			
 fw-190a-5_cannons	mgffm_new_gun	Mgffm New Gun	0			mgff_belt_pack
-fw-190a-5_cannons	mgff_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
 fw-190a-5_cannons	mg151_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
+fw-190a-5_cannons	mgff_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
 fw-190a-5_cannons	mg_universal	Omni-purpose ammunition belt for 7.92 mm machine gun	0			
 fw-190a-5_cannons	new_radiator	Radiator	0			
 fw-190a-5_cannons	cd_98	Wings repair	0			
@@ -14511,17 +14824,17 @@ fw-190a-5_cannons_tutorial	mg17_new_gun	Mg17 New Gun	0			mg_belt_pack
 fw-190a-5_cannons_tutorial	mgff_all_tracers	Mgff All Tracers	0			
 fw-190a-5_cannons_tutorial	mgff_belt_pack	Mgff Belt Pack	0			
 fw-190a-5_cannons_tutorial	mgffm_new_gun	Mgffm New Gun	0			mgff_belt_pack
-fw-190a-5_cannons_tutorial	mg151_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
 fw-190a-5_cannons_tutorial	mgff_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
+fw-190a-5_cannons_tutorial	mg151_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
 fw-190a-5_cannons_tutorial	mg_universal	Omni-purpose ammunition belt for 7.92 mm machine gun	0			
 fw-190a-5_cannons_tutorial	new_radiator	Radiator	0			
 fw-190a-5_cannons_tutorial	cd_98	Wings repair	0			
 fw-190a-5_cannons_tutorial	Fw-190A-5_R6	R6 modification	2	weapon		
-fw-190a-5_japan	mgff_air_targets	20 mm cannon ammunition belt for air targets	0			
 fw-190a-5_japan	mg151_air_targets	20 mm cannon ammunition belt for air targets	0			
+fw-190a-5_japan	mgff_air_targets	20 mm cannon ammunition belt for air targets	0			
 fw-190a-5_japan	mg151_armor_targets	20 mm cannon ammunition belt for armored targets	0			
-fw-190a-5_japan	mg151_stealth	20 mm cannon ammunition belt for stealth attack	0			
 fw-190a-5_japan	mgff_stealth	20 mm cannon ammunition belt for stealth attack	0			
+fw-190a-5_japan	mg151_stealth	20 mm cannon ammunition belt for stealth attack	0			
 fw-190a-5_japan	mg_stealth	7.92 mm machine gun ammunition belt for stealth attack	0			
 fw-190a-5_japan	mg_all_tracers	7.92 mm machine gun ammunition belt with tracer bullets	0			
 fw-190a-5_japan	structure_str	Airframe	0			
@@ -15638,6 +15951,23 @@ germ_le_kpz_m41	art_support	Artillery Support	4
 germ_le_kpz_m41	new_tank_engine	Engine	4			
 germ_le_kpz_m41	new_tank_transmission	Transmission	4			
 germ_le_kpz_m41	tank_smoke_screen_system_mod	Smoke grenade	5	protection		
+germ_leopard_1a3	105mm_usa_HEAT_FS_ammo_pack	105 mm Usa HEAT-FS Ammo Pack	1			
+germ_leopard_1a3	105mm_usa_HESH_ammo_pack	105 mm Usa HESH Ammo Pack	1			
+germ_leopard_1a3	new_tank_horizontal_aiming	Horizontal Drive	1			
+germ_leopard_1a3	tank_tool_kit	Improved Parts	1			
+germ_leopard_1a3	new_tank_tracks	Tracks	1			
+germ_leopard_1a3	tank_new_gun	Adjustment of Fire	2			
+germ_leopard_1a3	new_tank_brakes	Brake System	2			
+germ_leopard_1a3	manual_extinguisher	Improved FPE	2			
+germ_leopard_1a3	new_tank_suspension	Suspension	2			
+germ_leopard_1a3	tank_medical_kit	Crew Replenishment	3			
+germ_leopard_1a3	new_tank_vertical_aiming	Elevation Mechanism	3			
+germ_leopard_1a3	new_tank_filter	Filters	3			
+germ_leopard_1a3	art_support	Artillery Support	4			
+germ_leopard_1a3	new_tank_engine	Engine	4			
+germ_leopard_1a3	tank_rangefinder	Rangefinder	4			
+germ_leopard_1a3	new_tank_transmission	Transmission	4			
+germ_leopard_1a3	tank_smoke_screen_system_mod	Smoke grenade	5	protection		
 germ_leopard_1a5	105mm_DM33_APDS_FS_ammo_pack	105 mm DM33 APFSDS Ammo Pack	1			
 germ_leopard_1a5	105mm_NATO_APDS_FS_ammo_pack	105 mm NATO APFSDS Ammo Pack	1			
 germ_leopard_1a5	new_tank_horizontal_aiming	Horizontal Drive	1			
@@ -19059,8 +19389,8 @@ he_219a_7	mg151_armor_targets	20 mm cannon ammunition belt for armored targets	0
 he_219a_7	mg151_stealth	20 mm cannon ammunition belt for stealth attack	0			
 he_219a_7	mk_103_antibomber	30 mm cannon ammunition belt for air targets	0			
 he_219a_7	mk_108_fighter_night	30 mm cannon ammunition belt for night fighters	0			
-he_219a_7	mk_108_fighter_stealth	30 mm cannon ammunition belt for stealth attack	0			
 he_219a_7	mk_103_stealth	30 mm cannon ammunition belt for stealth attack	0			
+he_219a_7	mk_108_fighter_stealth	30 mm cannon ammunition belt for stealth attack	0			
 he_219a_7	mk_103_antitank	30 mm cannon anti-tank ammunition belt	0			
 he_219a_7	structure_str	Airframe	0			
 he_219a_7	new_compressor	Compressor	0			
@@ -20575,8 +20905,8 @@ il_2_m82	ro_132_mod	RO-132	4	weapon		der_21
 il_2_m82	shkas_new_gun	Shkas New Gun	4			shkas_belt_pack
 il_28	nr23_turret_heit	23 mm cannon ammunition belt for air targets	0			
 il_28	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
-il_28	nr23_turret_apit	23 mm cannon ammunition belt for armored targets	0			
 il_28	ns23_armor_targets	23 mm cannon ammunition belt for armored targets	0			
+il_28	nr23_turret_apit	23 mm cannon ammunition belt for armored targets	0			
 il_28	ns23_stealth	23 mm cannon ammunition belt for stealth attack	0			
 il_28	new_compressor_jet	Compressor	1	lth		
 il_28	CdMin_Fuse	Fuselage repair	1	lth		
@@ -20591,8 +20921,8 @@ il_28	bd-4_bc	BD-4	4	weapon		kd-3_bc
 il_28	new_cover	Cover	4	lth		cd_98
 il_28	air_extinguisher	EFS	4	armor		
 il_28	nr23_turret_new_gun	Nr23 Turret New Gun	4			nr23_turret_belt_pack
-il_28_china	nr23_turret_heit	23 mm cannon ammunition belt for air targets	0			
 il_28_china	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
+il_28_china	nr23_turret_heit	23 mm cannon ammunition belt for air targets	0			
 il_28_china	nr23_turret_apit	23 mm cannon ammunition belt for armored targets	0			
 il_28_china	ns23_armor_targets	23 mm cannon ammunition belt for armored targets	0			
 il_28_china	ns23_stealth	23 mm cannon ammunition belt for stealth attack	0			
@@ -20609,10 +20939,10 @@ il_28_china	bd-4_bc	BD-4	4	weapon		kd-3_bc
 il_28_china	new_cover	Cover	4	lth		cd_98
 il_28_china	air_extinguisher	EFS	4	armor		
 il_28_china	nr23_turret_new_gun	Nr23 Turret New Gun	4			nr23_turret_belt_pack
-il_28_china_killstreak	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
 il_28_china_killstreak	nr23_turret_heit	23 mm cannon ammunition belt for air targets	0			
-il_28_china_killstreak	ns23_armor_targets	23 mm cannon ammunition belt for armored targets	0			
+il_28_china_killstreak	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
 il_28_china_killstreak	nr23_turret_apit	23 mm cannon ammunition belt for armored targets	0			
+il_28_china_killstreak	ns23_armor_targets	23 mm cannon ammunition belt for armored targets	0			
 il_28_china_killstreak	ns23_stealth	23 mm cannon ammunition belt for stealth attack	0			
 il_28_china_killstreak	new_compressor_jet	Compressor	1	lth		
 il_28_china_killstreak	CdMin_Fuse	Fuselage repair	1	lth		
@@ -20645,8 +20975,8 @@ il_28_german	bd-4_bc	BD-4	4	weapon		kd-3_bc
 il_28_german	new_cover	Cover	4	lth		cd_98
 il_28_german	air_extinguisher	EFS	4	armor		
 il_28_german	nr23_turret_new_gun	Nr23 Turret New Gun	4			nr23_turret_belt_pack
-il_28_hungary	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
 il_28_hungary	nr23_turret_heit	23 mm cannon ammunition belt for air targets	0			
+il_28_hungary	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
 il_28_hungary	ns23_armor_targets	23 mm cannon ammunition belt for armored targets	0			
 il_28_hungary	nr23_turret_apit	23 mm cannon ammunition belt for armored targets	0			
 il_28_hungary	ns23_stealth	23 mm cannon ammunition belt for stealth attack	0			
@@ -20665,8 +20995,8 @@ il_28_hungary	air_extinguisher	EFS	4	armor
 il_28_hungary	nr23_turret_new_gun	Nr23 Turret New Gun	4			nr23_turret_belt_pack
 il_28_killstreak	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
 il_28_killstreak	nr23_turret_heit	23 mm cannon ammunition belt for air targets	0			
-il_28_killstreak	nr23_turret_apit	23 mm cannon ammunition belt for armored targets	0			
 il_28_killstreak	ns23_armor_targets	23 mm cannon ammunition belt for armored targets	0			
+il_28_killstreak	nr23_turret_apit	23 mm cannon ammunition belt for armored targets	0			
 il_28_killstreak	ns23_stealth	23 mm cannon ammunition belt for stealth attack	0			
 il_28_killstreak	new_compressor_jet	Compressor	1	lth		
 il_28_killstreak	CdMin_Fuse	Fuselage repair	1	lth		
@@ -22214,6 +22544,25 @@ it_c1_ariete_certezza	night_vision_system	NVD	4
 it_c1_ariete_certezza	new_tank_transmission	Transmission	4			
 it_c1_ariete_certezza	camouflage_net_certezza	War kit	4		certezza_armour	
 it_c1_ariete_certezza	certezza_protection_improvement	Net+War kit	5		certezza_armour	
+it_c1_ariete_hitfact_mk2	tank_support_ucav	Scout UAV	0			
+it_c1_ariete_hitfact_mk2	120mm_DM53_APDS_FS_ammo_pack	120 mm DM53 APFSDS Ammo Pack	1			
+it_c1_ariete_hitfact_mk2	new_tank_horizontal_aiming	Horizontal Drive	1			
+it_c1_ariete_hitfact_mk2	tank_tool_kit	Improved Parts	1			
+it_c1_ariete_hitfact_mk2	new_tank_tracks	Tracks	1			
+it_c1_ariete_hitfact_mk2	tank_new_gun	Adjustment of Fire	2			
+it_c1_ariete_hitfact_mk2	new_tank_brakes	Brake System	2			
+it_c1_ariete_hitfact_mk2	manual_extinguisher	Improved FPE	2			
+it_c1_ariete_hitfact_mk2	new_tank_suspension	Suspension	2			
+it_c1_ariete_hitfact_mk2	tank_medical_kit	Crew Replenishment	3			
+it_c1_ariete_hitfact_mk2	new_tank_vertical_aiming	Elevation Mechanism	3			
+it_c1_ariete_hitfact_mk2	new_tank_filter	Filters	3			
+it_c1_ariete_hitfact_mk2	art_support	Artillery Support	4			
+it_c1_ariete_hitfact_mk2	new_tank_engine	Engine	4			
+it_c1_ariete_hitfact_mk2	improved_optics	Improved optics	4			
+it_c1_ariete_hitfact_mk2	night_vision_system	NVD	4			
+it_c1_ariete_hitfact_mk2	new_tank_transmission	Transmission	4			
+it_c1_ariete_hitfact_mk2	laser_rangefinder_lws	LWS/LR	5			
+it_c1_ariete_hitfact_mk2	tank_smoke_screen_system_mod	Smoke grenade	5	protection		
 it_c1_ariete_preserie	120mm_DM_APDS_FS_ammo_pack	120 mm DM APFSDS Ammo Pack	1			
 it_c1_ariete_preserie	120mm_NATO_APDS_FS_ammo_pack	120 mm NATO APFSDS Ammo Pack	1			
 it_c1_ariete_preserie	new_tank_horizontal_aiming	Horizontal Drive	1			
@@ -23652,22 +24001,24 @@ j_10c	ns23_belt_pack	Ns23 Belt Pack	1
 j_10c	cn_pl8b	PL-8B	1	weapon		
 j_10c	cn_yings_3a	YINGS-III	1	weapon		
 j_10c	structure_str	Airframe	2	lth		
+j_10c	su_25_x29te	Kh-29TE	2	weapon		asm
 j_10c	cn_gb_laser_bomb	LGB	2	weapon		cn_yings_3a
 j_10c	hydravlic_power	New boosters	2			new_compressor_jet
 j_10c	ns23_new_gun	Ns23 New Gun	2			ns23_belt_pack
+j_10c	cn_pl12	PL-12	2	weapon		cn_pl8b
 j_10c	new_cover	Cover	3	lth		
 j_10c	f_4c_g_suit	G-suit	3	armor		
-j_10c	ch_kd_88	KD-88 TV	3	weapon		asm
+j_10c	ch_kd_88	KD-88 TV	3	weapon		su_25_x29te
 j_10c	cn_glide_bomb	LS-6	3	weapon		cn_gb_laser_bomb
 j_10c	cn_ls_6_250_ir	LS-6(IR) 250	3	weapon		ns23_new_gun
-j_10c	cn_pl12	PL-12	3	weapon		cn_pl8b
+j_10c	cn_pl12a	PL-12A	3	weapon		cn_pl12
 j_10c	cd_98	Wings repair	3			hydravlic_power
 j_10c	su_arm	ARM	4	weapon		cn_ls_6_250_ir
 j_10c	air_extinguisher	EFS	4	armor		f_4c_g_suit
 j_10c	hp_105_jet	Engine	4			cd_98
 j_10c	cn_sns_bomb	GNSS	4	weapon		cn_glide_bomb
 j_10c	ch_kd_88a	KD-88 IR	4	weapon		ch_kd_88
-j_10c	cn_pl12a	PL-12A	4	weapon		cn_pl12
+j_10c	cn_pl10	PL-10	4	weapon		cn_pl12a
 j_11	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
 j_11	GSh_301_air_targets	Gsh 301 Air Targets	0			
 j_11	GSh_301_ground_targets	Gsh 301 Ground Targets	0			
@@ -23749,6 +24100,29 @@ j_11b	su_arm	ARM	4	weapon		cn_glide_bomb
 j_11b	air_extinguisher	EFS	4	armor		f_4c_g_suit
 j_11b	hp_105_jet	Engine	4			cd_98
 j_11b	su_25_x29te	Kh-29TE	4	weapon		cn_ls_laser
+j_15	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
+j_15	GSh_301_air_targets	Gsh 301 Air Targets	0			
+j_15	GSh_301_ground_targets	Gsh 301 Ground Targets	0			
+j_15	GSh_301_stealth	Gsh 301 Stealth	0			
+j_15	GSh_301_universal	Gsh 301 Universal	0			
+j_15	asm	ASM	1	weapon		
+j_15	new_compressor_jet	Compressor	1			
+j_15	countermeasures_belt_pack	Flares/Chaff	1	armor	mi-24_EVU	
+j_15	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+j_15	GSh_301_belt_pack	Gsh 301 Belt Pack	1	weapon		
+j_15	cn_pl8b	PL-8B	1	weapon		
+j_15	structure_str	Airframe	2	lth		
+j_15	GSh_301_new_gun	Gsh 301 New Gun	2	weapon		GSh_301_belt_pack
+j_15	f_4c_g_suit	G-suit	2	armor		
+j_15	hydravlic_power	New boosters	2			new_compressor_jet
+j_15	new_cover	Cover	3	lth		
+j_15	cn_pl12	PL-12	3	weapon		cn_pl8b
+j_15	cd_98	Wings repair	3			hydravlic_power
+j_15	su_arm	ARM	4	weapon		GSh_301_new_gun
+j_15	air_extinguisher	EFS	4	armor		f_4c_g_suit
+j_15	hp_105_jet	Engine	4			cd_98
+j_15	ch_kd_88a	KD-88 IR	4	weapon		ch_kd_88
+j_15	ch_kd_88	KD-88 TV	4	weapon		asm
 j_15t	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
 j_15t	GSh_301_air_targets	Gsh 301 Air Targets	0			
 j_15t	GSh_301_ground_targets	Gsh 301 Ground Targets	0			
@@ -23767,17 +24141,18 @@ j_15t	GSh_301_new_gun	Gsh 301 New Gun	2	weapon		GSh_301_belt_pack
 j_15t	f_4c_g_suit	G-suit	2	armor		
 j_15t	cn_gb_laser_bomb	LGB	2	weapon		cn_k_adc03a
 j_15t	hydravlic_power	New boosters	2			new_compressor_jet
+j_15t	cn_pl12	PL-12	2	weapon		cn_pl8b
 j_15t	new_cover	Cover	3	lth		
 j_15t	cn_glide_bomb	LS-6	3	weapon		cn_gb_laser_bomb
 j_15t	cn_glide_bomb_ir	LS-6 IR	3	weapon		cn_sns_bomb
-j_15t	cn_pl12	PL-12	3	weapon		cn_pl8b
+j_15t	cn_pl12a	PL-12A	3	weapon		cn_pl12
 j_15t	cd_98	Wings repair	3			hydravlic_power
 j_15t	su_arm	ARM	4	weapon		GSh_301_new_gun
 j_15t	air_extinguisher	EFS	4	armor		f_4c_g_suit
 j_15t	hp_105_jet	Engine	4			cd_98
 j_15t	ch_kd_88a	KD-88 IR	4	weapon		cn_glide_bomb_ir
 j_15t	ch_kd_88	KD-88 TV	4	weapon		cn_glide_bomb
-j_15t	cn_pl12a	PL-12A	4	weapon		cn_pl12
+j_15t	cn_pl10	PL-10	4	weapon		cn_pl12a
 j_16	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
 j_16	GSh_301_air_targets	Gsh 301 Air Targets	0			
 j_16	GSh_301_ground_targets	Gsh 301 Ground Targets	0			
@@ -23796,18 +24171,19 @@ j_16	GSh_301_new_gun	Gsh 301 New Gun	2	weapon		GSh_301_belt_pack
 j_16	f_4c_g_suit	G-suit	2	armor		
 j_16	cn_gb_laser_bomb	LGB	2	weapon		cn_yings_3a
 j_16	hydravlic_power	New boosters	2			new_compressor_jet
+j_16	cn_pl12	PL-12	2	weapon		cn_pl8b
 j_16	new_cover	Cover	3	lth		
 j_16	ch_kd_88	KD-88 TV	3	weapon		cn_sns_bomb
 j_16	su_25_x29te	Kh-29TE	3	weapon		GSh_301_new_gun
 j_16	cn_glide_bomb	LS-6	3	weapon		cn_gb_laser_bomb
-j_16	cn_pl12	PL-12	3	weapon		cn_pl8b
+j_16	cn_pl12a	PL-12A	3	weapon		cn_pl12
 j_16	cd_98	Wings repair	3			hydravlic_power
 j_16	su_arm	ARM	4	weapon		su_25_x29te
 j_16	air_extinguisher	EFS	4	armor		f_4c_g_suit
 j_16	hp_105_jet	Engine	4			cd_98
 j_16	ch_kd_88a	KD-88 IR	4	weapon		ch_kd_88
 j_16	cn_glide_bomb_ir	LS-6 IR	4	weapon		cn_glide_bomb
-j_16	cn_pl12a	PL-12A	4	weapon		cn_pl12
+j_16	cn_pl10	PL-10	4	weapon		cn_pl12a
 j_22m1a	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
 j_22m1a	ns23_armor_targets	23 mm cannon ammunition belt for armored targets	0			
 j_22m1a	ns23_stealth	23 mm cannon ammunition belt for stealth attack	0			
@@ -23836,6 +24212,25 @@ j_22m1a	hp_105_jet	Engine	4			cd_98
 j_22m1a	rs_grom_b	GROM-B	4	weapon		us_agm_65b
 j_22m1a	kosava_3_tm	KOSAVA 3 TM	4	weapon		il_28sh_s24
 j_22m1a	rs_fab_pgb	PGB	4	weapon		ns23_new_gun
+j_35	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
+j_35	asm	ASM	1	weapon		
+j_35	new_compressor_jet	Compressor	1			
+j_35	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+j_35	cn_sns_bomb	GNSS	1	weapon		
+j_35	MAW_system_heli_false_thermal_targets_large	MAW	1	weapon	countermeasures	
+j_35	structure_str	Airframe	2	lth		
+j_35	f_4c_g_suit	G-suit	2	lth		new_compressor_jet
+j_35	cn_gb_laser_bomb	LGB	2	weapon		asm
+j_35	cn_pl12a	PL-12A	2	weapon		MAW_system_heli_false_thermal_targets_large
+j_35	new_cover	Cover	3	lth		
+j_35	ch_kd_88a	KD-88 IR	3	weapon		cn_sns_bomb
+j_35	cn_glide_bomb	LS-6	3	weapon		cn_gb_laser_bomb
+j_35	cd_98	Wings repair	3			f_4c_g_suit
+j_35	su_arm	ARM	4	weapon		ch_kd_88a
+j_35	air_extinguisher	EFS	4	lth		new_cover
+j_35	hp_105_jet	Engine	4			cd_98
+j_35	cn_glide_bomb_ir	LS-6 IR	4	weapon		cn_glide_bomb
+j_35	cn_pl10	PL-10	4	weapon		cn_pl12a
 j_7_mk2	structure_str	Airframe	0			
 j_7_mk2	new_cover	Cover	0			
 j_7_mk2	CdMin_Fuse	Fuselage repair	0			
@@ -24007,20 +24402,20 @@ j2m2	type99mk2_belt_pack	Type99mk2 Belt Pack	0
 j2m2	type99mk2_new_gun	Type99mk2 New Gun	0			type99mk2_belt_pack
 j2m2	cd_98	Wings repair	0			
 j2m2	air_extinguisher	EFS	3	armor		
-j2m3	type99mk2_ground_targets	20 mm cannon ammunition belt for ground targets	0			
 j2m3	type99mk1_ground_targets	20 mm cannon ammunition belt for ground targets	0			
-j2m3	type99mk1_stealth	20 mm cannon ammunition belt for stealth attack	0			
+j2m3	type99mk2_ground_targets	20 mm cannon ammunition belt for ground targets	0			
 j2m3	type99mk2_stealth	20 mm cannon ammunition belt for stealth attack	0			
-j2m3	type99mk1_all_tracers	20 mm cannon ammunition belt with tracer shells	0			
+j2m3	type99mk1_stealth	20 mm cannon ammunition belt for stealth attack	0			
 j2m3	type99mk2_all_tracers	20 mm cannon ammunition belt with tracer shells	0			
+j2m3	type99mk1_all_tracers	20 mm cannon ammunition belt with tracer shells	0			
 j2m3	structure_str	Airframe	0			
 j2m3	new_compressor	Compressor	0			
 j2m3	new_cover	Cover	0			
 j2m3	hp_105	Engine	0			
 j2m3	new_engine_injection	Engine injection	0			
 j2m3	CdMin_Fuse	Fuselage repair	0			
-j2m3	type99mk1_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
 j2m3	type99mk2_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
+j2m3	type99mk1_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
 j2m3	new_radiator	Radiator	0			
 j2m3	cd_98	Wings repair	0			
 j2m3	jp_rocket_type3_9kg	Type 3 No.1 Mod.28 Mk.1 rockets	1	weapon		
@@ -24032,12 +24427,12 @@ j2m3	jp_rocket_type3_66kg	Type 3 No.6 Mod.27 Mk.1 rockets	3	weapon		jp_rocket_ty
 j2m3	type99mk1_new_gun	Type99mk1 New Gun	3			type99mk1_belt_pack
 j2m3	jp_rocket_type3_84kg	Type 5 No.6 Mod.9 rockets	4	weapon		jp_rocket_type3_66kg
 j2m3	type99mk2_new_gun	Type99mk2 New Gun	4			type99mk2_belt_pack
-j2m4_kai	type99mk2_ground_targets	20 mm cannon ammunition belt for ground targets	0			
 j2m4_kai	type99mk1_ground_targets	20 mm cannon ammunition belt for ground targets	0			
+j2m4_kai	type99mk2_ground_targets	20 mm cannon ammunition belt for ground targets	0			
 j2m4_kai	type99mk1_stealth	20 mm cannon ammunition belt for stealth attack	0			
 j2m4_kai	type99mk2_stealth	20 mm cannon ammunition belt for stealth attack	0			
-j2m4_kai	type99mk2_all_tracers	20 mm cannon ammunition belt with tracer shells	0			
 j2m4_kai	type99mk1_all_tracers	20 mm cannon ammunition belt with tracer shells	0			
+j2m4_kai	type99mk2_all_tracers	20 mm cannon ammunition belt with tracer shells	0			
 j2m4_kai	structure_str	Airframe	0			
 j2m4_kai	new_compressor	Compressor	0			
 j2m4_kai	new_cover	Cover	0			
@@ -24054,8 +24449,8 @@ j2m4_kai	type99mk2_new_gun	Type99mk2 New Gun	3			type99mk2_belt_pack
 j2m4_kai	type99mk1_new_gun	Type99mk1 New Gun	4			type99mk1_belt_pack
 j2m5	type99mk1_ground_targets	20 mm cannon ammunition belt for ground targets	0			
 j2m5	type99mk2_ground_targets	20 mm cannon ammunition belt for ground targets	0			
-j2m5	type99mk1_stealth	20 mm cannon ammunition belt for stealth attack	0			
 j2m5	type99mk2_stealth	20 mm cannon ammunition belt for stealth attack	0			
+j2m5	type99mk1_stealth	20 mm cannon ammunition belt for stealth attack	0			
 j2m5	type99mk1_all_tracers	20 mm cannon ammunition belt with tracer shells	0			
 j2m5	type99mk2_all_tracers	20 mm cannon ammunition belt with tracer shells	0			
 j2m5	structure_str	Airframe	0			
@@ -24064,8 +24459,8 @@ j2m5	new_cover	Cover	0
 j2m5	hp_105	Engine	0			
 j2m5	new_engine_injection	Engine injection	0			
 j2m5	CdMin_Fuse	Fuselage repair	0			
-j2m5	type99mk1_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
 j2m5	type99mk2_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
+j2m5	type99mk1_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
 j2m5	new_radiator	Radiator	0			
 j2m5	cd_98	Wings repair	0			
 j2m5	type99mk1_belt_pack	Type99mk1 Belt Pack	1			
@@ -24544,6 +24939,7 @@ jh_7a2	ns23_belt_pack	Ns23 Belt Pack	1
 jh_7a2	j_7_pl5b	PL-5B	1	weapon		
 jh_7a2	structure_str	Airframe	2	lth		f_4c_CdMin_Fuse
 jh_7a2	cn_ls_laser	GB	2	weapon		cn_k_adc03a
+jh_7a2	ch_gb6a	GB6A	2	weapon		asm
 jh_7a2	f_4c_g_suit	G-suit	2	armor		countermeasures_belt_pack
 jh_7a2	hydravlic_power	New boosters	2			new_compressor_jet
 jh_7a2	ns23_new_gun	Ns23 New Gun	2			ns23_belt_pack
@@ -24867,6 +25263,16 @@ jp_m60a3_tts	night_vision_system	NVD	4
 jp_m60a3_tts	tank_smoke_screen_system_mod	Smoke grenade	4			
 jp_m60a3_tts	new_tank_transmission	Transmission	4			
 jp_m60a3_tts	105mm_NATO_APDS_FS_ammo_pack	105 mm NATO APFSDS Ammo Pack	5			
+jp_mmpm	new_tank_horizontal_aiming	Horizontal Drive	1			
+jp_mmpm	tank_tool_kit	Improved Parts	1			
+jp_mmpm	new_tank_brakes	Brake System	2			
+jp_mmpm	manual_extinguisher	Improved FPE	2			
+jp_mmpm	tank_medical_kit	Crew Replenishment	3			
+jp_mmpm	new_tank_filter	Filters	3			
+jp_mmpm	art_support	Artillery Support	4			
+jp_mmpm	new_tank_engine	Engine	4			
+jp_mmpm	night_vision_system	NVD	4			
+jp_mmpm	new_tank_transmission	Transmission	4			
 jp_navy_120mm_spg	new_tank_horizontal_aiming	Horizontal Drive	1			
 jp_navy_120mm_spg	tank_tool_kit	Improved Parts	1			
 jp_navy_120mm_spg	new_tank_tracks	Tracks	1			
@@ -27313,8 +27719,8 @@ ki-45_hei	ki45_12in_mod30	12 in (mod30)	3	weapon		ki_10in_mod24
 ki-45_hei	ho203_new_gun	Ho203 New Gun	3			ho_203_belt_pack
 ki-45_hei_tei	ho5_ground_targets	20 mm cannon ammunition belt for ground targets	0			
 ki-45_hei_tei	ho1_ground_targets	20 mm cannon ammunition belt for ground targets	0			
-ki-45_hei_tei	ho1_stealth	20 mm cannon ammunition belt for stealth attack	0			
 ki-45_hei_tei	ho5_stealth	20 mm cannon ammunition belt for stealth attack	0			
+ki-45_hei_tei	ho1_stealth	20 mm cannon ammunition belt for stealth attack	0			
 ki-45_hei_tei	ho5_all_tracers	20 mm cannon ammunition belt with AP-T shells	0			
 ki-45_hei_tei	ho1_all_tracers	20 mm cannon ammunition belt with tracer shells	0			
 ki-45_hei_tei	mg_turret_api_apt	7.92 mm machine gun ammunition belt with AP and API-T bullets	0			
@@ -27343,8 +27749,8 @@ ki-45_hei_tei	mg15_turret_new_gun	Mg15 Turret New Gun	3			mg_turret_belt_pack
 ki-45_hei_tei	ho5_new_gun	Ho5 New Gun	4			ho5_belt_pack
 ki-45_hei_tei_china	ho5_ground_targets	20 mm cannon ammunition belt for ground targets	0			
 ki-45_hei_tei_china	ho1_ground_targets	20 mm cannon ammunition belt for ground targets	0			
-ki-45_hei_tei_china	ho1_stealth	20 mm cannon ammunition belt for stealth attack	0			
 ki-45_hei_tei_china	ho5_stealth	20 mm cannon ammunition belt for stealth attack	0			
+ki-45_hei_tei_china	ho1_stealth	20 mm cannon ammunition belt for stealth attack	0			
 ki-45_hei_tei_china	ho5_all_tracers	20 mm cannon ammunition belt with AP-T shells	0			
 ki-45_hei_tei_china	ho1_all_tracers	20 mm cannon ammunition belt with tracer shells	0			
 ki-45_hei_tei_china	mg_turret_api_apt	7.92 mm machine gun ammunition belt with AP and API-T bullets	0			
@@ -27357,8 +27763,8 @@ ki-45_hei_tei_china	new_engine_injection	Engine injection	0
 ki-45_hei_tei_china	CdMin_Fuse	Fuselage repair	0			
 ki-45_hei_tei_china	ho_203_antibomber	Ho 203 Antibomber	0			
 ki-45_hei_tei_china	ho_203_antitank	Ho 203 Antitank	0			
-ki-45_hei_tei_china	ho5_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
 ki-45_hei_tei_china	ho1_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
+ki-45_hei_tei_china	ho5_universal	Omni-purpose ammunition belt for 20 mm cannon	0			
 ki-45_hei_tei_china	new_radiator	Radiator	0			
 ki-45_hei_tei_china	cd_98	Wings repair	0			
 ki-45_hei_tei_china	ho_203_belt_pack	Ho 203 Belt Pack	1			
@@ -29182,8 +29588,8 @@ me-262a1_u1	mg151_armor_targets	20 mm cannon ammunition belt for armored targets
 me-262a1_u1	mg151_stealth	20 mm cannon ammunition belt for stealth attack	0			
 me-262a1_u1	mk_103_antibomber	30 mm cannon ammunition belt for air targets	0			
 me-262a1_u1	mk_108_fighter_night	30 mm cannon ammunition belt for night fighters	0			
-me-262a1_u1	mk_103_stealth	30 mm cannon ammunition belt for stealth attack	0			
 me-262a1_u1	mk_108_fighter_stealth	30 mm cannon ammunition belt for stealth attack	0			
+me-262a1_u1	mk_103_stealth	30 mm cannon ammunition belt for stealth attack	0			
 me-262a1_u1	mk_103_antitank	30 mm cannon anti-tank ammunition belt	0			
 me-262a1_u1	structure_str	Airframe	0			
 me-262a1_u1	new_compressor_jet	Compressor	0			
@@ -30488,10 +30894,11 @@ mig_23mld	mi_24_fab_250	FAB-250	2	weapon		su_17_ofab_100
 mig_23mld	hydravlic_power	New boosters	2			new_compressor_jet
 mig_23mld	ns23_new_gun	Ns23 New Gun	2			ns23_belt_pack
 mig_23mld	mi_24_r_60m	R-60M	2	weapon		mig_19_r13m
+mig_23mld	mig_29_r_73	R-73	2	weapon		countermeasures_belt_pack|mi_24_r_60m
 mig_23mld	mi_24_fab_500	FAB-500	3	weapon		mi_24_fab_250
 mig_23mld	f_4c_g_suit	G-suit	3			
 mig_23mld	mig_23_r_23r	R-23R	3	weapon		mi_24_r_60m
-mig_23mld	mig_23_r_23t	R-23T	3	weapon		countermeasures_belt_pack|mig_23_r_23r
+mig_23mld	mig_23_r_23t	R-23T	3	weapon		mig_29_r_73|mig_23_r_23r
 mig_23mld	il_28sh_s24	S-24	3	weapon		yak_38_b8m1
 mig_23mld	il_28sh_upk23_gunpod	UPK-23-250 gun pod	3	weapon		ns23_new_gun
 mig_23mld	cd_98	Wings repair	3			hydravlic_power
@@ -30649,23 +31056,24 @@ mig_29_9_12_sniper	new_compressor_jet	Compressor	1
 mig_29_9_12_sniper	countermeasures_belt_pack	Flares/Chaff	1	armor	mi-24_EVU	
 mig_29_9_12_sniper	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
 mig_29_9_12_sniper	GSh_301_belt_pack	Gsh 301 Belt Pack	1	weapon		
+mig_29_9_12_sniper	mig_23mf_r_60mk	R-60MK	1	weapon		
 mig_29_9_12_sniper	zb_500	ZB-500	1	weapon		
 mig_29_9_12_sniper	structure_str	Airframe	2	lth		
 mig_29_9_12_sniper	GSh_301_new_gun	Gsh 301 New Gun	2	weapon		GSh_301_belt_pack
 mig_29_9_12_sniper	f_4c_g_suit	G-suit	2	armor		
 mig_29_9_12_sniper	hydravlic_power	New boosters	2			new_compressor_jet
 mig_29_9_12_sniper	su_17_ofab_100	OFAB-100	2	weapon		zb_500
-mig_29_9_12_sniper	mig_23mf_r_60mk	R-60MK	2	weapon		
+mig_29_9_12_sniper	mig_29_r_27er1	R-27ER1	2	weapon		mig_23mf_r_60mk
 mig_29_9_12_sniper	new_cover	Cover	3	lth		
 mig_29_9_12_sniper	su_fab_250_us_mk82	FAB-250/Mk82	3	weapon		su_17_ofab_100
-mig_29_9_12_sniper	mig_29_r_27er1	R-27ER1	3	weapon		mig_23mf_r_60mk
+mig_29_9_12_sniper	mig_29_r_27t1	R-27T1	3	weapon		mig_29_r_27er1
 mig_29_9_12_sniper	il_28sh_s24	S-24	3	weapon		GSh_301_new_gun
 mig_29_9_12_sniper	cd_98	Wings repair	3			hydravlic_power
 mig_29_9_12_sniper	yak_38_b8m1	B-8M1	4	weapon		il_28sh_s24
 mig_29_9_12_sniper	air_extinguisher	EFS	4	armor		f_4c_g_suit
 mig_29_9_12_sniper	hp_105_jet	Engine	4			cd_98
 mig_29_9_12_sniper	su_fab_500_us_mk83	FAB-500/Mk83	4	weapon		su_fab_250_us_mk82
-mig_29_9_12_sniper	mig_29_r_27t1	R-27T1	4	weapon		mig_29_r_27er1
+mig_29_9_12_sniper	mig_29_r_73	R-73	4	weapon		mig_29_r_27t1
 mig_29_9_12b_hungary	countermeasures_launcher_chaff	Countermeasures Launcher Chaff	0			
 mig_29_9_12b_hungary	GSh_301_air_targets	Gsh 301 Air Targets	0			
 mig_29_9_12b_hungary	GSh_301_ground_targets	Gsh 301 Ground Targets	0			
@@ -30747,6 +31155,34 @@ mig_29_9_13	hp_105_jet	Engine	4			cd_98
 mig_29_9_13	mi_24_fab_500	FAB-500	4	weapon		mi_24_fab_250
 mig_29_9_13	mig_29_r_27er	R-27ER	4	weapon		mig_29_r_73
 mig_29_9_13	mig_29_r_27et	R-27ET	4	weapon		mig_29_r_27t
+mig_29k_india	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
+mig_29k_india	GSh_301_air_targets	Gsh 301 Air Targets	0			
+mig_29k_india	GSh_301_ground_targets	Gsh 301 Ground Targets	0			
+mig_29k_india	GSh_301_stealth	Gsh 301 Stealth	0			
+mig_29k_india	GSh_301_universal	Gsh 301 Universal	0			
+mig_29k_india	asm	ASM	1	weapon		
+mig_29k_india	new_compressor_jet	Compressor	1			
+mig_29k_india	countermeasures_belt_pack	Flares/Chaff	1	armor	countermeasures	
+mig_29k_india	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+mig_29k_india	GSh_301_belt_pack	Gsh 301 Belt Pack	1	weapon		
+mig_29k_india	gr_litening_pod	LITENING II	1	weapon		
+mig_29k_india	structure_str	Airframe	2	lth		
+mig_29k_india	GSh_301_new_gun	Gsh 301 New Gun	2	weapon		GSh_301_belt_pack
+mig_29k_india	f_4c_g_suit	G-suit	2	armor		
+mig_29k_india	us_gbu_laser	LGBU	2	weapon		gr_litening_pod
+mig_29k_india	hydravlic_power	New boosters	2			new_compressor_jet
+mig_29k_india	mig_29_r_73e	R-73E	2	weapon		
+mig_29k_india	su_s25l	S-25L	2	weapon		asm
+mig_29k_india	new_cover	Cover	3	lth		
+mig_29k_india	su_kab_tv	KAB-Kr	3	weapon		us_gbu_laser
+mig_29k_india	su_17_x25	Kh-25	3	weapon		su_s25l
+mig_29k_india	su_25_x29te	Kh-29TE	3	weapon		GSh_301_belt_pack
+mig_29k_india	cd_98	Wings repair	3			hydravlic_power
+mig_29k_india	su_arm	ARM	4	weapon		su_25_x29te
+mig_29k_india	air_extinguisher	EFS	4	armor		f_4c_g_suit
+mig_29k_india	hp_105_jet	Engine	4			cd_98
+mig_29k_india	su_17_x29l	Kh-29L	4	weapon		su_17_x25
+mig_29k_india	j_11a_rvv_ae	RVV-AE	4	weapon		mig_29_r_73e
 mig_29kr_9_41r	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
 mig_29kr_9_41r	GSh_301_air_targets	Gsh 301 Air Targets	0			
 mig_29kr_9_41r	GSh_301_ground_targets	Gsh 301 Ground Targets	0			
@@ -30795,6 +31231,36 @@ mig_29m_9_15	air_extinguisher	EFS	4	armor		f_4c_g_suit
 mig_29m_9_15	hp_105_jet	Engine	4			cd_98
 mig_29m_9_15	su_27sm_x29td	Kh-29TD	4	weapon		mig_27_kab_500
 mig_29m_9_15	yak_141_r_77	R-77	4	weapon		su_27sm_r_27r_r_27er
+mig_29m2_egypt	GSh_301_air_targets	Gsh 301 Air Targets	0			
+mig_29m2_egypt	GSh_301_ground_targets	Gsh 301 Ground Targets	0			
+mig_29m2_egypt	GSh_301_stealth	Gsh 301 Stealth	0			
+mig_29m2_egypt	GSh_301_universal	Gsh 301 Universal	0			
+mig_29m2_egypt	maw_countermeasures_launcher_chaff_large	Maw Countermeasures Launcher Chaff Large	0			
+mig_29m2_egypt	asm	ASM	1	weapon		
+mig_29m2_egypt	new_compressor_jet	Compressor	1			
+mig_29m2_egypt	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+mig_29m2_egypt	MAW_system_heli_false_thermal_targets_large	MAW	1	weapon	countermeasures	
+mig_29m2_egypt	su_r_27t1_r_27et1	R-27T1/R-27ET1	1	weapon		
+mig_29m2_egypt	su_s25l	S-25L	1	weapon		
+mig_29m2_egypt	t_220	T220	1	weapon		
+mig_29m2_egypt	structure_str	Airframe	2	lth		
+mig_29m2_egypt	GSh_301_belt_pack	Gsh 301 Belt Pack	2	weapon		MAW_system_heli_false_thermal_targets_large
+mig_29m2_egypt	f_4c_g_suit	G-suit	2	lth		new_compressor_jet
+mig_29m2_egypt	su_kab_laser	KAB-L	2	weapon		t_220
+mig_29m2_egypt	su_kab_gps	KAB-S	2	weapon		asm
+mig_29m2_egypt	su_17_x25	Kh-25	2	weapon		su_s25l
+mig_29m2_egypt	mig_29_r_73e	R-73E	2	weapon		su_r_27t1_r_27et1
+mig_29m2_egypt	new_cover	Cover	3	lth		
+mig_29m2_egypt	GSh_301_new_gun	Gsh 301 New Gun	3	weapon		GSh_301_belt_pack
+mig_29m2_egypt	su_kab_tv	KAB-Kr	3	weapon		su_kab_laser
+mig_29m2_egypt	su_17_x29l	Kh-29L	3	weapon		su_17_x25
+mig_29m2_egypt	su_25_x29te	Kh-29TE	3	weapon		su_kab_gps
+mig_29m2_egypt	su_r_27r1_r_27er1	R-27R1/R-27ER1	3	weapon		mig_29_r_73e
+mig_29m2_egypt	cd_98	Wings repair	3			f_4c_g_suit
+mig_29m2_egypt	su_arm	ARM	4	weapon		GSh_301_new_gun
+mig_29m2_egypt	air_extinguisher	EFS	4	lth		new_cover
+mig_29m2_egypt	hp_105_jet	Engine	4			cd_98
+mig_29m2_egypt	j_11a_rvv_ae	RVV-AE	4	weapon		su_r_27r1_r_27er1
 mig_29n	countermeasures_launcher_chaff	Countermeasures Launcher Chaff	0			
 mig_29n	GSh_301_air_targets	Gsh 301 Air Targets	0			
 mig_29n	GSh_301_ground_targets	Gsh 301 Ground Targets	0			
@@ -30944,31 +31410,31 @@ mig_35	GSh_301_universal	Gsh 301 Universal	0
 mig_35	maw_countermeasures_launcher_chaff_large	Maw Countermeasures Launcher Chaff Large	0			
 mig_35	asm	ASM	1	weapon		
 mig_35	new_compressor_jet	Compressor	1			
-mig_35	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
-mig_35	MAW_system_heli_false_thermal_targets_large	MAW	1	weapon	countermeasures	
+mig_35	GSh_301_belt_pack	Gsh 301 Belt Pack	1	weapon		
+mig_35	MAW_system_heli_false_thermal_targets_large	MAW	1	lth	countermeasures	
 mig_35	su_27sm_r_27t_r_27et	R-27T/R-27ET	1	weapon		
 mig_35	su_s25l	S-25L	1	weapon		
 mig_35	t_220	T220	1	weapon		
 mig_35	structure_str	Airframe	2	lth		
-mig_35	GSh_301_belt_pack	Gsh 301 Belt Pack	2	weapon		MAW_system_heli_false_thermal_targets_large
+mig_35	GSh_301_new_gun	Gsh 301 New Gun	2	weapon		GSh_301_belt_pack
 mig_35	f_4c_g_suit	G-suit	2	lth		new_compressor_jet
 mig_35	su_kab_laser	KAB-L	2	weapon		t_220
 mig_35	su_kab_gps	KAB-S	2	weapon		asm
 mig_35	su_17_x25	Kh-25	2	weapon		su_s25l
 mig_35	mig_29_r_73	R-73	2	weapon		su_27sm_r_27t_r_27et
 mig_35	new_cover	Cover	3	lth		
-mig_35	GSh_301_new_gun	Gsh 301 New Gun	3	weapon		GSh_301_belt_pack
+mig_35	gps_atgm	GPS AGM	3	weapon		su_kab_gps
 mig_35	su_kab_tv	KAB-Kr	3	weapon		su_kab_laser
 mig_35	su_17_x29l	Kh-29L	3	weapon		su_17_x25
-mig_35	su_27sm_x29td	Kh-29TD	3	weapon		su_kab_gps
 mig_35	su_27sm_r_27r_r_27er	R-27R/R-27ER	3	weapon		mig_29_r_73
+mig_35	tv_atgm	TV AGM	3	weapon		GSh_301_new_gun
 mig_35	cd_98	Wings repair	3			f_4c_g_suit
-mig_35	su_arm	ARM	4	weapon		GSh_301_new_gun
+mig_35	su_arm	ARM	4	weapon		gps_atgm
 mig_35	air_extinguisher	EFS	4	lth		new_cover
 mig_35	hp_105_jet	Engine	4			cd_98
-mig_35	su_grom	Grom	4	weapon		su_kab_tv
+mig_35	ir_atgm	IR AGM	4	weapon		tv_atgm
 mig_35	su_25_x38ml	Kh-38ML	4	weapon		su_17_x29l
-mig_35	su_25_x38mt	Kh-38MT	4	weapon		su_27sm_x29td
+mig_35	su_r_74m	R-74M	4	weapon		su_kab_tv|su_r_77_1
 mig_35	su_r_77_1	R-77-1	4	weapon		su_27sm_r_27r_r_27er
 mig-15	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
 mig-15	ns23_armor_targets	23 mm cannon ammunition belt for armored targets	0			
@@ -31772,6 +32238,30 @@ mirage_2000_5f_missile_test	new_cover	Cover	4	lth		cd_98
 mirage_2000_5f_missile_test	air_extinguisher	EFS	4	armor		f_4c_g_suit
 mirage_2000_5f_missile_test	hp_105_jet	Engine	4			hydravlic_power
 mirage_2000_5f_missile_test	fr_mica_em	MICA-EM	4	weapon		fr_matra_r_530_d
+mirage_2000_9ead_uae	aden_air_targets	Aden Air Targets	0			
+mirage_2000_9ead_uae	aden_ground_targets	Aden Ground Targets	0			
+mirage_2000_9ead_uae	aden_stealth	Aden Stealth	0			
+mirage_2000_9ead_uae	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
+mirage_2000_9ead_uae	maw_countermeasures_launcher_chaff_large	Maw Countermeasures Launcher Chaff Large	0			
+mirage_2000_9ead_uae	aden_belt_pack	Aden Belt Pack	1			
+mirage_2000_9ead_uae	new_compressor_jet	Compressor	1			
+mirage_2000_9ead_uae	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+mirage_2000_9ead_uae	MAW_system_heli_false_thermal_targets_large	MAW	1	armor	countermeasures	
+mirage_2000_9ead_uae	sniper_atp_pod	Sniper	1	weapon		
+mirage_2000_9ead_uae	aden_new_gun	Aden New Gun	2			aden_belt_pack
+mirage_2000_9ead_uae	structure_str	Airframe	2	lth		f_4c_CdMin_Fuse
+mirage_2000_9ead_uae	f_4c_g_suit	G-suit	2	armor		MAW_system_heli_false_thermal_targets_large
+mirage_2000_9ead_uae	us_gbu_laser	LGBU	2	weapon		sniper_atp_pod
+mirage_2000_9ead_uae	fr_matra_r_550_magic_2	Matra R550 Magic 2	2	weapon		
+mirage_2000_9ead_uae	hydravlic_power	New boosters	2			new_compressor_jet
+mirage_2000_9ead_uae	fr_pgm_laser	PGM Laser	2	weapon		us_gbu_laser
+mirage_2000_9ead_uae	fr_matra_r_530_d	Matra 530D	3	weapon		fr_matra_r_550_magic_2
+mirage_2000_9ead_uae	fr_pgm_ir	PGM IR	3	weapon		fr_pgm_laser
+mirage_2000_9ead_uae	cd_98	Wings repair	3			structure_str
+mirage_2000_9ead_uae	new_cover	Cover	4	lth		cd_98
+mirage_2000_9ead_uae	air_extinguisher	EFS	4	armor		f_4c_g_suit
+mirage_2000_9ead_uae	hp_105_jet	Engine	4			hydravlic_power
+mirage_2000_9ead_uae	fr_mica_em	MICA-EM	4	weapon		fr_matra_r_530_d
 mirage_2000c_s4	aden_air_targets	Aden Air Targets	0			
 mirage_2000c_s4	aden_ground_targets	Aden Ground Targets	0			
 mirage_2000c_s4	aden_stealth	Aden Stealth	0			
@@ -32904,8 +33394,8 @@ osprey_mk4	type97_new_gun	Type97 New Gun	3			type89_belt_pack
 osprey_mk4	lewis_turret_new_gun	Lewis Turret New Gun	4			bmg303_turret_belt_pack
 p_108a_serie2	SAA_armor_targets	102 mm cannon ammunition for armored targets	0			
 p_108a_serie2	SAA_ground_targets	102 mm cannon ammunition for ground targets	0			
-p_108a_serie2	breda_turret_ap	12.7 mm machine gun ammunition belt with AP bullets	0			
 p_108a_serie2	breda12_7_turret_ap	12.7 mm machine gun ammunition belt with AP bullets	0			
+p_108a_serie2	breda_turret_ap	12.7 mm machine gun ammunition belt with AP bullets	0			
 p_108a_serie2	breda_turret_api	Breda Turret Api	0			
 p_108a_serie2	breda12_7_turret_apit	Omni-purpose 12.7 mm machine gun ammunition belt	0			
 p_108a_serie2	breda_turret_belt_pack	Breda Turret Belt Pack	1			
@@ -32944,8 +33434,8 @@ p_108b_serie1	air_extinguisher	EFS	4	armor
 p_108b_serie1	new_engine_injection	Engine injection	4	lth		hp_105
 p_108b_serie1	it500_mod	GP500	4	weapon		it250_mod
 p_108b_serie1	safat12_turret_new_gun	Safat12 Turret New Gun	4			safat12_turret_belt_pack
-p_108b_serie2	breda12_7_turret_ap	12.7 mm machine gun ammunition belt with AP bullets	0			
 p_108b_serie2	breda_turret_ap	12.7 mm machine gun ammunition belt with AP bullets	0			
+p_108b_serie2	breda12_7_turret_ap	12.7 mm machine gun ammunition belt with AP bullets	0			
 p_108b_serie2	breda_turret_api	Breda Turret Api	0			
 p_108b_serie2	breda12_7_turret_apit	Omni-purpose 12.7 mm machine gun ammunition belt	0			
 p_108b_serie2	breda_turret_belt_pack	Breda Turret Belt Pack	1			
@@ -32965,6 +33455,25 @@ p_108b_serie2	air_extinguisher	EFS	4	armor
 p_108b_serie2	new_engine_injection	Engine injection	4	lth		hp_105
 p_108b_serie2	it500_mod	GP500	4	weapon		it250_mod
 p_108b_serie2	safat12_turret_new_gun	Safat12 Turret New Gun	4			safat12_turret_belt_pack
+p_35a	50cal_ground_targets	12.7 mm machine gun ammunition belt for ground targets	0			
+p_35a	50cal_stealth	12.7 mm machine gun ammunition belt for stealth attack	0			
+p_35a	50cal_tracers	12.7 mm machine gun ammunition belt with tracer bullets	0			
+p_35a	30cal_stealth	7.62 mm machine gun ammunition belt for stealth attack	0			
+p_35a	30cal_tracer	7.62 mm machine gun ammunition belt with tracer bullets	0			
+p_35a	structure_str	Airframe	0			
+p_35a	bmg30_belt_pack	Bmg30 Belt Pack	0			
+p_35a	bmg30_new_gun	Bmg30 New Gun	0			bmg30_belt_pack
+p_35a	new_compressor	Compressor	0			
+p_35a	new_cover	Cover	0			
+p_35a	hp_105	Engine	0			
+p_35a	new_engine_injection	Engine injection	0			
+p_35a	CdMin_Fuse	Fuselage repair	0			
+p_35a	50cal_universal	Omni-purpose ammunition belt for 12.7 mm machine gun	0			
+p_35a	30cal_universal	Omni-purpose ammunition belt for 7.62 mm machine gun	0			
+p_35a	new_radiator	Radiator	0			
+p_35a	cd_98	Wings repair	0			
+p_35a	bmg50_belt_pack	Bmg50 Belt Pack	3			
+p_35a	bmg50_new_gun	Bmg50 New Gun	4			bmg50_belt_pack
 p1y1_mod11	type99mk1_turret_he	20 mm cannon ammunition belt for air targets	0			
 p1y1_mod11	type99mk1_turret_ap	20 mm cannon ammunition belt with AP shells	0			
 p1y1_mod11	structure_str	Airframe	0			
@@ -35318,6 +35827,20 @@ quing_6	bd-4_bc	BD-4	4	weapon		kd-3_bc
 quing_6	new_cover	Cover	4	lth		cd_98
 quing_6	air_extinguisher	EFS	4	armor		
 quing_6	new_engine_injection	Engine injection	4	lth		hp_105
+r_38_belgium	13_2_akan_m39_air_targets	13 2 Akan M39 Air Targets	0			
+r_38_belgium	13_2_akan_m39_ground_targets	13 2 Akan M39 Ground Targets	0			
+r_38_belgium	13_2_akan_m39_stealth	13 2 Akan M39 Stealth	0			
+r_38_belgium	CdMin_Fuse	Fuselage repair	1	lth		
+r_38_belgium	new_radiator	Radiator	1	lth		
+r_38_belgium	structure_str	Airframe	2	lth		CdMin_Fuse
+r_38_belgium	new_compressor	Compressor	2	lth		new_radiator
+r_38_belgium	13_2_akan_m39_belt_pack	13 2 Akan M39 Belt Pack	3			
+r_38_belgium	hp_105	Engine	3	lth		new_compressor
+r_38_belgium	cd_98	Wings repair	3	lth		structure_str
+r_38_belgium	13_2_akan_m39_new_gun	13 2 Akan M39 New Gun	4			13_2_akan_m39_belt_pack
+r_38_belgium	new_cover	Cover	4	lth		cd_98
+r_38_belgium	automatic_air_extinguisher	EFS(a)	4	armor		
+r_38_belgium	new_engine_injection	Engine injection	4	lth		hp_105
 r2y2_kai	type5_ground_targets	30 mm cannon ammunition belt for ground targets	0			
 r2y2_kai	type5_stealth	30 mm cannon ammunition belt for stealth attack	0			
 r2y2_kai	type5_all_tracers	30 mm cannon ammunition belt with tracer shells	0			
@@ -35371,6 +35894,7 @@ rafale_c_f3	fr_mica_em	MICA-EM	3	weapon		aden_new_gun
 rafale_c_f3	cd_98	Wings repair	3			hydravlic_power
 rafale_c_f3	air_extinguisher	EFS	4	armor		f_4c_g_suit
 rafale_c_f3	hp_105_jet	Engine	4			cd_98
+rafale_c_f3	fr_mica_ir	MICA-IR	4	weapon		fr_mica_em
 rafale_eg_greece	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
 rafale_eg_greece	maw_countermeasures_launcher_chaff_large	Maw Countermeasures Launcher Chaff Large	0			
 rafale_eg_greece	asm	ASM	1	weapon		
@@ -35391,6 +35915,7 @@ rafale_eg_greece	fr_mica_em	MICA-EM	3	weapon		aden_new_gun
 rafale_eg_greece	cd_98	Wings repair	3			hydravlic_power
 rafale_eg_greece	air_extinguisher	EFS	4	armor		f_4c_g_suit
 rafale_eg_greece	hp_105_jet	Engine	4			cd_98
+rafale_eg_greece	fr_mica_ir	MICA-IR	4	weapon		fr_mica_em
 rafale_m_f3r	maw_countermeasures_launcher_chaff	Maw Countermeasures Launcher Chaff	0			
 rafale_m_f3r	maw_countermeasures_launcher_chaff_large	Maw Countermeasures Launcher Chaff Large	0			
 rafale_m_f3r	asm	ASM	1	weapon		
@@ -35411,6 +35936,7 @@ rafale_m_f3r	fr_mica_em	MICA-EM	3	weapon		aden_new_gun
 rafale_m_f3r	cd_98	Wings repair	3			hydravlic_power
 rafale_m_f3r	air_extinguisher	EFS	4	armor		f_4c_g_suit
 rafale_m_f3r	hp_105_jet	Engine	4			cd_98
+rafale_m_f3r	fr_mica_ir	MICA-IR	4	weapon		fr_mica_em
 rah_66	new_heli_cover	Cover	0			
 rah_66	heli_flak_jacket	Flak jacket	0			
 rah_66	heli_structure	Helicopter frame	0			
@@ -36708,30 +37234,31 @@ saab_jas39e	akan_85_ground_targets	Akan 85 Ground Targets	0
 saab_jas39e	akan_85_stealth	Akan 85 Stealth	0			
 saab_jas39e	countermeasures_launcher_chaff_bol_pod	Countermeasures Launcher Chaff Bol Pod	0			
 saab_jas39e	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
-saab_jas39e	akan_85_belt_pack	Akan 85 Belt Pack	1			
 saab_jas39e	asm	ASM	1	weapon		
 saab_jas39e	new_compressor_jet	Compressor	1			
 saab_jas39e	countermeasures_belt_pack	Flares/Chaff	1	armor	countermeasures	
 saab_jas39e	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
 saab_jas39e	us_jdam	JDAM	1	weapon		
 saab_jas39e	gr_litening_iii_pod	LITENING III	1	weapon		
+saab_jas39e	swd_rb74m	RB 74(M)	1	weapon		
 saab_jas39e	structure_str	Airframe	2	lth		
-saab_jas39e	akan_85_new_gun	Akan 85 New Gun	2			akan_85_belt_pack
+saab_jas39e	akan_85_belt_pack	Akan 85 Belt Pack	2			asm
 saab_jas39e	uk_ltc_bol	Flares/Chaff BOL	2	armor		countermeasures_belt_pack
 saab_jas39e	us_gbu_laser	LGBU	2	weapon		gr_litening_iii_pod
 saab_jas39e	hydravlic_power	New boosters	2			new_compressor_jet
-saab_jas39e	swd_rb74m	RB 74(M)	2	weapon		asm
 saab_jas39e	swd_rb75t	RB 75T	2	weapon		us_jdam
+saab_jas39e	swd_rb99	RB 99	2	weapon		swd_rb74m
 saab_jas39e	us_agm_65g	AGM-65G	3	weapon		swd_rb75t
+saab_jas39e	us_aim_120c	AIM-120C	3	weapon		swd_rb99
+saab_jas39e	akan_85_new_gun	Akan 85 New Gun	3			akan_85_belt_pack
 saab_jas39e	uk_brimstone_dm	Brimstone (SAL)	3	weapon		us_gbu_laser
 saab_jas39e	new_cover	Cover	3	lth		
 saab_jas39e	f_4c_g_suit	G-suit	3	armor		uk_ltc_bol
-saab_jas39e	swd_rb99	RB 99	3	weapon		swd_rb74m
 saab_jas39e	cd_98	Wings repair	3			hydravlic_power
-saab_jas39e	us_aim_120c	AIM-120C	4	weapon		swd_rb99
 saab_jas39e	air_extinguisher	EFS	4	armor		f_4c_g_suit
 saab_jas39e	hp_105_jet	Engine	4			cd_98
 saab_jas39e	us_gbu39	GBU-39	4	weapon		us_agm_65g
+saab_jas39e	swd_rb98	RB 98	4	weapon		us_aim_120c
 saab_jas39e	il_spice_250_1000	SPICE 250/1000	4	weapon		uk_brimstone_dm
 saab_sk60b	aden_air_targets	Aden Air Targets	0			
 saab_sk60b	aden_ground_targets	Aden Ground Targets	0			
@@ -38077,6 +38604,18 @@ spad_13	vikkersmk1_stealth	Vikkersmk1 Stealth	0
 spad_13	vikkersmk1_universal	Vikkersmk1 Universal	0			
 spad_13	cd_98	Wings repair	0			
 spad_13	structure_str	Airframe	3			
+spad_13_event	new_compressor	Compressor	0			
+spad_13_event	new_cover	Cover	0			
+spad_13_event	hp_105	Engine	0			
+spad_13_event	CdMin_Fuse	Fuselage repair	0			
+spad_13_event	new_radiator	Radiator	0			
+spad_13_event	vikkersmk1_all_tracers	Vikkersmk1 All Tracers	0			
+spad_13_event	vikkersmk1_belt_pack	Vikkersmk1 Belt Pack	0			
+spad_13_event	vikkersmk1_new_gun	Vikkersmk1 New Gun	0			vikkersmk1_belt_pack
+spad_13_event	vikkersmk1_stealth	Vikkersmk1 Stealth	0			
+spad_13_event	vikkersmk1_universal	Vikkersmk1 Universal	0			
+spad_13_event	cd_98	Wings repair	0			
+spad_13_event	structure_str	Airframe	3			
 spitfire_f22	hispano_ground_targets	20 mm cannon ammunition belt for ground targets	0			
 spitfire_f22	hispano_stealth	20 mm cannon ammunition belt for stealth attack	0			
 spitfire_f22	hispano_tracers	20 mm cannon ammunition belt with increased amount of tracer shells	0			
@@ -39029,6 +39568,41 @@ su_22m4_de_wtd61	air_extinguisher	EFS	4	armor		countermeasures_belt_pack
 su_22m4_de_wtd61	hp_105_jet	Engine	4			hydravlic_power
 su_22m4_de_wtd61	mig_27_x29t	Kh-29T	4	weapon		su_17_x29l
 su_22m4_de_wtd61	ns23_belt_pack	Ns23 Belt Pack	4			su_17_sppu_22_gunpod
+su_22m4_iriaf	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
+su_22m4_iriaf	ns23_armor_targets	23 mm cannon ammunition belt for armored targets	0			
+su_22m4_iriaf	ns23_stealth	23 mm cannon ammunition belt for stealth attack	0			
+su_22m4_iriaf	countermeasures_launcher_chaff	Countermeasures Launcher Chaff	0			
+su_22m4_iriaf	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
+su_22m4_iriaf	NR_30_air_targets	NR 30 Air Targets	0			
+su_22m4_iriaf	NR_30_armor_targets	NR 30 Armor Targets	0			
+su_22m4_iriaf	new_compressor_jet	Compressor	1	lth		
+su_22m4_iriaf	ir_fadak_1	Fadak-1	1	weapon		
+su_22m4_iriaf	countermeasures_belt_pack	Flares/Chaff	1	weapon	mi-24_EVU	
+su_22m4_iriaf	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+su_22m4_iriaf	NR_30_belt_pack	NR 30 Belt Pack	1			
+su_22m4_iriaf	oghab_11	Oghab-11	1	weapon		
+su_22m4_iriaf	zb_500	ZB-500	1	weapon		
+su_22m4_iriaf	structure_str	Airframe	2	lth		f_4c_CdMin_Fuse
+su_22m4_iriaf	mi_24_fab_250	FAB-250	2	weapon		zb_500
+su_22m4_iriaf	f_4c_g_suit	G-suit	2	lth		new_compressor_jet
+su_22m4_iriaf	su_17_x25	Kh-25	2	weapon		oghab_11
+su_22m4_iriaf	NR_30_new_gun	NR 30 New Gun	2			NR_30_belt_pack
+su_22m4_iriaf	mig_23mf_r_60mk	R-60MK	2	weapon		countermeasures_belt_pack
+su_22m4_iriaf	ir_shafagh	Shafagh	2	weapon		ir_fadak_1
+su_22m4_iriaf	ir_bina	Bina	3	weapon		mig_23mf_r_60mk
+su_22m4_iriaf	hp_105_jet	Engine	3			f_4c_g_suit
+su_22m4_iriaf	mi_24_fab_500	FAB-500	3	weapon		mi_24_fab_250
+su_22m4_iriaf	su_17_x29l	Kh-29L	3	weapon		su_17_x25
+su_22m4_iriaf	su_17_s25	S-25	3	weapon		ir_shafagh
+su_22m4_iriaf	su_17_sppu_22_gunpod	SPPU-22-01 gun pod	3	weapon		NR_30_new_gun
+su_22m4_iriaf	cd_98	Wings repair	3	lth		structure_str
+su_22m4_iriaf	su_arm	ARM	4	weapon		mi_24_fab_500
+su_22m4_iriaf	mi_28_C13	B-13L	4	weapon		su_17_s25
+su_22m4_iriaf	new_cover	Cover	4	lth		cd_98
+su_22m4_iriaf	air_extinguisher	EFS	4	lth		hp_105_jet
+su_22m4_iriaf	mig_27_x29t	Kh-29T	4	weapon		su_17_x29l
+su_22m4_iriaf	ns23_belt_pack	Ns23 Belt Pack	4			su_17_sppu_22_gunpod
+su_22m4_iriaf	ir_yasin	Yasin	4	weapon		ir_bina
 su_22um3k	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
 su_22um3k	ns23_armor_targets	23 mm cannon ammunition belt for armored targets	0			
 su_22um3k	ns23_stealth	23 mm cannon ammunition belt for stealth attack	0			
@@ -39424,19 +39998,21 @@ su_30mkm	GSh_301_belt_pack	Gsh 301 Belt Pack	2	weapon		countermeasures_belt_pack
 su_30mkm	f_4c_g_suit	G-suit	2	lth		new_compressor_jet
 su_30mkm	su_kab_laser	KAB-L	2	weapon		fr_damocles_pod
 su_30mkm	su_kab_gps	KAB-S	2	weapon		asm
-su_30mkm	su_x29td_x59m	Kh-29TD/59M	2	weapon		su_17_x29l
 su_30mkm	mig_29_r_73e	R-73E	2	weapon		mig_29_r_27et1
+su_30mkm	tv_atgm	TV AGM	2	weapon		su_17_x29l
 su_30mkm	new_cover	Cover	3	lth		
 su_30mkm	GSh_301_new_gun	Gsh 301 New Gun	3	weapon		GSh_301_belt_pack
 su_30mkm	su_kab_tv	KAB-Kr	3	weapon		su_kab_laser
-su_30mkm	su_x38ml_e	Kh-38MLE	3	weapon		su_x29td_x59m
+su_30mkm	su_x38ml_e	Kh-38MLE	3	weapon		tv_atgm
 su_30mkm	mig_29_r_27er1	R-27ER1	3	weapon		mig_29_r_73e
+su_30mkm	su_rvv_md	RVV-MD	3	weapon		mig_29_r_27er1|su_kab_gps
 su_30mkm	cd_98	Wings repair	3			f_4c_g_suit
 su_30mkm	su_arm	ARM	4	weapon		GSh_301_new_gun
 su_30mkm	air_extinguisher	EFS	4	lth		new_cover
 su_30mkm	hp_105_jet	Engine	4			cd_98
-su_30mkm	su_grom_e	Grom	4	weapon		su_kab_laser
-su_30mkm	su_x38mt_e	Kh-38MTE	4	weapon		su_x38ml_e
+su_30mkm	gps_atgm	GPS AGM	4	weapon		su_kab_laser
+su_30mkm	ir_atgm	IR AGM	4	weapon		su_x38ml_e
+su_30mkm	su_rvv_md2	RVV-MD2	4	weapon		su_rvv_md
 su_30mkm	su_rvv_sd	RVV-SD	4	weapon		mig_29_r_27er1
 su_30sm	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
 su_30sm	GSh_301_air_targets	Gsh 301 Air Targets	0			
@@ -39455,19 +40031,21 @@ su_30sm	GSh_301_belt_pack	Gsh 301 Belt Pack	2	weapon		countermeasures_belt_pack
 su_30sm	f_4c_g_suit	G-suit	2	lth		new_compressor_jet
 su_30sm	su_kab_laser	KAB-L	2	weapon		t_220
 su_30sm	su_kab_gps	KAB-S	2	weapon		asm
-su_30sm	su_x29td_x59m	Kh-29TD/59M	2	weapon		su_17_x29l
 su_30sm	mig_29_r_73	R-73	2	weapon		mig_29_r_27et
+su_30sm	tv_atgm	TV AGM	2	weapon		su_17_x29l
 su_30sm	new_cover	Cover	3	lth		
 su_30sm	GSh_301_new_gun	Gsh 301 New Gun	3	weapon		GSh_301_belt_pack
 su_30sm	su_kab_tv	KAB-Kr	3	weapon		su_kab_laser
-su_30sm	su_25_x38ml	Kh-38ML	3	weapon		su_x29td_x59m
+su_30sm	su_25_x38ml	Kh-38ML	3	weapon		tv_atgm
 su_30sm	mig_29_r_27er	R-27ER	3	weapon		mig_29_r_73
+su_30sm	su_r_74m	R-74M	3	weapon		mig_29_r_27er|su_kab_gps
 su_30sm	cd_98	Wings repair	3			f_4c_g_suit
 su_30sm	su_arm	ARM	4	weapon		GSh_301_new_gun
 su_30sm	air_extinguisher	EFS	4	lth		new_cover
 su_30sm	hp_105_jet	Engine	4			cd_98
-su_30sm	su_grom	Grom	4	weapon		su_kab_laser
-su_30sm	su_25_x38mt	Kh-38MT	4	weapon		su_25_x38ml
+su_30sm	gps_atgm	GPS AGM	4	weapon		su_kab_laser
+su_30sm	ir_atgm	IR AGM	4	weapon		su_25_x38ml
+su_30sm	su_r_74m2	R-74M2	4	weapon		su_r_74m
 su_30sm	su_r_77_1	R-77-1	4	weapon		mig_29_r_27er
 su_30sm2	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
 su_30sm2	GSh_301_air_targets	Gsh 301 Air Targets	0			
@@ -39486,19 +40064,20 @@ su_30sm2	GSh_301_belt_pack	Gsh 301 Belt Pack	2	weapon		countermeasures_belt_pack
 su_30sm2	f_4c_g_suit	G-suit	2	lth		new_compressor_jet
 su_30sm2	su_kab_laser	KAB-L	2	weapon		t_220
 su_30sm2	su_kab_gps	KAB-S	2	weapon		asm
-su_30sm2	su_x29td_x59m	Kh-29TD/59M	2	weapon		su_17_x29l
-su_30sm2	mig_29_r_73	R-73	2	weapon		mig_29_r_27et
+su_30sm2	su_r_74m	R-74M	2	weapon		mig_29_r_27et
+su_30sm2	tv_atgm	TV AGM	2	weapon		su_17_x29l
 su_30sm2	new_cover	Cover	3	lth		
 su_30sm2	GSh_301_new_gun	Gsh 301 New Gun	3	weapon		GSh_301_belt_pack
 su_30sm2	su_kab_tv	KAB-Kr	3	weapon		su_kab_laser
-su_30sm2	su_25_x38ml	Kh-38ML	3	weapon		su_x29td_x59m
-su_30sm2	mig_29_r_27er	R-27ER	3	weapon		mig_29_r_73
+su_30sm2	su_25_x38ml	Kh-38ML	3	weapon		tv_atgm
+su_30sm2	mig_29_r_27er	R-27ER	3	weapon		su_r_74m
 su_30sm2	cd_98	Wings repair	3			f_4c_g_suit
 su_30sm2	su_arm	ARM	4	weapon		GSh_301_new_gun
 su_30sm2	air_extinguisher	EFS	4	lth		new_cover
 su_30sm2	hp_105_jet	Engine	4			cd_98
-su_30sm2	su_grom	Grom	4	weapon		su_kab_laser
-su_30sm2	su_25_x38mt	Kh-38MT	4	weapon		su_25_x38ml
+su_30sm2	gps_atgm	GPS AGM	4	weapon		su_kab_laser
+su_30sm2	ir_atgm	IR AGM	4	weapon		su_25_x38ml
+su_30sm2	su_r_74m2	R-74M2	4	weapon		su_r_77_1|su_kab_gps
 su_30sm2	su_r_77_1	R-77-1	4	weapon		mig_29_r_27er
 su_33	countermeasures_launcher_chaff_large	Countermeasures Launcher Chaff Large	0			
 su_33	GSh_301_air_targets	Gsh 301 Air Targets	0			
@@ -39543,20 +40122,52 @@ su_34	structure_str	Airframe	2	lth		f_4c_CdMin_Fuse
 su_34	GSh_301_belt_pack	Gsh 301 Belt Pack	2	weapon		countermeasures_belt_pack
 su_34	f_4c_g_suit	G-suit	2	lth		new_compressor_jet
 su_34	su_kab_laser	KAB-L	2	weapon		su_kab_gps
-su_34	su_x29td_x59m	Kh-29TD/59M	2	weapon		su_x25l_29l
 su_34	mig_29_r_73	R-73	2	weapon		su_27sm_r_27t_r_27et
+su_34	tv_atgm	TV AGM	2	weapon		su_x25l_29l
 su_34	hp_105_jet	Engine	3	lth		f_4c_g_suit
-su_34	su_grom	Grom	3	weapon		asm
+su_34	gps_atgm	GPS AGM	3	weapon		asm
 su_34	GSh_301_new_gun	Gsh 301 New Gun	3	weapon		GSh_301_belt_pack
 su_34	su_kab_tv	KAB-Kr	3	weapon		su_kab_laser
-su_34	su_25_x38ml	Kh-38ML	3	weapon		su_x29td_x59m
+su_34	su_25_x38ml	Kh-38ML	3	weapon		tv_atgm
 su_34	su_27sm_r_27r_r_27er	R-27R/R-27ER	3	weapon		mig_29_r_73
 su_34	cd_98	Wings repair	3	lth		structure_str
 su_34	su_arm	ARM	4	weapon		GSh_301_new_gun
 su_34	new_cover	Cover	4	lth		cd_98
 su_34	air_extinguisher	EFS	4	lth		hp_105_jet
-su_34	su_25_x38mt	Kh-38MT	4	weapon		su_25_x38ml
+su_34	ir_atgm	IR AGM	4	weapon		su_25_x38ml
 su_34	yak_141_r_77	R-77	4	weapon		su_27sm_r_27r_r_27er
+su_35s	GSh_301_air_targets	Gsh 301 Air Targets	0			
+su_35s	GSh_301_ground_targets	Gsh 301 Ground Targets	0			
+su_35s	GSh_301_stealth	Gsh 301 Stealth	0			
+su_35s	GSh_301_universal	Gsh 301 Universal	0			
+su_35s	maw_countermeasures_launcher_chaff_large	Maw Countermeasures Launcher Chaff Large	0			
+su_35s	asm	ASM	1	weapon		
+su_35s	new_compressor_jet	Compressor	1			
+su_35s	f_4c_CdMin_Fuse	Fuselage repair	1	lth		
+su_35s	su_17_x29l	Kh-29L	1	weapon		
+su_35s	MAW_system_heli_false_thermal_targets_large	MAW	1	weapon	countermeasures	
+su_35s	mig_29_r_27et	R-27ET	1	weapon		
+su_35s	t_220	T220	1	weapon		
+su_35s	structure_str	Airframe	2	lth		
+su_35s	GSh_301_belt_pack	Gsh 301 Belt Pack	2	weapon		MAW_system_heli_false_thermal_targets_large
+su_35s	f_4c_g_suit	G-suit	2	lth		new_compressor_jet
+su_35s	su_kab_laser	KAB-L	2	weapon		t_220
+su_35s	su_kab_gps	KAB-S	2	weapon		asm
+su_35s	su_r_74m	R-74M	2	weapon		mig_29_r_27et
+su_35s	tv_atgm	TV AGM	2	weapon		su_17_x29l
+su_35s	new_cover	Cover	3	lth		
+su_35s	GSh_301_new_gun	Gsh 301 New Gun	3	weapon		GSh_301_belt_pack
+su_35s	su_kab_tv	KAB-Kr	3	weapon		su_kab_laser
+su_35s	su_25_x38ml	Kh-38ML	3	weapon		tv_atgm
+su_35s	mig_29_r_27er	R-27ER	3	weapon		su_r_74m
+su_35s	cd_98	Wings repair	3			f_4c_g_suit
+su_35s	su_arm	ARM	4	weapon		GSh_301_new_gun
+su_35s	air_extinguisher	EFS	4	lth		new_cover
+su_35s	hp_105_jet	Engine	4			cd_98
+su_35s	gps_atgm	GPS AGM	4	weapon		su_kab_laser
+su_35s	ir_atgm	IR AGM	4	weapon		su_25_x38ml
+su_35s	su_r_74m2	R-74M2	4	weapon		su_r_77_1|su_kab_gps
+su_35s	su_r_77_1	R-77-1	4	weapon		mig_29_r_27er
 su_6_single	vya_armor_targets	23 mm cannon ammunition belt for armored targets	0			
 su_6_single	shkas_stealth	7.62 mm machine gun ammunition belt for stealth attack	0			
 su_6_single	shkas_all_tracers	7.62 mm machine gun ammunition belt with API-T bullets	0			
@@ -39964,6 +40575,16 @@ sw_a_34_comet	art_support	Artillery Support	4
 sw_a_34_comet	new_tank_engine	Engine	4			
 sw_a_34_comet	new_tank_transmission	Transmission	4			
 sw_a_34_comet	tank_smoke_screen_system_mod	Smoke grenade	5			
+sw_aero_mr_vp	new_tank_horizontal_aiming	Horizontal Drive	1			
+sw_aero_mr_vp	tank_tool_kit	Improved Parts	1			
+sw_aero_mr_vp	tank_new_gun	Adjustment of Fire	2			
+sw_aero_mr_vp	new_tank_brakes	Brake System	2			
+sw_aero_mr_vp	manual_extinguisher	Improved FPE	2			
+sw_aero_mr_vp	tank_medical_kit	Crew Replenishment	3			
+sw_aero_mr_vp	new_tank_vertical_aiming	Elevation Mechanism	3			
+sw_aero_mr_vp	new_tank_filter	Filters	3			
+sw_aero_mr_vp	new_tank_engine	Engine	4			
+sw_aero_mr_vp	new_tank_transmission	Transmission	4			
 sw_asrad_r	105mm_bolide_aam_ammo_pack	105 mm Bolide Aam Ammo Pack	1			
 sw_asrad_r	new_tank_horizontal_aiming	Horizontal Drive	1			
 sw_asrad_r	tank_tool_kit	Improved Parts	1			
@@ -42325,10 +42946,10 @@ tornado_ids_it_ret8	cd_98	Wings repair	3			hydravlic_power
 tornado_ids_it_ret8	air_extinguisher	EFS	4	armor		f_4c_g_suit
 tornado_ids_it_ret8	hp_105_jet	Engine	4			cd_98
 tornado_ids_it_ret8	us_gbu39	GBU-39	4	weapon		us_jdam
-tu_14t	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
 tu_14t	nr23_turret_heit	23 mm cannon ammunition belt for air targets	0			
-tu_14t	ns23_armor_targets	23 mm cannon ammunition belt for armored targets	0			
+tu_14t	ns23_air_targets	23 mm cannon ammunition belt for air targets	0			
 tu_14t	nr23_turret_apit	23 mm cannon ammunition belt for armored targets	0			
+tu_14t	ns23_armor_targets	23 mm cannon ammunition belt for armored targets	0			
 tu_14t	ns23_stealth	23 mm cannon ammunition belt for stealth attack	0			
 tu_14t	new_compressor_jet	Compressor	1	lth		
 tu_14t	CdMin_Fuse	Fuselage repair	1	lth		
@@ -45207,6 +45828,8 @@ us_ags_teledyne	105mm_usa_M833_APDS_FS_ammo_pack	105 mm Usa M833 APFSDS Ammo Pac
 us_ags_teledyne	tank_smoke_screen_system_mod	Smoke grenade	5	protection		
 us_ai_aew_radar_tps_59	tank_tool_kit	Improved Parts	1			
 us_ai_aew_radar_tps_59	manual_extinguisher	Improved FPE	2			
+us_ai_coastal_asm_hcds_harpoon	tank_tool_kit	Improved Parts	1			
+us_ai_coastal_asm_hcds_harpoon	manual_extinguisher	Improved FPE	2			
 us_ai_mlrs_atacms_m270	tank_tool_kit	Improved Parts	1			
 us_ai_mlrs_atacms_m270	manual_extinguisher	Improved FPE	2			
 us_ai_mlrs_m270	tank_tool_kit	Improved Parts	1			
@@ -45380,6 +46003,22 @@ us_halftrack_m3_75mm_gmc	new_tank_vertical_aiming	Elevation Mechanism	3
 us_halftrack_m3_75mm_gmc	new_tank_filter	Filters	3			
 us_halftrack_m3_75mm_gmc	new_tank_engine	Engine	4			
 us_halftrack_m3_75mm_gmc	new_tank_transmission	Transmission	4			
+us_himag	new_tank_horizontal_aiming	Horizontal Drive	1			
+us_himag	tank_tool_kit	Improved Parts	1			
+us_himag	new_tank_tracks	Tracks	1			
+us_himag	tank_new_gun	Adjustment of Fire	2			
+us_himag	new_tank_brakes	Brake System	2			
+us_himag	manual_extinguisher	Improved FPE	2			
+us_himag	new_tank_suspension	Suspension	2			
+us_himag	tank_medical_kit	Crew Replenishment	3			
+us_himag	new_tank_vertical_aiming	Elevation Mechanism	3			
+us_himag	new_tank_filter	Filters	3			
+us_himag	tank_support_ucav	Scout UAV	3			
+us_himag	art_support	Artillery Support	4			
+us_himag	new_tank_engine	Engine	4			
+us_himag	modern_tank_laser_rangefinder	Laser rangefinder	4			
+us_himag	night_vision_system	NVD	4			
+us_himag	new_tank_transmission	Transmission	4			
 us_hstv_l	75mm_usa_HE_VT_ammo_pack	75 mm Usa HE VT Ammo Pack	1			
 us_hstv_l	new_tank_horizontal_aiming	Horizontal Drive	1			
 us_hstv_l	tank_tool_kit	Improved Parts	1			
@@ -45668,6 +46307,21 @@ us_m1128_wolfpack	improved_optics	Improved optics	4
 us_m1128_wolfpack	night_vision_system	NVD	4			
 us_m1128_wolfpack	new_tank_transmission	Transmission	4			
 us_m1128_wolfpack	modern_tank_laser_rangefinder	Laser rangefinder	5			
+us_m1134	new_tank_horizontal_aiming	Horizontal Drive	1			
+us_m1134	tank_tool_kit	Improved Parts	1			
+us_m1134	152mm_us_tow_2a_ammo_pack	152 mm Us Tow 2A Ammo Pack	2			
+us_m1134	new_tank_brakes	Brake System	2			
+us_m1134	manual_extinguisher	Improved FPE	2			
+us_m1134	modern_tank_laser_rangefinder	Laser rangefinder	2			
+us_m1134	tank_medical_kit	Crew Replenishment	3			
+us_m1134	new_tank_vertical_aiming	Elevation Mechanism	3			
+us_m1134	new_tank_filter	Filters	3			
+us_m1134	art_support	Artillery Support	4			
+us_m1134	new_tank_engine	Engine	4			
+us_m1134	night_vision_system	NVD	4			
+us_m1134	tank_smoke_screen_system_mod	Smoke grenade	4			
+us_m1134	new_tank_transmission	Transmission	4			
+us_m1134	152mm_us_tow_2_ammo_pack	152 mm Us Tow 2 Ammo Pack	5			
 us_m1296_dragoon	30mm_173_APDS_FS_ammo_pack	30 mm 173 APFSDS Ammo Pack	1			
 us_m1296_dragoon	30mm_173_HE_VT_ammo_pack	30 mm 173 HE VT Ammo Pack	1			
 us_m1296_dragoon	30mm_173_HEI_ammo_pack	30 mm 173 HEI Ammo Pack	1			
@@ -48135,8 +48789,33 @@ ussr_a_12_mk_2_matilda_2a_f96	new_tank_filter	Filters	3
 ussr_a_12_mk_2_matilda_2a_f96	new_tank_engine	Engine	4			
 ussr_a_12_mk_2_matilda_2a_f96	tank_smoke_screen_system_mod	Smoke grenade	4			
 ussr_a_12_mk_2_matilda_2a_f96	new_tank_transmission	Transmission	4			
+ussr_aero_nkl_26	new_tank_horizontal_aiming	Horizontal Drive	1			
+ussr_aero_nkl_26	tank_tool_kit	Improved Parts	1			
+ussr_aero_nkl_26	tank_new_gun	Adjustment of Fire	2			
+ussr_aero_nkl_26	new_tank_brakes	Brake System	2			
+ussr_aero_nkl_26	manual_extinguisher	Improved FPE	2			
+ussr_aero_nkl_26	tank_medical_kit	Crew Replenishment	3			
+ussr_aero_nkl_26	new_tank_vertical_aiming	Elevation Mechanism	3			
+ussr_aero_nkl_26	new_tank_filter	Filters	3			
+ussr_aero_nkl_26	new_tank_engine	Engine	4			
+ussr_aero_nkl_26	new_tank_transmission	Transmission	4			
+ussr_aero_nkl_26_42	new_tank_horizontal_aiming	Horizontal Drive	1			
+ussr_aero_nkl_26_42	tank_tool_kit	Improved Parts	1			
+ussr_aero_nkl_26_42	tank_new_gun	Adjustment of Fire	2			
+ussr_aero_nkl_26_42	new_tank_brakes	Brake System	2			
+ussr_aero_nkl_26_42	manual_extinguisher	Improved FPE	2			
+ussr_aero_nkl_26_42	tank_medical_kit	Crew Replenishment	3			
+ussr_aero_nkl_26_42	new_tank_vertical_aiming	Elevation Mechanism	3			
+ussr_aero_nkl_26_42	new_tank_filter	Filters	3			
+ussr_aero_nkl_26_42	art_support	Artillery Support	4			
+ussr_aero_nkl_26_42	new_tank_engine	Engine	4			
+ussr_aero_nkl_26_42	new_tank_transmission	Transmission	4			
 ussr_ai_aew_radar_55j6	tank_tool_kit	Improved Parts	1			
 ussr_ai_aew_radar_55j6	manual_extinguisher	Improved FPE	2			
+ussr_ai_coastal_asm_3k60_bal	tank_tool_kit	Improved Parts	1			
+ussr_ai_coastal_asm_3k60_bal	manual_extinguisher	Improved FPE	2			
+ussr_ai_coastal_asm_4k51_rubezh	tank_tool_kit	Improved Parts	1			
+ussr_ai_coastal_asm_4k51_rubezh	manual_extinguisher	Improved FPE	2			
 ussr_ai_mlrs_9a52_2_smerch	tank_tool_kit	Improved Parts	1			
 ussr_ai_mlrs_9a52_2_smerch	manual_extinguisher	Improved FPE	2			
 ussr_ai_sam_launcher_5p85se	tank_tool_kit	Improved Parts	1			
@@ -48159,6 +48838,8 @@ ussr_ai_sam_radar_p_12	tank_tool_kit	Improved Parts	1
 ussr_ai_sam_radar_p_12	manual_extinguisher	Improved FPE	2			
 ussr_ai_sam_radar_snr_75	tank_tool_kit	Improved Parts	1			
 ussr_ai_sam_radar_snr_75	manual_extinguisher	Improved FPE	2			
+ussr_ai_tbm_9k72_elbrus	tank_tool_kit	Improved Parts	1			
+ussr_ai_tbm_9k72_elbrus	manual_extinguisher	Improved FPE	2			
 ussr_ai_tbm_9k720_k_iskander	tank_tool_kit	Improved Parts	1			
 ussr_ai_tbm_9k720_k_iskander	manual_extinguisher	Improved FPE	2			
 ussr_ai_tbm_9k720_m_iskander	tank_tool_kit	Improved Parts	1			
@@ -50184,6 +50865,7 @@ ussr_t_35	new_tank_suspension	Suspension	2
 ussr_t_35	tank_additional_armor	Add-on Armor	3			
 ussr_t_35	tank_medical_kit	Crew Replenishment	3			
 ussr_t_35	new_tank_vertical_aiming	Elevation Mechanism	3			
+ussr_t_35	tank_engine_smoke_screen_system	ESS	3			
 ussr_t_35	new_tank_filter	Filters	3			
 ussr_t_35	new_tank_engine	Engine	4			
 ussr_t_35	new_tank_transmission	Transmission	4			
@@ -50763,6 +51445,26 @@ ussr_t_80b	tank_bulldozer_blade	Dozer Blade	4	mobility
 ussr_t_80b	new_tank_engine	Engine	4			
 ussr_t_80b	new_tank_transmission	Transmission	4			
 ussr_t_80b	night_vision_system_upgrade_nv_to_thermal	NVD upgrade	5	protection		
+ussr_t_80bv_rm	125mm_ussr_3BM42_APDS_FS_ammo_pack	125 mm Ussr 3BM42 APFSDS Ammo Pack	1			
+ussr_t_80bv_rm	new_tank_horizontal_aiming	Horizontal Drive	1			
+ussr_t_80bv_rm	tank_tool_kit	Improved Parts	1			
+ussr_t_80bv_rm	new_tank_tracks	Tracks	1			
+ussr_t_80bv_rm	tank_new_gun	Adjustment of Fire	2			
+ussr_t_80bv_rm	new_tank_brakes	Brake System	2			
+ussr_t_80bv_rm	tank_bulldozer_blade	Dozer Blade	2	protection		
+ussr_t_80bv_rm	manual_extinguisher	Improved FPE	2			
+ussr_t_80bv_rm	new_tank_suspension	Suspension	2			
+ussr_t_80bv_rm	tank_medical_kit	Crew Replenishment	3			
+ussr_t_80bv_rm	new_tank_vertical_aiming	Elevation Mechanism	3			
+ussr_t_80bv_rm	tank_engine_smoke_screen_system	ESS	3			
+ussr_t_80bv_rm	new_tank_filter	Filters	3			
+ussr_t_80bv_rm	laser_rangefinder_lws	LWS/LR	3			
+ussr_t_80bv_rm	tank_smoke_screen_system_mod	Smoke grenade	3	protection		
+ussr_t_80bv_rm	125mm_ussr_ATGM_ammo_pack	125 mm Ussr ATGM Ammo Pack	4			
+ussr_t_80bv_rm	art_support	Artillery Support	4			
+ussr_t_80bv_rm	new_tank_engine	Engine	4			
+ussr_t_80bv_rm	night_vision_system	NVD	4	protection		
+ussr_t_80bv_rm	new_tank_transmission	Transmission	4			
 ussr_t_80bvm	125mm_ussr_3BM42_APDS_FS_ammo_pack	125 mm Ussr 3BM42 APFSDS Ammo Pack	1			
 ussr_t_80bvm	new_tank_horizontal_aiming	Horizontal Drive	1			
 ussr_t_80bvm	tank_tool_kit	Improved Parts	1			

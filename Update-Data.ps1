@@ -84,6 +84,12 @@ if (-not $SkipCatalog) {
     node (Join-Path $scriptRoot 'tools\tsv2json.js')
     if ($LASTEXITCODE -ne 0) { throw 'tsv2json.js failed.' }
 
+    # Naval weapon tables (ships.json -> groups -> missiles): build-naval-weapons.js
+    # otherwise stays pinned to the previous game version.
+    Write-Host 'Rebuilding naval weapons catalog ...'
+    node (Join-Path $scriptRoot 'tools\build-naval-weapons.js')
+    if ($LASTEXITCODE -ne 0) { throw 'build-naval-weapons.js failed.' }
+
     # Aircraft radar catalog (data/aircraft_radars.json + aircraft_radar_sites.json).
     # Kept out of Build-Catalog because it only needs sensors/ + flightmodels/ and
     # runs in seconds.
