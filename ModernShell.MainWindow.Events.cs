@@ -79,20 +79,18 @@ namespace UniversalTestLab
             Find<Button>("MissionOptionsButton").Click += delegate { ShowMissionOptions(); };
             Find<Button>("StepConfigureButton").Click += delegate { ShowScenePage(false); };
             Find<Button>("StepScenarioButton").Click += delegate { ShowScenePage(true); };
-            Find<Button>("StepApplyButton").Click += delegate { GenerateMission(); };
+            Find<Button>("StepApplyButton").Click += delegate { ShowStepPage(2); };
+            SetActiveStep(0);
             Find<Button>("GenerateButton").Click += delegate { GenerateMission(); };
             tabVehicleButton = Find<ToggleButton>("TabVehicleButton");
             tabTargetsButton = Find<ToggleButton>("TabTargetsButton");
             tabOptionsButton = Find<ToggleButton>("TabOptionsButton");
-            tabGarageButton = Find<ToggleButton>("TabGarageButton");
             tabExperimentalButton = Find<ToggleButton>("TabExperimentalButton");
             tabVehicleContent = Find<Grid>("TabVehicleContent");
             tabTargetsContent = Find<Grid>("TabTargetsContent");
             tabOptionsContent = Find<Grid>("TabOptionsContent");
-            tabGarageContent = Find<Grid>("TabGarageContent");
             tabExperimentalContent = Find<Grid>("TabExperimentalContent");
             BuildOptionsTab();
-            BuildGarageTab();
             WireTabs();
             ShowWorkspaceTab(0);
         }
@@ -102,8 +100,7 @@ namespace UniversalTestLab
             tabVehicleButton.Click += delegate { ShowWorkspaceTab(0); };
             tabTargetsButton.Click += delegate { ShowWorkspaceTab(1); };
             tabOptionsButton.Click += delegate { ShowWorkspaceTab(2); };
-            tabGarageButton.Click += delegate { ShowWorkspaceTab(3); };
-            tabExperimentalButton.Click += delegate { ShowWorkspaceTab(4); };
+            tabExperimentalButton.Click += delegate { ShowWorkspaceTab(3); };
         }
 
         private void ShowLanguageBusy(ToggleButton zh, ToggleButton en, bool chinese)
@@ -266,14 +263,17 @@ namespace UniversalTestLab
         // page. Only the deep target editor (seven range positions, combined battles,
         // SAM sites) still opens a dialog - that is a picker, not a setting.
         private ScrollViewer inlineSceneHost;
+        private Grid inlineGarageHost;
 
-        // Real page switch: the scene page replaces the loadout body instead of
-        // floating over it. Everything except the card header is hidden while it is up.
-        private void ShowScenePage(bool show)
+        // 三步页（0 配置 / 1 场景 / 2 应用=机库）真正替换卡片正文，只保留卡片头。
+        private void ShowScenePage(bool show) { ShowStepPage(show ? 1 : 0); }
+
+        private void ShowStepPage(int index)
         {
             Grid card = Find<Grid>("BuildCardGrid");
             if (card == null) return;
-            if (show && inlineSceneHost == null)
+
+            if (index == 1 && inlineSceneHost == null)
             {
                 inlineSceneHost = new ScrollViewer
                 {
@@ -290,13 +290,66 @@ namespace UniversalTestLab
                 card.Children.Add(inlineSceneHost);
                 BuildInlineScene(sceneBody);
             }
+
+            // 第 3 页：机库（最近使用 / 收藏 / 弹药预设），内容与原先的 GARAGE 标签页同一份代码。
+            if (index == 2 && inlineGarageHost == null)
+            {
+                inlineGarageHost = new Grid
+                {
+                    Margin = new Thickness(10, 4, 6, 6),
+                    Visibility = Visibility.Collapsed,
+                };
+                Grid.SetRow(inlineGarageHost, 1);
+                Grid.SetRowSpan(inlineGarageHost, 5);
+                Panel.SetZIndex(inlineGarageHost, 60);
+                card.Children.Add(inlineGarageHost);
+                BuildGarageContent(inlineGarageHost);
+                RefreshGarageLists();
+            }
+
             string[] body = { "StationText", "PylonCard", "WeaponFilterPanel", "WeaponTableFrame", "BuildFooterRow" };
             foreach (string name in body)
             {
                 FrameworkElement element = Find<FrameworkElement>(name);
-                if (element != null) element.Visibility = show ? Visibility.Collapsed : Visibility.Visible;
+                if (element != null) element.Visibility = index == 0 ? Visibility.Visible : Visibility.Collapsed;
             }
-            if (inlineSceneHost != null) inlineSceneHost.Visibility = show ? Visibility.Visible : Visibility.Collapsed;
+            if (inlineSceneHost != null) inlineSceneHost.Visibility = index == 1 ? Visibility.Visible : Visibility.Collapsed;
+            if (inlineGarageHost != null) inlineGarageHost.Visibility = index == 2 ? Visibility.Visible : Visibility.Collapsed;
+
+            if (buildTitle != null)
+            {
+                bool ground = GroundSelected;
+                if (index == 0)
+                {
+                    buildTitle.Text = ground ? "CONFIGURE GROUND VEHICLE" : "BUILD LOADOUT";
+                    buildSubtitle.Text = ground ? "Modules, ammunition, ballistics and mobility" : "Select a station, then mount a weapon";
+                }
+                else if (index == 1)
+                {
+                    buildTitle.Text = "SCENARIO";
+                    buildSubtitle.Text = "Map, spawn, targets and weather";
+                }
+                else
+                {
+                    buildTitle.Text = "GARAGE";
+                    buildSubtitle.Text = "Recently used, favourites and ammunition presets";
+                }
+            }
+            SetActiveStep(index);
+        }
+        // 步骤条：当前页亮白粗体 + 底部高亮条，其余低对比灰（对标 Ask3lad 的 1 / 2 / 3）
+        private void SetActiveStep(int index)
+        {
+            string[] names = { "StepConfigureButton", "StepScenarioButton", "StepApplyButton" };
+            for (int i = 0; i < names.Length; i++)
+            {
+                Button step = Find<Button>(names[i]);
+                if (step == null) continue;
+                bool active = i == index;
+                step.Foreground = active ? ModernPalette.Brush(ModernPalette.Text) : ModernPalette.Brush("#8494B8");
+                step.FontWeight = active ? FontWeights.SemiBold : FontWeights.Normal;
+                step.BorderBrush = active ? ModernPalette.Brush(ModernPalette.Accent) : Brushes.Transparent;
+            }
         }
         // The scene block overlays the weapon table inside the build card. It used to
         // live inside the 58px header row, where it was clipped and looked like a
@@ -709,21 +762,26 @@ namespace UniversalTestLab
             public override string ToString() { return Preset.Name + "  •  " + Preset.VehicleId; }
         }
 
-        private void BuildGarageTab()
+        // 机库内容：最近使用 / 收藏 / 弹药预设。第 3 页「应用」直接复用这块（没有顶部 GARAGE 标签了）。
+        // 内联页里的按钮拿窗口 Resources 索引会落空（拿到默认灰按钮），统一走 TryFindResource。
+        private Style GarageButtonStyle()
         {
-            if (tabGarageContent == null) return;
-            tabGarageContent.Children.Clear();
-            tabGarageContent.IsHitTestVisible = true;
-            Grid root = new Grid { Margin = new Thickness(16, 12, 16, 14) };
+            Style style = TryFindResource("ButtonStyle") as Style;
+            if (style == null && root != null) style = root.Resources["ButtonStyle"] as Style;
+            return style;
+        }
+
+        private void BuildGarageContent(Panel host)
+        {
+            if (host == null) return;
+            host.Children.Clear();
+            host.IsHitTestVisible = true;
+            Grid root = new Grid { Margin = new Thickness(2, 2, 2, 2) };
             root.ColumnDefinitions.Add(new ColumnDefinition());
             root.ColumnDefinitions.Add(new ColumnDefinition());
             root.ColumnDefinitions.Add(new ColumnDefinition());
-            root.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
             root.RowDefinitions.Add(new RowDefinition());
-            StackPanel header = new StackPanel { Margin = new Thickness(0, 0, 0, 8) };
-            header.Children.Add(new TextBlock { Text = ModernText.L("GARAGE — COLLECTION & PRESETS", "机库 — 收藏与预设"), Foreground = ModernPalette.Brush(ModernPalette.Text), FontSize = 18, FontWeight = FontWeights.SemiBold });
-            header.Children.Add(new TextBlock { Text = ModernText.L("Recently used vehicles, favourites and saved ammunition loadouts (Ask3lad style).", "最近使用的载具、收藏与已保存的弹药配置（Ask3lad 风格）。"), Foreground = ModernPalette.Brush(ModernPalette.Cyan), Margin = new Thickness(0, 4, 0, 0) });
-            root.Children.Add(header);
+
             StackPanel col0 = GarageColumn("RECENTLY USED");
             garageRecentlyBox = GarageListBox();
             garageRecentlyBox.SelectionChanged += delegate { SelectGarageVehicle(garageRecentlyBox.SelectedItem as GarageEntry); };
@@ -733,20 +791,20 @@ namespace UniversalTestLab
             garageFavBox = GarageListBox();
             garageFavBox.SelectionChanged += delegate { SelectGarageVehicle(garageFavBox.SelectedItem as GarageEntry); };
             col1.Children.Add(garageFavBox);
-            Button addFav = new Button { Content = ModernText.L("★  ADD CURRENT TO FAVOURITES", "★ 将当前加入收藏"), Style = (Style)Resources["ButtonStyle"], Height = 30, Margin = new Thickness(0, 8, 0, 0) };
+            Button addFav = new Button { Content = ModernText.L("★  ADD CURRENT TO FAVOURITES", "★ 将当前加入收藏"), Style = GarageButtonStyle(), Height = 30, Margin = new Thickness(0, 8, 0, 0) };
             addFav.Click += delegate { ToggleFavourite(); };
-            Button removeFav = new Button { Content = ModernText.L("REMOVE SELECTED", "移除所选"), Style = (Style)Resources["ButtonStyle"], Height = 30, Margin = new Thickness(0, 6, 0, 0) };
+            Button removeFav = new Button { Content = ModernText.L("REMOVE SELECTED", "移除所选"), Style = GarageButtonStyle(), Height = 30, Margin = new Thickness(0, 6, 0, 0) };
             removeFav.Click += delegate { RemoveFavourite(); };
             col1.Children.Add(addFav);
             col1.Children.Add(removeFav);
             StackPanel col2 = GarageColumn("AMMO PRESETS");
             garagePresetBox = GarageListBox();
             col2.Children.Add(garagePresetBox);
-            Button savePreset = new Button { Content = ModernText.L("SAVE CURRENT AS PRESET…", "保存当前为预设…"), Style = (Style)Resources["ButtonStyle"], Height = 30, Margin = new Thickness(0, 8, 0, 0) };
+            Button savePreset = new Button { Content = ModernText.L("SAVE CURRENT AS PRESET…", "保存当前为预设…"), Style = GarageButtonStyle(), Height = 30, Margin = new Thickness(0, 8, 0, 0) };
             savePreset.Click += delegate { SaveGaragePreset(); };
-            Button loadPreset = new Button { Content = ModernText.L("LOAD SELECTED", "加载所选"), Style = (Style)Resources["ButtonStyle"], Height = 30, Margin = new Thickness(0, 6, 0, 0) };
+            Button loadPreset = new Button { Content = ModernText.L("LOAD SELECTED", "加载所选"), Style = GarageButtonStyle(), Height = 30, Margin = new Thickness(0, 6, 0, 0) };
             loadPreset.Click += delegate { LoadGaragePreset(); };
-            Button deletePreset = new Button { Content = ModernText.L("DELETE SELECTED", "删除所选"), Style = (Style)Resources["ButtonStyle"], Height = 30, Margin = new Thickness(0, 6, 0, 0) };
+            Button deletePreset = new Button { Content = ModernText.L("DELETE SELECTED", "删除所选"), Style = GarageButtonStyle(), Height = 30, Margin = new Thickness(0, 6, 0, 0) };
             deletePreset.Click += delegate { DeleteGaragePreset(); };
             col2.Children.Add(savePreset);
             col2.Children.Add(loadPreset);
@@ -754,13 +812,13 @@ namespace UniversalTestLab
             Grid.SetColumn(col0, 0);
             Grid.SetColumn(col1, 1);
             Grid.SetColumn(col2, 2);
-            Grid.SetRow(col0, 1);
-            Grid.SetRow(col1, 1);
-            Grid.SetRow(col2, 1);
+            Grid.SetRow(col0, 0);
+            Grid.SetRow(col1, 0);
+            Grid.SetRow(col2, 0);
             root.Children.Add(col0);
             root.Children.Add(col1);
             root.Children.Add(col2);
-            tabGarageContent.Children.Add(root);
+            host.Children.Add(root);
         }
 
         private void RefreshGarageLists()

@@ -30,17 +30,15 @@ namespace UniversalTestLab
     {
         private void ShowWorkspaceTab(int index)
         {
-            if (index == 4 && !experimentalBuilt) BuildExperimentalTab();
+            if (index == 3 && !experimentalBuilt) BuildExperimentalTab();
             tabVehicleButton.IsChecked = index == 0;
             tabTargetsButton.IsChecked = index == 1;
             tabOptionsButton.IsChecked = index == 2;
-            tabGarageButton.IsChecked = index == 3;
-            tabExperimentalButton.IsChecked = index == 4;
+            tabExperimentalButton.IsChecked = index == 3;
             tabVehicleContent.Visibility = index == 0 ? Visibility.Visible : Visibility.Collapsed;
             tabTargetsContent.Visibility = index == 1 ? Visibility.Visible : Visibility.Collapsed;
             tabOptionsContent.Visibility = index == 2 ? Visibility.Visible : Visibility.Collapsed;
-            tabGarageContent.Visibility = index == 3 ? Visibility.Visible : Visibility.Collapsed;
-            tabExperimentalContent.Visibility = index == 4 ? Visibility.Visible : Visibility.Collapsed;
+            tabExperimentalContent.Visibility = index == 3 ? Visibility.Visible : Visibility.Collapsed;
         }
 
         private void FitToWorkingArea()

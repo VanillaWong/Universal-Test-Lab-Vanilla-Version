@@ -40,3 +40,11 @@ UniversalTestLab_selftest.exe
 
 # Ask3lad capture snapshots (local, large)
 captures/
+
+# Data rebuild scratch
+catalog*.log
+catalog*.err
+catalog*.pid
+extract*.log
+extract*.err
+extract*.pid

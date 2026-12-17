@@ -53,14 +53,24 @@
 - 每次 Apply 后需要 `UpdateConfigurationSummary()` 刷新右栏
 
 ### P1 · 03 应用页
+
+**现状（2026-11-14 晚）**：第 3 页先复用了「机库」（最近使用 / 收藏 / 弹药预设），
+内容就是原 GARAGE 标签页那一块，顶部 GARAGE 标签已删除。`StepApplyButton`
+不再直接 `GenerateMission()`，只切页；执行仍然只走右下角 `GENERATE TEST`。
+
+**还缺（真正的「应用」语义）**：
 - 文件清单：本次写入了哪些文件、每个文件几处改动
 - 备份：`%APPDATA%\UniversalTestLab\backups\<时间戳>\` + `manifest.json`
 - 历史列表 + 撤销上一次应用
 - 参考 Ask3lad 的 `01 配置 / 02 场景 / 03 应用` 第三页
 
+**雷点**：动态创建的按钮用 `Resources["ButtonStyle"]` 取不到样式（窗口 Resources 为空，
+样式挂在 XAML 根 Grid 上）→ 会退回系统灰按钮。用 `root.Resources["ButtonStyle"]`。
+**不要**把根资源整体复制进 `Window.Resources`，`MapPanel` 会因隐性样式 TargetType 不匹配启动即崩。
+
 ### P2 · 清理占位标签
-顶部 `TARGETS / OPTIONS / GARAGE / EXPERIMENTAL` 四个占位页仍是
-"Stage1: migrating ..."，应合并进三步或删除。
+- ✅ GARAGE：已并入「03 应用」页，顶部标签已删（`ShowWorkspaceTab` 索引随之改为 0/1/2/3）
+- 剩 `TARGETS / OPTIONS / EXPERIMENTAL` 三个占位页仍是 "Stage1: migrating ..."，待合并进三步或删除。
 
 ### P3 · 多场景任务拆分
 | 场景 | 文件 | chapter | 默认地图 |

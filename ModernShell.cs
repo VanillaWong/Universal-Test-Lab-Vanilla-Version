@@ -106,8 +106,8 @@ namespace UniversalTestLab
         }
         private ComboBox ammoPresetBox;
         private List<AmmoPreset> ammoPresets = new List<AmmoPreset>();
-        private ToggleButton tabVehicleButton, tabTargetsButton, tabOptionsButton, tabGarageButton, tabExperimentalButton;
-        private Grid tabVehicleContent, tabTargetsContent, tabOptionsContent, tabGarageContent, tabExperimentalContent;
+        private ToggleButton tabVehicleButton, tabTargetsButton, tabOptionsButton, tabExperimentalButton;
+        private Grid tabVehicleContent, tabTargetsContent, tabOptionsContent, tabExperimentalContent;
         private bool suppressGarageTrack;
         private ListBox garageRecentlyBox;
         private ListBox garageFavBox;
